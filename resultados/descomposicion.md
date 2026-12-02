@@ -40,3 +40,26 @@ La mediana es menos sensible a un pico aislado de la laptop que el promedio de t
 | 2 | 1.293 | 1.196 | 1.192 |
 | 4 | 1.205 | 1.086 | 1.146 |
 | 8 | 1.120 | 1.246 | 1.148 |
+
+## 5. Listado de la carpeta y arranque del primer pod
+
+Listado = `t_total_s - t_computo_s` de cada pod (listar 7,390 archivos, repartirlos y escribir el CSV). Retraso = inicio del primer pod menos `.status.startTime` del Job, con resolución de 1 s; el inicio del pod se registra ya con Python, numpy y Pillow cargados.
+
+| p | listado por pod, mediana (s) | listado, máximo (s) | retraso del primer pod, mediana (s) |
+|---:|---:|---:|---:|
+| 1 | 0.25 | 0.42 | 1 |
+| 2 | 0.27 | 0.49 | 1 |
+| 4 | 0.31 | 0.41 | 1 |
+| 8 | 0.56 | 1.22 | 2 |
+
+## 6. Sin limits de CPU (block, 16 tareas)
+
+Mismo Job sin la sección `limits` (los `requests` se quedan); lo corre `scripts/sin-limits.sh`.
+
+| p | T con limits (s) | T sin limits (s) | ms por foto con limits | ms por foto sin limits | corridas sin limits |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 140.0 | 131.0 | 9.7 | 9.3 | 1 |
+| 8 | 34.0 | 34.3 | 23.5 | 24.2 | 3 |
+
+El worker usa un solo hilo, así que el límite de 1 CPU casi nunca lo frena: sin limits cada pod sigue usando un núcleo y el cuello de botella sigue siendo la laptop.
+

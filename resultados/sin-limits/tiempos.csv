@@ -1,0 +1,5 @@
+corrida,estrategia,p,tareas,fotos,errores,T_s,inicio,fin,I,t_max_s,t_prom_s,nodos,rep
+sl-block-p8-r1,block,8,16,7390,0,34,2026-12-02T04:52:05Z,2026-12-02T04:52:39Z,1.1177,12.4532,11.1415,bordes-worker:6;bordes-worker2:4;bordes-worker3:6,1
+sl-block-p8-r2,block,8,16,7390,0,35,2026-12-02T04:52:41Z,2026-12-02T04:53:16Z,1.1365,13.1782,11.5955,bordes-worker:6;bordes-worker2:5;bordes-worker3:5,2
+sl-block-p8-r3,block,8,16,7390,0,34,2026-12-02T04:53:18Z,2026-12-02T04:53:52Z,1.1301,12.1316,10.7347,bordes-worker:5;bordes-worker2:5;bordes-worker3:6,3
+sl-block-p1-r1,block,1,16,7390,0,131,2026-12-02T04:53:54Z,2026-12-02T04:56:05Z,1.2348,5.2909,4.2849,bordes-worker:1;bordes-worker2:3;bordes-worker3:12,1

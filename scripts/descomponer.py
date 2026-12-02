@@ -8,6 +8,12 @@ resultados/descomposicion.md con:
      más cuando hay más pods compitiendo por los núcleos de la laptop).
   3. Reparto alternativo: con los ms medidos de cada foto, qué desbalance I
      darían block, cyclic, LPT por bytes (el del proyecto) y LPT por megapíxeles.
+  4. Desbalance I medido (mediana de las 3 repeticiones).
+  5. Listado de la carpeta y arranque: t_total_s - t_computo_s de cada pod es lo
+     que tarda en listar 7,390 archivos, repartirlos y escribir el CSV; el startTime del Job contra
+     el inicio del primer pod es lo que tarda Kubernetes en arrancar el primero.
+  6. Sin limits de CPU (si existe resultados/sin-limits/tiempos.csv, que genera
+     scripts/sin-limits.sh): T(p) y ms por foto contra las corridas con limits.
 
 Uso: python scripts/descomponer.py [datos/salida] [resultados]
 """
@@ -46,6 +52,50 @@ def huecos_p1() -> tuple[list[float], list[float], list[float]]:
         computo.append(sum(p["t_computo_s"] for p in ps))
         pared.append(tiempos[corrida.name])
     return huecos, computo, pared
+
+
+def listado_y_arranque() -> dict[int, tuple[float, float, float]]:
+    """Por p: mediana del listado por pod, máximo del listado y mediana del retraso
+    entre el startTime del Job y el inicio del primer pod (resolución de 1 s)."""
+    listado: dict[int, list[float]] = {}
+    retraso: dict[int, list[float]] = {}
+    with open(RAIZ / "resultados" / "tiempos.csv", newline="") as f:
+        for r in csv.DictReader(f):
+            ps = partes(SALIDAS / r["corrida"])
+            p = int(r["p"])
+            listado.setdefault(p, []).extend(x["t_total_s"] - x["t_computo_s"] for x in ps)
+            inicio_job = fecha(r["inicio"].replace("Z", "+0000"))
+            retraso.setdefault(p, []).append((fecha(ps[0]["inicio"]) - inicio_job).total_seconds())
+    return {p: (st.median(listado[p]), max(listado[p]), st.median(retraso[p]))
+            for p in sorted(listado)}
+
+
+def sin_limits() -> list[str]:
+    archivo = RAIZ / "resultados" / "sin-limits" / "tiempos.csv"
+    if not archivo.exists():
+        return []
+    def leer(ruta: Path, prefijo: str) -> dict[int, list[tuple[float, float]]]:
+        datos: dict[int, list[tuple[float, float]]] = {}
+        with open(ruta, newline="") as f:
+            for r in csv.DictReader(f):
+                if r["estrategia"] != "block" or not r["corrida"].startswith(prefijo):
+                    continue
+                with open(SALIDAS / r["corrida"] / "resultados.csv", newline="") as g:
+                    ms = st.mean(float(x["ms"]) for x in csv.DictReader(g) if x["estado"] == "ok")
+                datos.setdefault(int(r["p"]), []).append((float(r["T_s"]), ms))
+        return datos
+    sl = leer(archivo, "sl-")
+    cl = leer(RAIZ / "resultados" / "tiempos.csv", "b-")
+    l = ["## 6. Sin limits de CPU (block, 16 tareas)\n",
+         "Mismo Job sin la sección `limits` (los `requests` se quedan); lo corre `scripts/sin-limits.sh`.\n",
+         "| p | T con limits (s) | T sin limits (s) | ms por foto con limits | ms por foto sin limits | corridas sin limits |",
+         "|---:|---:|---:|---:|---:|---:|"]
+    for p in sorted(sl):
+        l.append(f"| {p} | {st.mean(t for t, _ in cl[p]):.1f} | {st.mean(t for t, _ in sl[p]):.1f} | "
+                 f"{st.mean(m for _, m in cl[p]):.1f} | {st.mean(m for _, m in sl[p]):.1f} | {len(sl[p])} |")
+    l += ["", "El worker usa un solo hilo, así que el límite de 1 CPU casi nunca lo frena: "
+          "sin limits cada pod sigue usando un núcleo y el cuello de botella sigue siendo la laptop.\n"]
+    return l
 
 
 def ms_por_p() -> dict[int, float]:
@@ -133,6 +183,15 @@ def main() -> None:
     for p in sorted({k[1] for k in medidos}):
         l.append(f"| {p} | " + " | ".join(f"{st.median(medidos[(e, p)]):.3f}"
                                          for e in ("block", "cyclic", "lpt")) + " |")
+    l += ["", "## 5. Listado de la carpeta y arranque del primer pod\n",
+          "Listado = `t_total_s - t_computo_s` de cada pod (listar 7,390 archivos, repartirlos y escribir el CSV). "
+          "Retraso = inicio del primer pod menos `.status.startTime` del Job, con resolución de 1 s; "
+          "el inicio del pod se registra ya con Python, numpy y Pillow cargados.\n",
+          "| p | listado por pod, mediana (s) | listado, máximo (s) | retraso del primer pod, mediana (s) |",
+          "|---:|---:|---:|---:|"]
+    for p, (med, mx, ret) in listado_y_arranque().items():
+        l.append(f"| {p} | {med:.2f} | {mx:.2f} | {ret:.0f} |")
+    l += [""] + sin_limits()
     (DESTINO / "descomposicion.md").write_text("\n".join(l) + "\n")
     print("\n".join(l))
 
