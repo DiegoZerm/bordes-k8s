@@ -5,10 +5,16 @@ corren en la laptop de Diego (el líder), salvo los que dicen otra cosa. Cada
 evidencia que pide el profe se guarda sola en `examen/resultados/evidencias/`
 con `examen/evidencias.sh`.
 
-**Tiempo total:** de 1 h 15 min a 1 h 30 min. El barrido se lleva cerca de la mitad.
+**Tiempo total:** de 1 h 15 min a 1 h 30 min, más 5 min si ese día también va la demo del
+proyecto en kind (paso A). El barrido se lleva cerca de la mitad.
+
+Todo se corre desde `~/Work/bordes-k8s`, la copia completa del proyecto (trae `datos/` y
+`examen/imagen/`). Esa carpeta no es repo git: los resultados se suben al final desde el
+clon `~/Work/bordes-k8s-repo` (paso 9).
 
 | # | Paso | Quién | Min |
 |---|---|---|---:|
+| A | Demo del proyecto en kind (solo si es el mismo día) | ver `DEFENSA.md` | 5 |
 | 0 | Hotspot, IPs y red | todos | 5 |
 | 1 | Instalar el líder | Diego | 5 |
 | 2 | Unir los workers y sacar la evidencia de los nodos | Irving, César | 5 |
@@ -74,6 +80,21 @@ copian la imagen y revisan el `sha256sum`. También deben traer la laptop cargad
 
 ---
 
+## A. Demo del proyecto en kind (5 min, antes de todo)
+
+Solo si el profe pide la demo del proyecto el mismo día del examen. Va **antes** del paso 1,
+porque el paso 1 apaga kind. El reparto por persona está en `DEFENSA.md`.
+
+```bash
+cd ~/Work/bordes-k8s
+docker start bordes-control-plane bordes-worker bordes-worker2 bordes-worker3 2>/dev/null
+kubectl config use-context kind-bordes
+kubectl get nodes                                   # 4 nodos en Ready
+scripts/demo.sh                                     # pods por nodo y resultados/demo/mosaico.png
+```
+Si kind no responde: `scripts/crear-cluster.sh --borrar && scripts/crear-cluster.sh`.
+Plan B: abrir `resultados/demo/mosaico.png` y `resultados/demo/pods.txt`.
+
 ## 0. Hotspot, IPs y red (todos, 5 min)
 
 Las 3 laptops se conectan al hotspot. Cada uno corre `ip -4 addr` y dice su IP en voz
@@ -86,7 +107,7 @@ dos redes, k3s puede elegir la que no es (ver el paso 2).
 ## 1. Instalar el líder (Diego, 5 min)
 
 ```bash
-cd ~/Work/bordes-k8s && git switch develop && git pull
+cd ~/Work/bordes-k8s
 docker stop $(docker ps -q --filter name=bordes-) 2>/dev/null   # apaga kind para liberar CPU
 sudo INSTALL_K3S_VERSION=v1.37.2+k3s1 examen/instalar-lider.sh lider-diego <RED>
 export KUBECONFIG=~/.kube/config-k3s
@@ -181,13 +202,19 @@ se escribe con los números reales.
 
 ## 9. Subir los resultados (Diego, 3 min)
 
+Los resultados se copian de la carpeta de trabajo al clon del repo y se suben desde ahí:
+
 ```bash
+cd ~/Work/bordes-k8s-repo && git switch develop && git pull
 git switch -c feature/examen-resultados
+cp -a ~/Work/bordes-k8s/examen/resultados examen/
+cp ~/Work/bordes-k8s/examen/reporte/{datos.tex,reporte.pdf} examen/reporte/
 git add examen/resultados examen/reporte
 git commit -m "data(examen): barrido, arranque, drenado y reporte del clúster real"
 git push -u origin feature/examen-resultados
 ```
-Después se abre el PR hacia `develop`.
+Después se abre el PR hacia `develop`. `README.md` (IPs de la red) y `DEFENSA.md`
+(los `[clúster]`) se llenan con los datos reales en el mismo PR.
 
 ## Al terminar
 
