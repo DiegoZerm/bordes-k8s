@@ -28,7 +28,8 @@ scripts/
   prueba-fallo.sh        el índice 3 falla en su primer intento; evidencia del reintento
   barrido.sh             las 36 corridas: 3 estrategias × p = 1, 2, 4, 8 × 3 repeticiones
   analyze.py             tabla T, S, E, f, I y gráficas
-  descomponer.py         arranque de pods, contención de CPU y desbalance simulado
+  sin-limits.sh          el mismo Job sin limits de CPU (pregunta 3 del reporte)
+  descomponer.py         arranque, listado, contención de CPU, desbalance y sin limits
 resultados/              tiempos.csv, tablas, gráficas, mosaico y evidencias
 docs/reporte/            reporte técnico (LaTeX y PDF)
 ```
@@ -76,6 +77,7 @@ scripts/barrido.sh
 
 # 7. Análisis: tabla, gráficas y detalle por foto y por índice
 python3 scripts/analyze.py --detalle datos/salida/b-block-p1-r1 --barrido resultados/barrido
+scripts/sin-limits.sh                 # p = 8 tres veces y p = 1, sin limits (unos 4 min)
 python3 scripts/descomponer.py
 
 # Borrar el clúster al terminar
