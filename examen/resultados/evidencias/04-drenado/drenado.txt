@@ -1,0 +1,113 @@
+# Defensa: drenar worker-cesar a mitad del Job (4 tareas largas, 4 en paralelo)
+# 2026-12-03 18:06:22 CST en Ning
+
+$ kubectl get pods -l corrida=ev-drenado-180622 -o wide -L batch.kubernetes.io/job-completion-index
+NAME                               READY   STATUS    RESTARTS   AGE   IP            NODE            NOMINATED NODE   READINESS GATES   JOB-COMPLETION-INDEX
+bordes-ev-drenado-180622-0-2mdpq   1/1     Running   0          7s    10.42.2.46    worker-irving   <none>           <none>            0
+bordes-ev-drenado-180622-1-p2pjr   1/1     Running   0          7s    10.42.1.153   worker-cesar    <none>           <none>            1
+bordes-ev-drenado-180622-2-hfvt2   1/1     Running   0          7s    10.42.0.122   lider-diego     <none>           <none>            2
+bordes-ev-drenado-180622-3-n4wmm   1/1     Running   0          7s    10.42.2.47    worker-irving   <none>           <none>            3
+
+$ kubectl drain worker-cesar --ignore-daemonsets --delete-emptydir-data --timeout=120s
+node/worker-cesar cordoned
+Warning: ignoring DaemonSet-managed Pods: default/calentador-6mznp, kube-system/svclb-traefik-75794207-nk56z
+evicting pod default/bordes-ev-drenado-180622-1-p2pjr
+pod/bordes-ev-drenado-180622-1-p2pjr evicted
+node/worker-cesar drained
+
+$ kubectl get pods -l corrida=ev-drenado-180622 -o wide -L batch.kubernetes.io/job-completion-index
+NAME                               READY   STATUS      RESTARTS   AGE   IP            NODE            NOMINATED NODE   READINESS GATES   JOB-COMPLETION-INDEX
+bordes-ev-drenado-180622-0-2mdpq   0/1     Completed   0          48s   10.42.2.46    worker-irving   <none>           <none>            0
+bordes-ev-drenado-180622-1-nlch8   1/1     Running     0          1s    10.42.2.48    worker-irving   <none>           <none>            1
+bordes-ev-drenado-180622-2-hfvt2   0/1     Completed   0          48s   10.42.0.122   lider-diego     <none>           <none>            2
+bordes-ev-drenado-180622-3-n4wmm   0/1     Completed   0          48s   10.42.2.47    worker-irving   <none>           <none>            3
+
+$ kubectl get pods -l corrida=ev-drenado-180622 -o wide -L batch.kubernetes.io/job-completion-index
+NAME                               READY   STATUS      RESTARTS   AGE   IP            NODE            NOMINATED NODE   READINESS GATES   JOB-COMPLETION-INDEX
+bordes-ev-drenado-180622-0-2mdpq   0/1     Completed   0          88s   10.42.2.46    worker-irving   <none>           <none>            0
+bordes-ev-drenado-180622-1-nlch8   0/1     Completed   0          41s   10.42.2.48    worker-irving   <none>           <none>            1
+bordes-ev-drenado-180622-2-hfvt2   0/1     Completed   0          88s   10.42.0.122   lider-diego     <none>           <none>            2
+bordes-ev-drenado-180622-3-n4wmm   0/1     Completed   0          88s   10.42.2.47    worker-irving   <none>           <none>            3
+
+$ kubectl get job bordes-ev-drenado-180622 -o jsonpath='completedIndexes={.status.completedIndexes} failedIndexes=[{.status.failedIndexes}] succeeded={.status.succeeded}{"\n"}'
+completedIndexes=0-3 failedIndexes=[] succeeded=4
+
+$ kubectl describe job bordes-ev-drenado-180622
+Name:               bordes-ev-drenado-180622
+Namespace:          default
+Selector:           batch.kubernetes.io/controller-uid=9679bef3-3b58-4627-93b2-53fbc8499ebf
+Labels:             app=bordes
+                    corrida=ev-drenado-180622
+Annotations:        <none>
+Parallelism:        4
+Completions:        4
+Completion Mode:    Indexed
+Suspend:            false
+Backoff Limit:      2147483647
+Start Time:         Thu, 03 Dec 2026 18:06:22 -0600
+Completed At:       Thu, 03 Dec 2026 18:07:48 -0600
+Duration:           86s
+Pods Statuses:      0 Active (0 Ready) / 4 Succeeded / 0 Failed
+Completed Indexes:  0-3
+Pod Template:
+  Labels:  app=bordes
+           batch.kubernetes.io/controller-uid=9679bef3-3b58-4627-93b2-53fbc8499ebf
+           batch.kubernetes.io/job-name=bordes-ev-drenado-180622
+           controller-uid=9679bef3-3b58-4627-93b2-53fbc8499ebf
+           corrida=ev-drenado-180622
+           job-name=bordes-ev-drenado-180622
+  Containers:
+   worker:
+    Image:      ghcr.io/diegozerm/bordes:1.0
+    Port:       <none>
+    Host Port:  <none>
+    Limits:
+      cpu:     1
+      memory:  512Mi
+    Requests:
+      cpu:     1
+      memory:  256Mi
+    Environment:
+      TAREAS:          4
+      ESTRATEGIA:      block
+      ENTRADA:         /data/entrada/images
+      SALIDA:          /data/salida/ev-drenado-180622
+      LIMITE:          0
+      GUARDAR_BORDES:  0
+      FALLAR_INDICE:   -1
+      NODE_NAME:        (v1:spec.nodeName)
+      POD_NAME:         (v1:metadata.name)
+    Mounts:
+      /data from datos (rw)
+  Volumes:
+   datos:
+    Type:                       PersistentVolumeClaim (a reference to a PersistentVolumeClaim in the same namespace)
+    ClaimName:                  datos
+    ReadOnly:                   false
+  Topology Spread Constraints:  kubernetes.io/hostname:ScheduleAnyway when max skew 1 is exceeded for selector corrida=ev-drenado-180622
+  Node-Selectors:               <none>
+  Tolerations:                  node-role.kubernetes.io/control-plane:NoSchedule op=Exists
+                                node.kubernetes.io/not-ready:NoExecute op=Exists for 30s
+                                node.kubernetes.io/unreachable:NoExecute op=Exists for 30s
+Events:
+  Type    Reason            Age   From            Message
+  ----    ------            ----  ----            -------
+  Normal  SuccessfulCreate  88s   job-controller  Created pod: bordes-ev-drenado-180622-0-2mdpq
+  Normal  SuccessfulCreate  88s   job-controller  Created pod: bordes-ev-drenado-180622-1-p2pjr
+  Normal  SuccessfulCreate  88s   job-controller  Created pod: bordes-ev-drenado-180622-2-hfvt2
+  Normal  SuccessfulCreate  88s   job-controller  Created pod: bordes-ev-drenado-180622-3-n4wmm
+  Normal  SuccessfulCreate  41s   job-controller  Created pod: bordes-ev-drenado-180622-1-nlch8
+  Normal  Completed         2s    job-controller  Job completed
+
+$ kubectl get events --field-selector involvedObject.name=bordes-ev-drenado-180622 --sort-by=.lastTimestamp
+LAST SEEN   TYPE     REASON             OBJECT                         MESSAGE
+88s         Normal   SuccessfulCreate   job/bordes-ev-drenado-180622   Created pod: bordes-ev-drenado-180622-0-2mdpq
+88s         Normal   SuccessfulCreate   job/bordes-ev-drenado-180622   Created pod: bordes-ev-drenado-180622-1-p2pjr
+88s         Normal   SuccessfulCreate   job/bordes-ev-drenado-180622   Created pod: bordes-ev-drenado-180622-2-hfvt2
+88s         Normal   SuccessfulCreate   job/bordes-ev-drenado-180622   Created pod: bordes-ev-drenado-180622-3-n4wmm
+41s         Normal   SuccessfulCreate   job/bordes-ev-drenado-180622   Created pod: bordes-ev-drenado-180622-1-nlch8
+2s          Normal   Completed          job/bordes-ev-drenado-180622   Job completed
+
+$ kubectl uncordon worker-cesar
+node/worker-cesar uncordoned
+

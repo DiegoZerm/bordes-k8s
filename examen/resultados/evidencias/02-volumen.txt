@@ -1,0 +1,88 @@
+# Parte 1: volumen compartido NFS
+# 2026-12-03 18:05:55 CST en Ning
+
+$ kubectl get pv,pvc -o wide
+NAME                         CAPACITY   ACCESS MODES   RECLAIM POLICY   STATUS   CLAIM           STORAGECLASS   VOLUMEATTRIBUTESCLASS   REASON   AGE   VOLUMEMODE
+persistentvolume/datos-nfs   10Gi       RWX            Retain           Bound    default/datos                  <unset>                          55m   Filesystem
+
+NAME                          STATUS   VOLUME      CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE   VOLUMEMODE
+persistentvolumeclaim/datos   Bound    datos-nfs   10Gi       RWX                           <unset>                 55m   Filesystem
+
+$ kubectl describe pvc datos
+Name:          datos
+Namespace:     default
+StorageClass:  
+Status:        Bound
+Volume:        datos-nfs
+Labels:        <none>
+Annotations:   pv.kubernetes.io/bind-completed: yes
+Finalizers:    [kubernetes.io/pvc-protection]
+Capacity:      10Gi
+Access Modes:  RWX
+VolumeMode:    Filesystem
+Used By:       calentador-6mznp
+               calentador-j65cj
+               calentador-jzzdp
+Conditions:
+  Type     Status  LastProbeTime                     LastTransitionTime                Reason        Message
+  ----     ------  -----------------                 ------------------                ------        -------
+  Unused   False   Mon, 01 Jan 0001 00:00:00 +0000   Thu, 03 Dec 2026 17:10:58 -0600   PodUsingPVC   A pod is currently referencing this PVC
+Events:    <none>
+
+$ cat /etc/exports 2>/dev/null; exportfs -v 2>/dev/null || sudo -n exportfs -v 2>/dev/null
+# /etc/exports - exports(5) - directories exported to NFS clients
+#
+# Example for NFSv3:
+#  /srv/home        hostname1(rw,sync) hostname2(ro,sync)
+# Example for NFSv4:
+#  /srv/nfs4	    hostname1(rw,sync,fsid=0)
+#  /srv/nfs4/home   hostname1(rw,sync,nohide)
+# Using Kerberos and integrity checking:
+#  /srv/nfs4        *(rw,sync,sec=krb5i,fsid=0)
+#  /srv/nfs4/home   *(rw,sync,sec=krb5i,nohide)
+#
+# Use `exportfs -arv` to reload.
+/srv/datos 192.168.1.0/24(rw,sync,no_subtree_check,all_squash,anonuid=1000,anongid=1000)
+
+$ ls /srv/datos /srv/datos/salida | head -40
+/srv/datos:
+dataset.env
+entrada
+salida
+
+/srv/datos/salida:
+c-block-p16-r1
+c-block-p16-r2
+c-block-p16-r3
+c-block-p1-r1
+c-block-p1-r2
+c-block-p1-r3
+c-block-p2-r1
+c-block-p2-r2
+c-block-p2-r3
+c-block-p4-r1
+c-block-p4-r2
+c-block-p4-r3
+c-block-p8-r1
+c-block-p8-r2
+c-block-p8-r3
+c-lpt-p16-r1
+c-lpt-p16-r2
+c-lpt-p16-r3
+c-lpt-p1-r1
+c-lpt-p1-r2
+c-lpt-p1-r3
+c-lpt-p2-r1
+c-lpt-p2-r2
+c-lpt-p2-r3
+c-lpt-p4-r1
+c-lpt-p4-r2
+c-lpt-p4-r3
+c-lpt-p8-r1
+c-lpt-p8-r2
+c-lpt-p8-r3
+ensayo2-block-p8-r1
+ev-demo-145814
+ev-demo-162255
+ev-demo-165455
+

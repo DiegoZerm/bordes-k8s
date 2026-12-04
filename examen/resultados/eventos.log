@@ -1,0 +1,1620 @@
+17:09:04  worker-irving  empieza a calcular el índice 0 de block-p1-r1
+17:09:17  worker-irving  terminó el índice 0 de block-p1-r1 en 95 s
+17:09:19  worker-irving  recibe el índice 1 de block-p1-r1
+17:09:22  worker-irving  terminó el índice 0 de block-p1-r1 en 95 s
+17:09:22  worker-irving  empieza a calcular el índice 1 de block-p1-r1
+17:10:52  worker-irving  FALLÓ el índice 1 de block-p1-r1
+17:15:50  worker-irving  recibe el índice 0 de ensayo2-block-p8-r1
+17:15:50  worker-cesar   recibe el índice 1 de ensayo2-block-p8-r1
+17:15:50  lider-diego    recibe el índice 2 de ensayo2-block-p8-r1
+17:15:50  lider-diego    recibe el índice 3 de ensayo2-block-p8-r1
+17:15:50  worker-cesar   recibe el índice 4 de ensayo2-block-p8-r1
+17:15:50  worker-irving  recibe el índice 5 de ensayo2-block-p8-r1
+17:15:50  worker-irving  recibe el índice 6 de ensayo2-block-p8-r1
+17:15:50  worker-cesar   recibe el índice 7 de ensayo2-block-p8-r1
+17:15:52  worker-irving  empieza a calcular el índice 0 de ensayo2-block-p8-r1
+17:15:52  worker-cesar   empieza a calcular el índice 1 de ensayo2-block-p8-r1
+17:15:52  lider-diego    empieza a calcular el índice 2 de ensayo2-block-p8-r1
+17:15:52  lider-diego    empieza a calcular el índice 3 de ensayo2-block-p8-r1
+17:15:52  worker-cesar   empieza a calcular el índice 4 de ensayo2-block-p8-r1
+17:15:52  worker-irving  empieza a calcular el índice 5 de ensayo2-block-p8-r1
+17:15:52  worker-irving  empieza a calcular el índice 6 de ensayo2-block-p8-r1
+17:15:52  worker-cesar   empieza a calcular el índice 7 de ensayo2-block-p8-r1
+17:15:58  lider-diego    terminó el índice 2 de ensayo2-block-p8-r1 en 6 s
+17:15:58  lider-diego    terminó el índice 3 de ensayo2-block-p8-r1 en 6 s
+17:16:01  lider-diego    empieza a calcular el índice 8 de ensayo2-block-p8-r1
+17:16:01  lider-diego    empieza a calcular el índice 9 de ensayo2-block-p8-r1
+17:16:03  worker-cesar   terminó el índice 1 de ensayo2-block-p8-r1 en 10 s
+17:16:03  worker-cesar   recibe el índice 10 de ensayo2-block-p8-r1
+17:16:03  worker-cesar   recibe el índice 11 de ensayo2-block-p8-r1
+17:16:03  worker-cesar   terminó el índice 4 de ensayo2-block-p8-r1 en 11 s
+17:16:03  worker-cesar   terminó el índice 7 de ensayo2-block-p8-r1 en 10 s
+17:16:05  worker-cesar   empieza a calcular el índice 10 de ensayo2-block-p8-r1
+17:16:05  worker-cesar   empieza a calcular el índice 11 de ensayo2-block-p8-r1
+17:16:05  worker-cesar   empieza a calcular el índice 12 de ensayo2-block-p8-r1
+17:16:07  lider-diego    recibe el índice 8 de ensayo2-block-p8-r1
+17:16:07  lider-diego    recibe el índice 9 de ensayo2-block-p8-r1
+17:16:09  lider-diego    empieza a calcular el índice 13 de ensayo2-block-p8-r1
+17:16:09  lider-diego    recibe el índice 14 de ensayo2-block-p8-r1
+17:16:09  lider-diego    terminó el índice 8 de ensayo2-block-p8-r1 en 7 s
+17:16:09  lider-diego    terminó el índice 9 de ensayo2-block-p8-r1 en 7 s
+17:16:12  lider-diego    empieza a calcular el índice 14 de ensayo2-block-p8-r1
+17:16:14  worker-cesar   terminó el índice 12 de ensayo2-block-p8-r1 en 8 s
+17:16:16  worker-cesar   terminó el índice 10 de ensayo2-block-p8-r1 en 10 s
+17:16:16  worker-cesar   terminó el índice 11 de ensayo2-block-p8-r1 en 10 s
+17:16:16  worker-cesar   empieza a calcular el índice 15 de ensayo2-block-p8-r1
+17:16:18  worker-irving  terminó el índice 0 de ensayo2-block-p8-r1 en 26 s
+17:16:18  lider-diego    terminó el índice 13 de ensayo2-block-p8-r1 en 7 s
+17:16:18  lider-diego    terminó el índice 14 de ensayo2-block-p8-r1 en 7 s
+17:16:18  worker-irving  terminó el índice 5 de ensayo2-block-p8-r1 en 26 s
+17:16:18  worker-irving  recibe el índice 6 de ensayo2-block-p8-r1
+17:16:20  worker-irving  terminó el índice 6 de ensayo2-block-p8-r1 en 27 s
+17:16:25  worker-cesar   terminó el índice 15 de ensayo2-block-p8-r1 en 7 s
+17:16:36  worker-irving  empieza a calcular el índice 0 de block-p1-r1
+17:16:43  worker-irving  empieza a calcular el índice 0 de block-p1-r1
+17:16:45  worker-irving  terminó el índice 0 de block-p1-r1 en 8 s
+17:16:47  worker-irving  empieza a calcular el índice 1 de block-p1-r1
+17:17:00  worker-irving  terminó el índice 1 de block-p1-r1 en 11 s
+17:17:02  worker-irving  empieza a calcular el índice 2 de block-p1-r1
+17:17:15  worker-irving  terminó el índice 2 de block-p1-r1 en 11 s
+17:17:17  worker-irving  empieza a calcular el índice 3 de block-p1-r1
+17:17:30  worker-irving  terminó el índice 3 de block-p1-r1 en 12 s
+17:17:32  worker-irving  empieza a calcular el índice 4 de block-p1-r1
+17:17:43  worker-irving  recibe el índice 4 de block-p1-r1
+17:17:45  worker-irving  terminó el índice 4 de block-p1-r1 en 10 s
+17:17:45  worker-irving  recibe el índice 5 de block-p1-r1
+17:17:47  worker-irving  empieza a calcular el índice 5 de block-p1-r1
+17:17:56  worker-irving  recibe el índice 5 de block-p1-r1
+17:17:58  worker-irving  terminó el índice 5 de block-p1-r1 en 9 s
+17:17:58  worker-irving  recibe el índice 6 de block-p1-r1
+17:18:00  worker-irving  empieza a calcular el índice 6 de block-p1-r1
+17:18:11  worker-irving  recibe el índice 6 de block-p1-r1
+17:18:13  worker-irving  terminó el índice 6 de block-p1-r1 en 11 s
+17:18:13  worker-irving  recibe el índice 7 de block-p1-r1
+17:18:15  worker-irving  empieza a calcular el índice 7 de block-p1-r1
+17:18:26  worker-irving  recibe el índice 7 de block-p1-r1
+17:18:29  worker-irving  terminó el índice 7 de block-p1-r1 en 11 s
+17:18:29  worker-irving  recibe el índice 8 de block-p1-r1
+17:18:31  worker-irving  empieza a calcular el índice 8 de block-p1-r1
+17:18:44  worker-irving  terminó el índice 8 de block-p1-r1 en 12 s
+17:18:46  worker-irving  empieza a calcular el índice 9 de block-p1-r1
+17:18:59  worker-irving  recibe el índice 9 de block-p1-r1
+17:19:01  worker-irving  empieza a calcular el índice 10 de block-p1-r1
+17:19:01  worker-irving  terminó el índice 9 de block-p1-r1 en 12 s
+17:19:12  worker-irving  recibe el índice 10 de block-p1-r1
+17:19:14  worker-irving  terminó el índice 10 de block-p1-r1 en 10 s
+17:19:14  worker-irving  empieza a calcular el índice 11 de block-p1-r1
+17:19:25  worker-irving  recibe el índice 11 de block-p1-r1
+17:19:28  worker-irving  terminó el índice 11 de block-p1-r1 en 10 s
+17:19:28  worker-irving  empieza a calcular el índice 12 de block-p1-r1
+17:19:38  worker-irving  recibe el índice 12 de block-p1-r1
+17:19:41  worker-irving  terminó el índice 12 de block-p1-r1 en 11 s
+17:19:41  worker-irving  recibe el índice 13 de block-p1-r1
+17:19:43  worker-irving  empieza a calcular el índice 13 de block-p1-r1
+17:19:54  worker-irving  recibe el índice 13 de block-p1-r1
+17:19:56  worker-irving  terminó el índice 13 de block-p1-r1 en 11 s
+17:19:56  worker-irving  recibe el índice 14 de block-p1-r1
+17:19:58  worker-irving  empieza a calcular el índice 14 de block-p1-r1
+17:20:09  worker-irving  recibe el índice 14 de block-p1-r1
+17:20:12  worker-irving  terminó el índice 14 de block-p1-r1 en 12 s
+17:20:12  worker-irving  empieza a calcular el índice 15 de block-p1-r1
+17:20:27  worker-irving  terminó el índice 15 de block-p1-r1 en 14 s
+17:20:29  worker-irving  recibe el índice 0 de lpt-p1-r1
+17:20:31  worker-irving  empieza a calcular el índice 0 de lpt-p1-r1
+17:20:40  worker-irving  recibe el índice 0 de lpt-p1-r1
+17:20:42  worker-irving  terminó el índice 0 de lpt-p1-r1 en 9 s
+17:20:42  worker-irving  recibe el índice 1 de lpt-p1-r1
+17:20:44  worker-irving  empieza a calcular el índice 1 de lpt-p1-r1
+17:20:53  worker-irving  recibe el índice 1 de lpt-p1-r1
+17:20:55  worker-irving  terminó el índice 1 de lpt-p1-r1 en 9 s
+17:20:55  worker-irving  empieza a calcular el índice 2 de lpt-p1-r1
+17:21:06  worker-irving  terminó el índice 2 de lpt-p1-r1 en 8 s
+17:21:08  worker-irving  empieza a calcular el índice 3 de lpt-p1-r1
+17:21:16  worker-irving  recibe el índice 3 de lpt-p1-r1
+17:21:19  worker-irving  terminó el índice 3 de lpt-p1-r1 en 8 s
+17:21:19  worker-irving  recibe el índice 4 de lpt-p1-r1
+17:21:21  worker-irving  empieza a calcular el índice 4 de lpt-p1-r1
+17:21:29  worker-irving  terminó el índice 4 de lpt-p1-r1 en 8 s
+17:21:31  worker-irving  empieza a calcular el índice 5 de lpt-p1-r1
+17:21:40  worker-irving  recibe el índice 5 de lpt-p1-r1
+17:21:42  worker-irving  terminó el índice 5 de lpt-p1-r1 en 9 s
+17:21:42  worker-irving  recibe el índice 6 de lpt-p1-r1
+17:21:44  worker-irving  empieza a calcular el índice 6 de lpt-p1-r1
+17:21:55  worker-irving  terminó el índice 6 de lpt-p1-r1 en 10 s
+17:21:57  worker-irving  empieza a calcular el índice 7 de lpt-p1-r1
+17:22:10  worker-irving  terminó el índice 7 de lpt-p1-r1 en 11 s
+17:22:13  worker-irving  empieza a calcular el índice 8 de lpt-p1-r1
+17:22:24  worker-irving  recibe el índice 8 de lpt-p1-r1
+17:22:26  worker-irving  terminó el índice 8 de lpt-p1-r1 en 10 s
+17:22:26  worker-irving  recibe el índice 9 de lpt-p1-r1
+17:22:28  worker-irving  empieza a calcular el índice 9 de lpt-p1-r1
+17:22:37  worker-irving  recibe el índice 9 de lpt-p1-r1
+17:22:39  worker-irving  recibe el índice 10 de lpt-p1-r1
+17:22:39  worker-irving  terminó el índice 9 de lpt-p1-r1 en 10 s
+17:22:41  worker-irving  empieza a calcular el índice 10 de lpt-p1-r1
+17:22:52  worker-irving  recibe el índice 10 de lpt-p1-r1
+17:22:54  worker-irving  terminó el índice 10 de lpt-p1-r1 en 11 s
+17:22:54  worker-irving  empieza a calcular el índice 11 de lpt-p1-r1
+17:23:07  worker-irving  terminó el índice 11 de lpt-p1-r1 en 11 s
+17:23:10  worker-irving  empieza a calcular el índice 12 de lpt-p1-r1
+17:23:23  worker-irving  terminó el índice 12 de lpt-p1-r1 en 12 s
+17:23:25  worker-irving  empieza a calcular el índice 13 de lpt-p1-r1
+17:23:38  worker-irving  recibe el índice 13 de lpt-p1-r1
+17:23:40  worker-irving  terminó el índice 13 de lpt-p1-r1 en 14 s
+17:23:40  worker-irving  recibe el índice 14 de lpt-p1-r1
+17:23:43  worker-irving  empieza a calcular el índice 14 de lpt-p1-r1
+17:23:54  worker-irving  recibe el índice 14 de lpt-p1-r1
+17:23:56  worker-irving  terminó el índice 14 de lpt-p1-r1 en 12 s
+17:23:56  worker-irving  recibe el índice 15 de lpt-p1-r1
+17:23:58  worker-irving  empieza a calcular el índice 15 de lpt-p1-r1
+17:24:09  worker-irving  recibe el índice 15 de lpt-p1-r1
+17:24:12  worker-irving  terminó el índice 15 de lpt-p1-r1 en 12 s
+17:24:14  worker-irving  empieza a calcular el índice 0 de block-p2-r1
+17:24:14  worker-cesar   empieza a calcular el índice 1 de block-p2-r1
+17:24:20  worker-cesar   recibe el índice 1 de block-p2-r1
+17:24:22  worker-cesar   terminó el índice 1 de block-p2-r1 en 6 s
+17:24:22  worker-cesar   empieza a calcular el índice 2 de block-p2-r1
+17:24:24  worker-irving  recibe el índice 0 de block-p2-r1
+17:24:27  worker-irving  terminó el índice 0 de block-p2-r1 en 11 s
+17:24:27  worker-irving  recibe el índice 3 de block-p2-r1
+17:24:29  worker-irving  empieza a calcular el índice 3 de block-p2-r1
+17:24:33  worker-cesar   terminó el índice 2 de block-p2-r1 en 9 s
+17:24:35  worker-cesar   empieza a calcular el índice 4 de block-p2-r1
+17:24:37  worker-irving  recibe el índice 3 de block-p2-r1
+17:24:39  worker-irving  terminó el índice 3 de block-p2-r1 en 10 s
+17:24:39  worker-irving  recibe el índice 5 de block-p2-r1
+17:24:42  worker-cesar   terminó el índice 4 de block-p2-r1 en 6 s
+17:24:42  worker-irving  empieza a calcular el índice 5 de block-p2-r1
+17:24:42  worker-cesar   recibe el índice 6 de block-p2-r1
+17:24:44  worker-cesar   empieza a calcular el índice 6 de block-p2-r1
+17:24:50  worker-irving  recibe el índice 5 de block-p2-r1
+17:24:52  worker-irving  terminó el índice 5 de block-p2-r1 en 9 s
+17:24:52  worker-cesar   recibe el índice 6 de block-p2-r1
+17:24:52  worker-irving  empieza a calcular el índice 7 de block-p2-r1
+17:24:55  worker-cesar   terminó el índice 6 de block-p2-r1 en 9 s
+17:24:55  worker-cesar   recibe el índice 8 de block-p2-r1
+17:24:57  worker-cesar   empieza a calcular el índice 8 de block-p2-r1
+17:25:05  worker-irving  terminó el índice 7 de block-p2-r1 en 11 s
+17:25:05  worker-cesar   terminó el índice 8 de block-p2-r1 en 9 s
+17:25:08  worker-cesar   empieza a calcular el índice 10 de block-p2-r1
+17:25:08  worker-irving  empieza a calcular el índice 9 de block-p2-r1
+17:25:16  worker-cesar   terminó el índice 10 de block-p2-r1 en 9 s
+17:25:19  worker-cesar   empieza a calcular el índice 11 de block-p2-r1
+17:25:21  worker-irving  terminó el índice 9 de block-p2-r1 en 13 s
+17:25:23  worker-irving  empieza a calcular el índice 12 de block-p2-r1
+17:25:29  worker-cesar   terminó el índice 11 de block-p2-r1 en 9 s
+17:25:32  worker-cesar   empieza a calcular el índice 13 de block-p2-r1
+17:25:34  worker-irving  terminó el índice 12 de block-p2-r1 en 10 s
+17:25:36  worker-irving  empieza a calcular el índice 14 de block-p2-r1
+17:25:40  worker-cesar   recibe el índice 13 de block-p2-r1
+17:25:43  worker-cesar   terminó el índice 13 de block-p2-r1 en 8 s
+17:25:43  worker-cesar   recibe el índice 15 de block-p2-r1
+17:25:45  worker-cesar   empieza a calcular el índice 15 de block-p2-r1
+17:25:47  worker-irving  recibe el índice 14 de block-p2-r1
+17:25:49  worker-irving  terminó el índice 14 de block-p2-r1 en 10 s
+17:25:52  worker-cesar   recibe el índice 15 de block-p2-r1
+17:25:54  worker-cesar   terminó el índice 15 de block-p2-r1 en 8 s
+17:25:56  worker-irving  recibe el índice 0 de lpt-p2-r1
+17:25:56  worker-cesar   recibe el índice 1 de lpt-p2-r1
+17:25:58  worker-irving  empieza a calcular el índice 0 de lpt-p2-r1
+17:25:58  worker-cesar   empieza a calcular el índice 1 de lpt-p2-r1
+17:26:04  worker-cesar   recibe el índice 1 de lpt-p2-r1
+17:26:07  worker-cesar   terminó el índice 1 de lpt-p2-r1 en 8 s
+17:26:07  worker-cesar   recibe el índice 2 de lpt-p2-r1
+17:26:09  worker-irving  recibe el índice 0 de lpt-p2-r1
+17:26:09  worker-cesar   empieza a calcular el índice 2 de lpt-p2-r1
+17:26:11  worker-irving  terminó el índice 0 de lpt-p2-r1 en 11 s
+17:26:11  worker-irving  recibe el índice 3 de lpt-p2-r1
+17:26:13  worker-irving  empieza a calcular el índice 3 de lpt-p2-r1
+17:26:17  worker-cesar   terminó el índice 2 de lpt-p2-r1 en 8 s
+17:26:17  worker-cesar   recibe el índice 4 de lpt-p2-r1
+17:26:19  worker-cesar   empieza a calcular el índice 4 de lpt-p2-r1
+17:26:24  worker-irving  recibe el índice 3 de lpt-p2-r1
+17:26:26  worker-irving  terminó el índice 3 de lpt-p2-r1 en 11 s
+17:26:26  worker-irving  recibe el índice 5 de lpt-p2-r1
+17:26:28  worker-cesar   terminó el índice 4 de lpt-p2-r1 en 8 s
+17:26:28  worker-irving  empieza a calcular el índice 5 de lpt-p2-r1
+17:26:28  worker-cesar   recibe el índice 6 de lpt-p2-r1
+17:26:30  worker-cesar   empieza a calcular el índice 6 de lpt-p2-r1
+17:26:39  worker-cesar   terminó el índice 6 de lpt-p2-r1 en 9 s
+17:26:41  worker-irving  terminó el índice 5 de lpt-p2-r1 en 12 s
+17:26:41  worker-cesar   empieza a calcular el índice 7 de lpt-p2-r1
+17:26:43  worker-irving  empieza a calcular el índice 8 de lpt-p2-r1
+17:26:50  worker-cesar   terminó el índice 7 de lpt-p2-r1 en 8 s
+17:26:52  worker-cesar   empieza a calcular el índice 9 de lpt-p2-r1
+17:26:56  worker-irving  recibe el índice 8 de lpt-p2-r1
+17:26:59  worker-irving  recibe el índice 10 de lpt-p2-r1
+17:26:59  worker-irving  terminó el índice 8 de lpt-p2-r1 en 12 s
+17:27:01  worker-irving  empieza a calcular el índice 10 de lpt-p2-r1
+17:27:01  worker-cesar   recibe el índice 9 de lpt-p2-r1
+17:27:03  worker-cesar   empieza a calcular el índice 11 de lpt-p2-r1
+17:27:03  worker-cesar   terminó el índice 9 de lpt-p2-r1 en 9 s
+17:27:12  worker-irving  recibe el índice 10 de lpt-p2-r1
+17:27:12  worker-cesar   terminó el índice 11 de lpt-p2-r1 en 7 s
+17:27:14  worker-irving  terminó el índice 10 de lpt-p2-r1 en 11 s
+17:27:14  worker-irving  empieza a calcular el índice 12 de lpt-p2-r1
+17:27:14  worker-cesar   empieza a calcular el índice 13 de lpt-p2-r1
+17:27:23  worker-cesar   terminó el índice 13 de lpt-p2-r1 en 8 s
+17:27:25  worker-irving  recibe el índice 12 de lpt-p2-r1
+17:27:25  worker-cesar   empieza a calcular el índice 14 de lpt-p2-r1
+17:27:27  worker-irving  terminó el índice 12 de lpt-p2-r1 en 10 s
+17:27:27  worker-irving  empieza a calcular el índice 15 de lpt-p2-r1
+17:27:34  worker-cesar   terminó el índice 14 de lpt-p2-r1 en 8 s
+17:27:38  worker-irving  terminó el índice 15 de lpt-p2-r1 en 10 s
+17:27:43  worker-irving  empieza a calcular el índice 0 de block-p4-r1
+17:27:43  worker-cesar   empieza a calcular el índice 1 de block-p4-r1
+17:27:43  lider-diego    empieza a calcular el índice 2 de block-p4-r1
+17:27:43  worker-irving  empieza a calcular el índice 3 de block-p4-r1
+17:27:49  lider-diego    recibe el índice 2 de block-p4-r1
+17:27:51  worker-irving  recibe el índice 0 de block-p4-r1
+17:27:51  lider-diego    terminó el índice 2 de block-p4-r1 en 5 s
+17:27:51  worker-irving  recibe el índice 3 de block-p4-r1
+17:27:51  lider-diego    empieza a calcular el índice 4 de block-p4-r1
+17:27:53  worker-irving  terminó el índice 0 de block-p4-r1 en 8 s
+17:27:53  worker-cesar   terminó el índice 1 de block-p4-r1 en 9 s
+17:27:53  worker-irving  terminó el índice 3 de block-p4-r1 en 8 s
+17:27:53  worker-irving  recibe el índice 5 de block-p4-r1
+17:27:53  worker-irving  recibe el índice 6 de block-p4-r1
+17:27:55  worker-irving  empieza a calcular el índice 5 de block-p4-r1
+17:27:55  worker-irving  empieza a calcular el índice 6 de block-p4-r1
+17:27:55  worker-cesar   empieza a calcular el índice 7 de block-p4-r1
+17:27:58  lider-diego    recibe el índice 4 de block-p4-r1
+17:28:00  lider-diego    terminó el índice 4 de block-p4-r1 en 5 s
+17:28:00  lider-diego    recibe el índice 8 de block-p4-r1
+17:28:02  worker-irving  recibe el índice 5 de block-p4-r1
+17:28:02  worker-irving  recibe el índice 6 de block-p4-r1
+17:28:02  lider-diego    empieza a calcular el índice 8 de block-p4-r1
+17:28:04  worker-irving  recibe el índice 10 de block-p4-r1
+17:28:04  worker-irving  terminó el índice 5 de block-p4-r1 en 8 s
+17:28:04  worker-irving  terminó el índice 6 de block-p4-r1 en 9 s
+17:28:04  worker-cesar   recibe el índice 7 de block-p4-r1
+17:28:04  worker-irving  empieza a calcular el índice 9 de block-p4-r1
+17:28:06  worker-irving  empieza a calcular el índice 10 de block-p4-r1
+17:28:06  worker-cesar   recibe el índice 11 de block-p4-r1
+17:28:06  worker-cesar   terminó el índice 7 de block-p4-r1 en 9 s
+17:28:09  worker-cesar   empieza a calcular el índice 11 de block-p4-r1
+17:28:09  lider-diego    terminó el índice 8 de block-p4-r1 en 6 s
+17:28:11  lider-diego    empieza a calcular el índice 12 de block-p4-r1
+17:28:13  worker-irving  recibe el índice 10 de block-p4-r1
+17:28:13  worker-irving  recibe el índice 9 de block-p4-r1
+17:28:15  worker-irving  terminó el índice 10 de block-p4-r1 en 9 s
+17:28:15  lider-diego    recibe el índice 12 de block-p4-r1
+17:28:15  worker-irving  empieza a calcular el índice 13 de block-p4-r1
+17:28:15  worker-irving  recibe el índice 14 de block-p4-r1
+17:28:15  worker-irving  terminó el índice 9 de block-p4-r1 en 8 s
+17:28:17  worker-cesar   recibe el índice 11 de block-p4-r1
+17:28:17  lider-diego    terminó el índice 12 de block-p4-r1 en 5 s
+17:28:17  worker-irving  empieza a calcular el índice 14 de block-p4-r1
+17:28:17  lider-diego    empieza a calcular el índice 15 de block-p4-r1
+17:28:20  worker-cesar   terminó el índice 11 de block-p4-r1 en 10 s
+17:28:24  worker-irving  recibe el índice 13 de block-p4-r1
+17:28:24  lider-diego    terminó el índice 15 de block-p4-r1 en 6 s
+17:28:26  worker-irving  terminó el índice 13 de block-p4-r1 en 8 s
+17:28:26  worker-irving  terminó el índice 14 de block-p4-r1 en 8 s
+17:28:31  worker-irving  empieza a calcular el índice 0 de lpt-p4-r1
+17:28:31  lider-diego    empieza a calcular el índice 1 de lpt-p4-r1
+17:28:31  worker-cesar   empieza a calcular el índice 2 de lpt-p4-r1
+17:28:31  worker-irving  empieza a calcular el índice 3 de lpt-p4-r1
+17:28:35  lider-diego    recibe el índice 1 de lpt-p4-r1
+17:28:37  lider-diego    terminó el índice 1 de lpt-p4-r1 en 5 s
+17:28:37  lider-diego    recibe el índice 4 de lpt-p4-r1
+17:28:39  lider-diego    empieza a calcular el índice 4 de lpt-p4-r1
+17:28:41  worker-irving  recibe el índice 0 de lpt-p4-r1
+17:28:41  worker-cesar   terminó el índice 2 de lpt-p4-r1 en 10 s
+17:28:41  worker-irving  recibe el índice 3 de lpt-p4-r1
+17:28:44  worker-irving  terminó el índice 0 de lpt-p4-r1 en 10 s
+17:28:44  worker-irving  terminó el índice 3 de lpt-p4-r1 en 10 s
+17:28:44  lider-diego    recibe el índice 4 de lpt-p4-r1
+17:28:44  worker-cesar   empieza a calcular el índice 5 de lpt-p4-r1
+17:28:44  worker-irving  recibe el índice 6 de lpt-p4-r1
+17:28:44  worker-irving  recibe el índice 7 de lpt-p4-r1
+17:28:46  lider-diego    terminó el índice 4 de lpt-p4-r1 en 5 s
+17:28:46  worker-irving  empieza a calcular el índice 6 de lpt-p4-r1
+17:28:46  worker-irving  empieza a calcular el índice 7 de lpt-p4-r1
+17:28:46  lider-diego    empieza a calcular el índice 8 de lpt-p4-r1
+17:28:50  lider-diego    recibe el índice 8 de lpt-p4-r1
+17:28:52  worker-cesar   recibe el índice 5 de lpt-p4-r1
+17:28:52  lider-diego    terminó el índice 8 de lpt-p4-r1 en 5 s
+17:28:52  lider-diego    empieza a calcular el índice 9 de lpt-p4-r1
+17:28:54  worker-cesar   empieza a calcular el índice 10 de lpt-p4-r1
+17:28:54  worker-cesar   terminó el índice 5 de lpt-p4-r1 en 9 s
+17:28:54  worker-irving  terminó el índice 6 de lpt-p4-r1 en 9 s
+17:28:54  worker-irving  terminó el índice 7 de lpt-p4-r1 en 9 s
+17:28:57  worker-irving  empieza a calcular el índice 11 de lpt-p4-r1
+17:28:57  worker-irving  empieza a calcular el índice 12 de lpt-p4-r1
+17:28:59  lider-diego    terminó el índice 9 de lpt-p4-r1 en 5 s
+17:29:01  lider-diego    empieza a calcular el índice 13 de lpt-p4-r1
+17:29:05  worker-cesar   recibe el índice 10 de lpt-p4-r1
+17:29:05  lider-diego    recibe el índice 13 de lpt-p4-r1
+17:29:07  worker-cesar   terminó el índice 10 de lpt-p4-r1 en 10 s
+17:29:07  worker-irving  recibe el índice 11 de lpt-p4-r1
+17:29:07  lider-diego    terminó el índice 13 de lpt-p4-r1 en 5 s
+17:29:07  worker-cesar   empieza a calcular el índice 14 de lpt-p4-r1
+17:29:07  lider-diego    empieza a calcular el índice 15 de lpt-p4-r1
+17:29:10  worker-irving  terminó el índice 11 de lpt-p4-r1 en 11 s
+17:29:10  worker-irving  terminó el índice 12 de lpt-p4-r1 en 11 s
+17:29:14  lider-diego    terminó el índice 15 de lpt-p4-r1 en 5 s
+17:29:21  worker-cesar   recibe el índice 14 de lpt-p4-r1
+17:29:23  worker-cesar   terminó el índice 14 de lpt-p4-r1 en 12 s
+17:29:25  worker-irving  empieza a calcular el índice 0 de block-p8-r1
+17:29:25  lider-diego    empieza a calcular el índice 1 de block-p8-r1
+17:29:25  worker-cesar   empieza a calcular el índice 2 de block-p8-r1
+17:29:25  worker-cesar   empieza a calcular el índice 3 de block-p8-r1
+17:29:25  worker-irving  empieza a calcular el índice 4 de block-p8-r1
+17:29:25  lider-diego    empieza a calcular el índice 5 de block-p8-r1
+17:29:25  worker-irving  empieza a calcular el índice 6 de block-p8-r1
+17:29:25  worker-cesar   empieza a calcular el índice 7 de block-p8-r1
+17:29:32  lider-diego    recibe el índice 1 de block-p8-r1
+17:29:32  lider-diego    recibe el índice 5 de block-p8-r1
+17:29:34  lider-diego    terminó el índice 1 de block-p8-r1 en 5 s
+17:29:34  lider-diego    terminó el índice 5 de block-p8-r1 en 5 s
+17:29:34  worker-cesar   recibe el índice 7 de block-p8-r1
+17:29:34  lider-diego    empieza a calcular el índice 8 de block-p8-r1
+17:29:34  lider-diego    empieza a calcular el índice 9 de block-p8-r1
+17:29:36  worker-irving  recibe el índice 0 de block-p8-r1
+17:29:36  worker-cesar   empieza a calcular el índice 10 de block-p8-r1
+17:29:36  worker-cesar   terminó el índice 2 de block-p8-r1 en 10 s
+17:29:36  worker-cesar   terminó el índice 3 de block-p8-r1 en 9 s
+17:29:36  worker-irving  recibe el índice 4 de block-p8-r1
+17:29:36  worker-irving  recibe el índice 6 de block-p8-r1
+17:29:36  worker-cesar   terminó el índice 7 de block-p8-r1 en 7 s
+17:29:38  worker-irving  terminó el índice 0 de block-p8-r1 en 10 s
+17:29:38  worker-irving  empieza a calcular el índice 11 de block-p8-r1
+17:29:38  worker-irving  empieza a calcular el índice 12 de block-p8-r1
+17:29:38  worker-cesar   empieza a calcular el índice 13 de block-p8-r1
+17:29:38  worker-irving  empieza a calcular el índice 14 de block-p8-r1
+17:29:38  worker-cesar   empieza a calcular el índice 15 de block-p8-r1
+17:29:38  worker-irving  terminó el índice 4 de block-p8-r1 en 10 s
+17:29:38  worker-irving  terminó el índice 6 de block-p8-r1 en 10 s
+17:29:43  lider-diego    terminó el índice 8 de block-p8-r1 en 7 s
+17:29:43  lider-diego    terminó el índice 9 de block-p8-r1 en 7 s
+17:29:47  worker-cesar   recibe el índice 10 de block-p8-r1
+17:29:49  worker-cesar   terminó el índice 10 de block-p8-r1 en 11 s
+17:29:49  worker-irving  recibe el índice 11 de block-p8-r1
+17:29:49  worker-irving  recibe el índice 12 de block-p8-r1
+17:29:49  worker-cesar   recibe el índice 13 de block-p8-r1
+17:29:49  worker-irving  recibe el índice 14 de block-p8-r1
+17:29:49  worker-cesar   recibe el índice 15 de block-p8-r1
+17:29:52  worker-irving  terminó el índice 11 de block-p8-r1 en 10 s
+17:29:52  worker-irving  terminó el índice 12 de block-p8-r1 en 10 s
+17:29:52  worker-cesar   terminó el índice 13 de block-p8-r1 en 10 s
+17:29:52  worker-irving  terminó el índice 14 de block-p8-r1 en 10 s
+17:29:52  worker-cesar   terminó el índice 15 de block-p8-r1 en 10 s
+17:29:54  worker-irving  recibe el índice 0 de lpt-p8-r1
+17:29:54  lider-diego    empieza a calcular el índice 1 de lpt-p8-r1
+17:29:54  worker-cesar   empieza a calcular el índice 2 de lpt-p8-r1
+17:29:54  worker-irving  recibe el índice 3 de lpt-p8-r1
+17:29:54  lider-diego    empieza a calcular el índice 4 de lpt-p8-r1
+17:29:54  worker-cesar   empieza a calcular el índice 5 de lpt-p8-r1
+17:29:54  worker-irving  recibe el índice 6 de lpt-p8-r1
+17:29:54  worker-cesar   empieza a calcular el índice 7 de lpt-p8-r1
+17:29:56  worker-irving  empieza a calcular el índice 0 de lpt-p8-r1
+17:29:56  worker-irving  empieza a calcular el índice 3 de lpt-p8-r1
+17:29:56  worker-irving  empieza a calcular el índice 6 de lpt-p8-r1
+17:30:00  lider-diego    terminó el índice 1 de lpt-p8-r1 en 5 s
+17:30:00  lider-diego    terminó el índice 4 de lpt-p8-r1 en 5 s
+17:30:03  lider-diego    empieza a calcular el índice 8 de lpt-p8-r1
+17:30:03  lider-diego    empieza a calcular el índice 9 de lpt-p8-r1
+17:30:07  worker-cesar   terminó el índice 2 de lpt-p8-r1 en 11 s
+17:30:07  worker-cesar   terminó el índice 5 de lpt-p8-r1 en 10 s
+17:30:07  worker-cesar   recibe el índice 7 de lpt-p8-r1
+17:30:07  lider-diego    recibe el índice 8 de lpt-p8-r1
+17:30:07  lider-diego    recibe el índice 9 de lpt-p8-r1
+17:30:09  worker-irving  terminó el índice 0 de lpt-p8-r1 en 12 s
+17:30:09  worker-cesar   empieza a calcular el índice 10 de lpt-p8-r1
+17:30:09  worker-cesar   empieza a calcular el índice 11 de lpt-p8-r1
+17:30:09  worker-cesar   empieza a calcular el índice 12 de lpt-p8-r1
+17:30:09  worker-irving  recibe el índice 13 de lpt-p8-r1
+17:30:09  lider-diego    recibe el índice 14 de lpt-p8-r1
+17:30:09  worker-irving  recibe el índice 15 de lpt-p8-r1
+17:30:09  worker-irving  terminó el índice 3 de lpt-p8-r1 en 13 s
+17:30:09  worker-irving  terminó el índice 6 de lpt-p8-r1 en 13 s
+17:30:09  worker-cesar   terminó el índice 7 de lpt-p8-r1 en 12 s
+17:30:09  lider-diego    terminó el índice 8 de lpt-p8-r1 en 5 s
+17:30:09  lider-diego    terminó el índice 9 de lpt-p8-r1 en 6 s
+17:30:11  worker-irving  empieza a calcular el índice 13 de lpt-p8-r1
+17:30:11  lider-diego    empieza a calcular el índice 14 de lpt-p8-r1
+17:30:11  worker-irving  empieza a calcular el índice 15 de lpt-p8-r1
+17:30:16  lider-diego    recibe el índice 14 de lpt-p8-r1
+17:30:18  lider-diego    terminó el índice 14 de lpt-p8-r1 en 5 s
+17:30:20  worker-cesar   recibe el índice 10 de lpt-p8-r1
+17:30:20  worker-cesar   recibe el índice 11 de lpt-p8-r1
+17:30:22  worker-cesar   terminó el índice 10 de lpt-p8-r1 en 11 s
+17:30:22  worker-cesar   terminó el índice 11 de lpt-p8-r1 en 11 s
+17:30:22  worker-cesar   terminó el índice 12 de lpt-p8-r1 en 12 s
+17:30:22  worker-irving  recibe el índice 15 de lpt-p8-r1
+17:30:24  worker-irving  terminó el índice 13 de lpt-p8-r1 en 11 s
+17:30:24  worker-irving  terminó el índice 15 de lpt-p8-r1 en 11 s
+17:30:27  worker-irving  recibe el índice 0 de block-p16-r1
+17:30:27  worker-cesar   recibe el índice 1 de block-p16-r1
+17:30:27  lider-diego    empieza a calcular el índice 10 de block-p16-r1
+17:30:27  worker-cesar   recibe el índice 11 de block-p16-r1
+17:30:27  worker-irving  recibe el índice 12 de block-p16-r1
+17:30:27  worker-irving  recibe el índice 13 de block-p16-r1
+17:30:27  worker-cesar   recibe el índice 14 de block-p16-r1
+17:30:27  worker-irving  recibe el índice 15 de block-p16-r1
+17:30:27  lider-diego    empieza a calcular el índice 2 de block-p16-r1
+17:30:27  worker-irving  recibe el índice 3 de block-p16-r1
+17:30:27  worker-irving  recibe el índice 4 de block-p16-r1
+17:30:27  worker-cesar   recibe el índice 5 de block-p16-r1
+17:30:27  lider-diego    empieza a calcular el índice 6 de block-p16-r1
+17:30:27  worker-cesar   recibe el índice 7 de block-p16-r1
+17:30:27  lider-diego    empieza a calcular el índice 8 de block-p16-r1
+17:30:27  lider-diego    empieza a calcular el índice 9 de block-p16-r1
+17:30:29  worker-irving  empieza a calcular el índice 0 de block-p16-r1
+17:30:29  worker-cesar   empieza a calcular el índice 1 de block-p16-r1
+17:30:29  worker-cesar   empieza a calcular el índice 11 de block-p16-r1
+17:30:29  worker-irving  empieza a calcular el índice 12 de block-p16-r1
+17:30:29  worker-irving  empieza a calcular el índice 13 de block-p16-r1
+17:30:29  worker-cesar   empieza a calcular el índice 14 de block-p16-r1
+17:30:29  worker-irving  empieza a calcular el índice 15 de block-p16-r1
+17:30:29  worker-irving  empieza a calcular el índice 3 de block-p16-r1
+17:30:29  worker-irving  empieza a calcular el índice 4 de block-p16-r1
+17:30:29  worker-cesar   empieza a calcular el índice 5 de block-p16-r1
+17:30:29  worker-cesar   empieza a calcular el índice 7 de block-p16-r1
+17:30:36  lider-diego    recibe el índice 10 de block-p16-r1
+17:30:36  lider-diego    recibe el índice 2 de block-p16-r1
+17:30:36  lider-diego    recibe el índice 6 de block-p16-r1
+17:30:36  lider-diego    recibe el índice 8 de block-p16-r1
+17:30:36  lider-diego    recibe el índice 9 de block-p16-r1
+17:30:38  lider-diego    terminó el índice 10 de block-p16-r1 en 9 s
+17:30:38  lider-diego    terminó el índice 2 de block-p16-r1 en 9 s
+17:30:38  lider-diego    terminó el índice 6 de block-p16-r1 en 8 s
+17:30:38  lider-diego    terminó el índice 8 de block-p16-r1 en 10 s
+17:30:38  lider-diego    terminó el índice 9 de block-p16-r1 en 9 s
+17:30:52  worker-cesar   recibe el índice 1 de block-p16-r1
+17:30:52  worker-cesar   recibe el índice 5 de block-p16-r1
+17:30:54  worker-cesar   terminó el índice 1 de block-p16-r1 en 24 s
+17:30:54  worker-cesar   terminó el índice 11 de block-p16-r1 en 24 s
+17:30:54  worker-cesar   terminó el índice 14 de block-p16-r1 en 24 s
+17:30:54  worker-cesar   terminó el índice 5 de block-p16-r1 en 24 s
+17:30:54  worker-cesar   terminó el índice 7 de block-p16-r1 en 23 s
+17:30:56  worker-irving  terminó el índice 0 de block-p16-r1 en 27 s
+17:30:56  worker-irving  terminó el índice 12 de block-p16-r1 en 26 s
+17:30:56  worker-irving  recibe el índice 15 de block-p16-r1
+17:30:56  worker-irving  terminó el índice 3 de block-p16-r1 en 27 s
+17:30:56  worker-irving  recibe el índice 4 de block-p16-r1
+17:30:58  worker-irving  terminó el índice 13 de block-p16-r1 en 27 s
+17:30:58  worker-irving  terminó el índice 15 de block-p16-r1 en 28 s
+17:30:58  worker-irving  terminó el índice 4 de block-p16-r1 en 28 s
+17:31:01  worker-irving  recibe el índice 0 de lpt-p16-r1
+17:31:01  lider-diego    recibe el índice 1 de lpt-p16-r1
+17:31:01  worker-cesar   recibe el índice 10 de lpt-p16-r1
+17:31:01  lider-diego    recibe el índice 12 de lpt-p16-r1
+17:31:01  worker-irving  recibe el índice 13 de lpt-p16-r1
+17:31:01  lider-diego    recibe el índice 14 de lpt-p16-r1
+17:31:01  worker-cesar   recibe el índice 2 de lpt-p16-r1
+17:31:01  worker-irving  recibe el índice 3 de lpt-p16-r1
+17:31:01  worker-irving  recibe el índice 4 de lpt-p16-r1
+17:31:01  lider-diego    recibe el índice 5 de lpt-p16-r1
+17:31:01  worker-cesar   recibe el índice 6 de lpt-p16-r1
+17:31:01  worker-cesar   recibe el índice 7 de lpt-p16-r1
+17:31:01  worker-irving  recibe el índice 8 de lpt-p16-r1
+17:31:01  worker-cesar   recibe el índice 9 de lpt-p16-r1
+17:31:03  worker-irving  empieza a calcular el índice 0 de lpt-p16-r1
+17:31:03  lider-diego    empieza a calcular el índice 1 de lpt-p16-r1
+17:31:03  worker-cesar   empieza a calcular el índice 10 de lpt-p16-r1
+17:31:03  lider-diego    empieza a calcular el índice 11 de lpt-p16-r1
+17:31:03  lider-diego    empieza a calcular el índice 12 de lpt-p16-r1
+17:31:03  worker-irving  empieza a calcular el índice 13 de lpt-p16-r1
+17:31:03  lider-diego    empieza a calcular el índice 14 de lpt-p16-r1
+17:31:03  worker-irving  empieza a calcular el índice 15 de lpt-p16-r1
+17:31:03  worker-cesar   empieza a calcular el índice 2 de lpt-p16-r1
+17:31:03  worker-irving  empieza a calcular el índice 3 de lpt-p16-r1
+17:31:03  worker-irving  empieza a calcular el índice 4 de lpt-p16-r1
+17:31:03  lider-diego    empieza a calcular el índice 5 de lpt-p16-r1
+17:31:03  worker-cesar   empieza a calcular el índice 6 de lpt-p16-r1
+17:31:03  worker-cesar   empieza a calcular el índice 7 de lpt-p16-r1
+17:31:03  worker-irving  empieza a calcular el índice 8 de lpt-p16-r1
+17:31:03  worker-cesar   empieza a calcular el índice 9 de lpt-p16-r1
+17:31:12  lider-diego    terminó el índice 1 de lpt-p16-r1 en 8 s
+17:31:12  lider-diego    terminó el índice 11 de lpt-p16-r1 en 8 s
+17:31:12  lider-diego    terminó el índice 12 de lpt-p16-r1 en 9 s
+17:31:12  lider-diego    terminó el índice 14 de lpt-p16-r1 en 9 s
+17:31:12  lider-diego    terminó el índice 5 de lpt-p16-r1 en 9 s
+17:31:17  worker-irving  terminó el índice 0 de lpt-p16-r1 en 13 s
+17:31:17  worker-cesar   recibe el índice 10 de lpt-p16-r1
+17:31:17  worker-irving  recibe el índice 13 de lpt-p16-r1
+17:31:17  worker-irving  terminó el índice 15 de lpt-p16-r1 en 13 s
+17:31:17  worker-irving  terminó el índice 3 de lpt-p16-r1 en 13 s
+17:31:17  worker-irving  terminó el índice 4 de lpt-p16-r1 en 13 s
+17:31:17  worker-irving  terminó el índice 8 de lpt-p16-r1 en 13 s
+17:31:19  worker-cesar   terminó el índice 10 de lpt-p16-r1 en 13 s
+17:31:19  worker-irving  terminó el índice 13 de lpt-p16-r1 en 13 s
+17:31:19  worker-cesar   terminó el índice 2 de lpt-p16-r1 en 15 s
+17:31:19  worker-cesar   terminó el índice 6 de lpt-p16-r1 en 15 s
+17:31:19  worker-cesar   terminó el índice 7 de lpt-p16-r1 en 14 s
+17:31:19  worker-cesar   terminó el índice 9 de lpt-p16-r1 en 14 s
+17:31:21  worker-irving  recibe el índice 0 de block-p1-r2
+17:31:23  worker-irving  empieza a calcular el índice 0 de block-p1-r2
+17:31:30  worker-irving  recibe el índice 0 de block-p1-r2
+17:31:32  worker-irving  terminó el índice 0 de block-p1-r2 en 8 s
+17:31:32  worker-irving  recibe el índice 1 de block-p1-r2
+17:31:34  worker-irving  empieza a calcular el índice 1 de block-p1-r2
+17:31:42  worker-irving  terminó el índice 1 de block-p1-r2 en 8 s
+17:31:45  worker-irving  empieza a calcular el índice 2 de block-p1-r2
+17:31:53  worker-irving  recibe el índice 2 de block-p1-r2
+17:31:55  worker-irving  terminó el índice 2 de block-p1-r2 en 8 s
+17:31:55  worker-irving  recibe el índice 3 de block-p1-r2
+17:31:58  worker-irving  empieza a calcular el índice 3 de block-p1-r2
+17:32:02  worker-irving  recibe el índice 3 de block-p1-r2
+17:32:04  worker-irving  terminó el índice 3 de block-p1-r2 en 5 s
+17:32:04  worker-irving  recibe el índice 4 de block-p1-r2
+17:32:06  worker-irving  empieza a calcular el índice 4 de block-p1-r2
+17:32:13  worker-irving  terminó el índice 4 de block-p1-r2 en 5 s
+17:32:15  worker-irving  empieza a calcular el índice 5 de block-p1-r2
+17:32:25  worker-irving  recibe el índice 5 de block-p1-r2
+17:32:28  worker-irving  terminó el índice 5 de block-p1-r2 en 10 s
+17:32:28  worker-irving  recibe el índice 6 de block-p1-r2
+17:32:30  worker-irving  empieza a calcular el índice 6 de block-p1-r2
+17:32:38  worker-irving  recibe el índice 6 de block-p1-r2
+17:32:41  worker-irving  terminó el índice 6 de block-p1-r2 en 9 s
+17:32:41  worker-irving  recibe el índice 7 de block-p1-r2
+17:32:43  worker-irving  empieza a calcular el índice 7 de block-p1-r2
+17:32:52  worker-irving  terminó el índice 7 de block-p1-r2 en 8 s
+17:32:54  worker-irving  empieza a calcular el índice 8 de block-p1-r2
+17:33:07  worker-irving  recibe el índice 8 de block-p1-r2
+17:33:09  worker-irving  terminó el índice 8 de block-p1-r2 en 12 s
+17:33:09  worker-irving  empieza a calcular el índice 9 de block-p1-r2
+17:33:24  worker-irving  recibe el índice 9 de block-p1-r2
+17:33:26  worker-irving  recibe el índice 10 de block-p1-r2
+17:33:26  worker-irving  terminó el índice 9 de block-p1-r2 en 15 s
+17:33:29  worker-irving  empieza a calcular el índice 10 de block-p1-r2
+17:33:40  worker-irving  terminó el índice 10 de block-p1-r2 en 10 s
+17:33:42  worker-irving  empieza a calcular el índice 11 de block-p1-r2
+17:33:50  worker-irving  recibe el índice 11 de block-p1-r2
+17:33:53  worker-irving  terminó el índice 11 de block-p1-r2 en 9 s
+17:33:53  worker-irving  recibe el índice 12 de block-p1-r2
+17:33:55  worker-irving  empieza a calcular el índice 12 de block-p1-r2
+17:34:04  worker-irving  recibe el índice 12 de block-p1-r2
+17:34:06  worker-irving  terminó el índice 12 de block-p1-r2 en 10 s
+17:34:06  worker-irving  recibe el índice 13 de block-p1-r2
+17:34:08  worker-irving  empieza a calcular el índice 13 de block-p1-r2
+17:34:19  worker-irving  terminó el índice 13 de block-p1-r2 en 11 s
+17:34:21  worker-irving  empieza a calcular el índice 14 de block-p1-r2
+17:34:34  worker-irving  recibe el índice 14 de block-p1-r2
+17:34:37  worker-irving  terminó el índice 14 de block-p1-r2 en 14 s
+17:34:37  worker-irving  recibe el índice 15 de block-p1-r2
+17:34:39  worker-irving  empieza a calcular el índice 15 de block-p1-r2
+17:34:52  worker-irving  terminó el índice 15 de block-p1-r2 en 13 s
+17:34:54  worker-irving  recibe el índice 0 de lpt-p1-r2
+17:34:56  worker-irving  empieza a calcular el índice 0 de lpt-p1-r2
+17:35:05  worker-irving  recibe el índice 0 de lpt-p1-r2
+17:35:07  worker-irving  terminó el índice 0 de lpt-p1-r2 en 8 s
+17:35:07  worker-irving  recibe el índice 1 de lpt-p1-r2
+17:35:09  worker-irving  empieza a calcular el índice 1 de lpt-p1-r2
+17:35:18  worker-irving  recibe el índice 1 de lpt-p1-r2
+17:35:20  worker-irving  terminó el índice 1 de lpt-p1-r2 en 10 s
+17:35:20  worker-irving  recibe el índice 2 de lpt-p1-r2
+17:35:22  worker-irving  empieza a calcular el índice 2 de lpt-p1-r2
+17:35:31  worker-irving  recibe el índice 2 de lpt-p1-r2
+17:35:33  worker-irving  terminó el índice 2 de lpt-p1-r2 en 10 s
+17:35:33  worker-irving  recibe el índice 3 de lpt-p1-r2
+17:35:35  worker-irving  empieza a calcular el índice 3 de lpt-p1-r2
+17:35:46  worker-irving  recibe el índice 3 de lpt-p1-r2
+17:35:48  worker-irving  terminó el índice 3 de lpt-p1-r2 en 12 s
+17:35:48  worker-irving  recibe el índice 4 de lpt-p1-r2
+17:35:50  worker-irving  empieza a calcular el índice 4 de lpt-p1-r2
+17:36:01  worker-irving  terminó el índice 4 de lpt-p1-r2 en 10 s
+17:36:03  worker-irving  empieza a calcular el índice 5 de lpt-p1-r2
+17:36:14  worker-irving  recibe el índice 5 de lpt-p1-r2
+17:36:16  worker-irving  terminó el índice 5 de lpt-p1-r2 en 10 s
+17:36:16  worker-irving  empieza a calcular el índice 6 de lpt-p1-r2
+17:36:27  worker-irving  recibe el índice 6 de lpt-p1-r2
+17:36:29  worker-irving  terminó el índice 6 de lpt-p1-r2 en 10 s
+17:36:29  worker-irving  recibe el índice 7 de lpt-p1-r2
+17:36:31  worker-irving  empieza a calcular el índice 7 de lpt-p1-r2
+17:36:42  worker-irving  recibe el índice 7 de lpt-p1-r2
+17:36:44  worker-irving  terminó el índice 7 de lpt-p1-r2 en 11 s
+17:36:44  worker-irving  recibe el índice 8 de lpt-p1-r2
+17:36:51  worker-irving  empieza a calcular el índice 8 de lpt-p1-r2
+17:37:04  worker-irving  terminó el índice 8 de lpt-p1-r2 en 12 s
+17:37:06  worker-irving  empieza a calcular el índice 9 de lpt-p1-r2
+17:37:19  worker-irving  terminó el índice 9 de lpt-p1-r2 en 11 s
+17:37:21  worker-irving  empieza a calcular el índice 10 de lpt-p1-r2
+17:37:32  worker-irving  recibe el índice 10 de lpt-p1-r2
+17:37:35  worker-irving  terminó el índice 10 de lpt-p1-r2 en 10 s
+17:37:35  worker-irving  recibe el índice 11 de lpt-p1-r2
+17:37:37  worker-irving  empieza a calcular el índice 11 de lpt-p1-r2
+17:37:48  worker-irving  terminó el índice 11 de lpt-p1-r2 en 10 s
+17:37:48  worker-irving  recibe el índice 12 de lpt-p1-r2
+17:37:50  worker-irving  empieza a calcular el índice 12 de lpt-p1-r2
+17:38:01  worker-irving  terminó el índice 12 de lpt-p1-r2 en 10 s
+17:38:03  worker-irving  empieza a calcular el índice 13 de lpt-p1-r2
+17:38:16  worker-irving  terminó el índice 13 de lpt-p1-r2 en 11 s
+17:38:19  worker-irving  empieza a calcular el índice 14 de lpt-p1-r2
+17:38:34  worker-irving  terminó el índice 14 de lpt-p1-r2 en 13 s
+17:38:34  worker-irving  recibe el índice 15 de lpt-p1-r2
+17:38:36  worker-irving  empieza a calcular el índice 15 de lpt-p1-r2
+17:38:47  worker-irving  terminó el índice 15 de lpt-p1-r2 en 10 s
+17:38:52  worker-irving  empieza a calcular el índice 0 de block-p2-r2
+17:38:52  worker-cesar   empieza a calcular el índice 1 de block-p2-r2
+17:38:58  worker-cesar   recibe el índice 1 de block-p2-r2
+17:39:00  worker-cesar   terminó el índice 1 de block-p2-r2 en 6 s
+17:39:00  worker-cesar   empieza a calcular el índice 2 de block-p2-r2
+17:39:02  worker-irving  recibe el índice 0 de block-p2-r2
+17:39:04  worker-irving  terminó el índice 0 de block-p2-r2 en 10 s
+17:39:04  worker-irving  recibe el índice 3 de block-p2-r2
+17:39:07  worker-irving  empieza a calcular el índice 3 de block-p2-r2
+17:39:09  worker-cesar   recibe el índice 2 de block-p2-r2
+17:39:11  worker-cesar   terminó el índice 2 de block-p2-r2 en 8 s
+17:39:11  worker-cesar   recibe el índice 4 de block-p2-r2
+17:39:13  worker-cesar   empieza a calcular el índice 4 de block-p2-r2
+17:39:20  worker-irving  recibe el índice 3 de block-p2-r2
+17:39:22  worker-irving  terminó el índice 3 de block-p2-r2 en 13 s
+17:39:22  worker-irving  recibe el índice 5 de block-p2-r2
+17:39:24  worker-cesar   recibe el índice 4 de block-p2-r2
+17:39:24  worker-irving  empieza a calcular el índice 5 de block-p2-r2
+17:39:26  worker-cesar   terminó el índice 4 de block-p2-r2 en 12 s
+17:39:26  worker-cesar   recibe el índice 6 de block-p2-r2
+17:39:28  worker-cesar   empieza a calcular el índice 6 de block-p2-r2
+17:39:35  worker-irving  recibe el índice 5 de block-p2-r2
+17:39:37  worker-irving  terminó el índice 5 de block-p2-r2 en 11 s
+17:39:37  worker-cesar   terminó el índice 6 de block-p2-r2 en 9 s
+17:39:37  worker-irving  recibe el índice 7 de block-p2-r2
+17:39:39  worker-irving  empieza a calcular el índice 7 de block-p2-r2
+17:39:39  worker-cesar   empieza a calcular el índice 8 de block-p2-r2
+17:39:52  worker-cesar   terminó el índice 8 de block-p2-r2 en 12 s
+17:39:54  worker-irving  terminó el índice 7 de block-p2-r2 en 15 s
+17:39:54  worker-cesar   empieza a calcular el índice 9 de block-p2-r2
+17:39:57  worker-irving  empieza a calcular el índice 10 de block-p2-r2
+17:40:05  worker-cesar   terminó el índice 9 de block-p2-r2 en 10 s
+17:40:07  worker-cesar   empieza a calcular el índice 11 de block-p2-r2
+17:40:10  worker-irving  terminó el índice 10 de block-p2-r2 en 12 s
+17:40:12  worker-irving  empieza a calcular el índice 12 de block-p2-r2
+17:40:19  worker-cesar   terminó el índice 11 de block-p2-r2 en 10 s
+17:40:21  worker-cesar   empieza a calcular el índice 13 de block-p2-r2
+17:40:25  worker-irving  terminó el índice 12 de block-p2-r2 en 11 s
+17:40:27  worker-irving  empieza a calcular el índice 14 de block-p2-r2
+17:40:32  worker-cesar   terminó el índice 13 de block-p2-r2 en 10 s
+17:40:32  worker-cesar   recibe el índice 15 de block-p2-r2
+17:40:34  worker-cesar   empieza a calcular el índice 15 de block-p2-r2
+17:40:38  worker-irving  recibe el índice 14 de block-p2-r2
+17:40:41  worker-irving  terminó el índice 14 de block-p2-r2 en 12 s
+17:40:43  worker-cesar   terminó el índice 15 de block-p2-r2 en 9 s
+17:40:45  worker-irving  recibe el índice 0 de lpt-p2-r2
+17:40:45  worker-cesar   recibe el índice 1 de lpt-p2-r2
+17:40:47  worker-irving  empieza a calcular el índice 0 de lpt-p2-r2
+17:40:47  worker-cesar   empieza a calcular el índice 1 de lpt-p2-r2
+17:40:58  worker-cesar   terminó el índice 1 de lpt-p2-r2 en 9 s
+17:40:58  worker-cesar   recibe el índice 2 de lpt-p2-r2
+17:41:00  worker-irving  recibe el índice 0 de lpt-p2-r2
+17:41:00  worker-cesar   empieza a calcular el índice 2 de lpt-p2-r2
+17:41:02  worker-irving  terminó el índice 0 de lpt-p2-r2 en 12 s
+17:41:02  worker-irving  empieza a calcular el índice 3 de lpt-p2-r2
+17:41:09  worker-cesar   terminó el índice 2 de lpt-p2-r2 en 8 s
+17:41:11  worker-cesar   empieza a calcular el índice 4 de lpt-p2-r2
+17:41:13  worker-irving  terminó el índice 3 de lpt-p2-r2 en 9 s
+17:41:13  worker-irving  recibe el índice 5 de lpt-p2-r2
+17:41:15  worker-irving  empieza a calcular el índice 5 de lpt-p2-r2
+17:41:19  worker-cesar   recibe el índice 4 de lpt-p2-r2
+17:41:21  worker-cesar   terminó el índice 4 de lpt-p2-r2 en 8 s
+17:41:21  worker-cesar   empieza a calcular el índice 6 de lpt-p2-r2
+17:41:26  worker-irving  recibe el índice 5 de lpt-p2-r2
+17:41:28  worker-irving  terminó el índice 5 de lpt-p2-r2 en 11 s
+17:41:28  worker-irving  recibe el índice 7 de lpt-p2-r2
+17:41:30  worker-cesar   recibe el índice 6 de lpt-p2-r2
+17:41:30  worker-irving  empieza a calcular el índice 7 de lpt-p2-r2
+17:41:32  worker-cesar   terminó el índice 6 de lpt-p2-r2 en 8 s
+17:41:32  worker-cesar   recibe el índice 8 de lpt-p2-r2
+17:41:35  worker-cesar   empieza a calcular el índice 8 de lpt-p2-r2
+17:41:46  worker-cesar   recibe el índice 10 de lpt-p2-r2
+17:41:46  worker-irving  terminó el índice 7 de lpt-p2-r2 en 15 s
+17:41:46  worker-cesar   terminó el índice 8 de lpt-p2-r2 en 11 s
+17:41:46  worker-irving  recibe el índice 9 de lpt-p2-r2
+17:41:48  worker-cesar   empieza a calcular el índice 10 de lpt-p2-r2
+17:41:48  worker-irving  empieza a calcular el índice 9 de lpt-p2-r2
+17:41:57  worker-cesar   terminó el índice 10 de lpt-p2-r2 en 9 s
+17:41:59  worker-cesar   empieza a calcular el índice 11 de lpt-p2-r2
+17:42:01  worker-irving  terminó el índice 9 de lpt-p2-r2 en 13 s
+17:42:03  worker-irving  empieza a calcular el índice 12 de lpt-p2-r2
+17:42:08  worker-cesar   terminó el índice 11 de lpt-p2-r2 en 7 s
+17:42:10  worker-cesar   empieza a calcular el índice 13 de lpt-p2-r2
+17:42:14  worker-irving  recibe el índice 12 de lpt-p2-r2
+17:42:16  worker-irving  terminó el índice 12 de lpt-p2-r2 en 11 s
+17:42:16  worker-irving  recibe el índice 14 de lpt-p2-r2
+17:42:19  worker-cesar   terminó el índice 13 de lpt-p2-r2 en 7 s
+17:42:19  worker-irving  empieza a calcular el índice 14 de lpt-p2-r2
+17:42:21  worker-cesar   empieza a calcular el índice 15 de lpt-p2-r2
+17:42:30  worker-irving  recibe el índice 14 de lpt-p2-r2
+17:42:30  worker-cesar   recibe el índice 15 de lpt-p2-r2
+17:42:32  worker-irving  terminó el índice 14 de lpt-p2-r2 en 12 s
+17:42:32  worker-cesar   terminó el índice 15 de lpt-p2-r2 en 9 s
+17:42:34  worker-irving  empieza a calcular el índice 0 de block-p4-r2
+17:42:34  worker-cesar   empieza a calcular el índice 1 de block-p4-r2
+17:42:34  lider-diego    empieza a calcular el índice 2 de block-p4-r2
+17:42:34  worker-irving  empieza a calcular el índice 3 de block-p4-r2
+17:42:41  lider-diego    recibe el índice 2 de block-p4-r2
+17:42:43  lider-diego    terminó el índice 2 de block-p4-r2 en 6 s
+17:42:43  lider-diego    empieza a calcular el índice 4 de block-p4-r2
+17:42:45  worker-irving  terminó el índice 0 de block-p4-r2 en 9 s
+17:42:45  worker-cesar   recibe el índice 1 de block-p4-r2
+17:42:45  worker-irving  terminó el índice 3 de block-p4-r2 en 9 s
+17:42:47  worker-cesar   terminó el índice 1 de block-p4-r2 en 10 s
+17:42:47  worker-irving  empieza a calcular el índice 5 de block-p4-r2
+17:42:47  worker-irving  empieza a calcular el índice 6 de block-p4-r2
+17:42:47  worker-cesar   empieza a calcular el índice 7 de block-p4-r2
+17:42:49  lider-diego    recibe el índice 4 de block-p4-r2
+17:42:52  lider-diego    terminó el índice 4 de block-p4-r2 en 6 s
+17:42:52  lider-diego    empieza a calcular el índice 8 de block-p4-r2
+17:42:58  worker-irving  terminó el índice 5 de block-p4-r2 en 9 s
+17:42:58  worker-irving  recibe el índice 6 de block-p4-r2
+17:42:58  worker-cesar   terminó el índice 7 de block-p4-r2 en 10 s
+17:43:00  worker-irving  empieza a calcular el índice 10 de block-p4-r2
+17:43:00  worker-irving  empieza a calcular el índice 11 de block-p4-r2
+17:43:00  lider-diego    recibe el índice 12 de block-p4-r2
+17:43:00  worker-irving  terminó el índice 6 de block-p4-r2 en 10 s
+17:43:00  lider-diego    terminó el índice 8 de block-p4-r2 en 7 s
+17:43:00  worker-cesar   empieza a calcular el índice 9 de block-p4-r2
+17:43:02  lider-diego    empieza a calcular el índice 12 de block-p4-r2
+17:43:07  lider-diego    recibe el índice 12 de block-p4-r2
+17:43:09  worker-irving  recibe el índice 10 de block-p4-r2
+17:43:09  worker-irving  recibe el índice 11 de block-p4-r2
+17:43:09  lider-diego    terminó el índice 12 de block-p4-r2 en 4 s
+17:43:09  lider-diego    empieza a calcular el índice 13 de block-p4-r2
+17:43:11  worker-irving  terminó el índice 10 de block-p4-r2 en 9 s
+17:43:11  worker-irving  terminó el índice 11 de block-p4-r2 en 8 s
+17:43:11  worker-irving  recibe el índice 14 de block-p4-r2
+17:43:11  worker-cesar   recibe el índice 15 de block-p4-r2
+17:43:11  worker-cesar   terminó el índice 9 de block-p4-r2 en 10 s
+17:43:13  worker-irving  empieza a calcular el índice 14 de block-p4-r2
+17:43:13  worker-cesar   empieza a calcular el índice 15 de block-p4-r2
+17:43:16  lider-diego    recibe el índice 13 de block-p4-r2
+17:43:18  lider-diego    terminó el índice 13 de block-p4-r2 en 6 s
+17:43:22  worker-cesar   recibe el índice 15 de block-p4-r2
+17:43:24  worker-irving  recibe el índice 14 de block-p4-r2
+17:43:24  worker-cesar   terminó el índice 15 de block-p4-r2 en 9 s
+17:43:27  worker-irving  terminó el índice 14 de block-p4-r2 en 12 s
+17:43:29  worker-irving  empieza a calcular el índice 0 de lpt-p4-r2
+17:43:29  lider-diego    empieza a calcular el índice 1 de lpt-p4-r2
+17:43:29  worker-cesar   empieza a calcular el índice 2 de lpt-p4-r2
+17:43:29  worker-irving  empieza a calcular el índice 3 de lpt-p4-r2
+17:43:35  lider-diego    terminó el índice 1 de lpt-p4-r2 en 5 s
+17:43:37  worker-cesar   recibe el índice 2 de lpt-p4-r2
+17:43:37  lider-diego    empieza a calcular el índice 4 de lpt-p4-r2
+17:43:40  worker-irving  terminó el índice 0 de lpt-p4-r2 en 9 s
+17:43:40  worker-cesar   terminó el índice 2 de lpt-p4-r2 en 9 s
+17:43:40  worker-irving  terminó el índice 3 de lpt-p4-r2 en 10 s
+17:43:40  worker-cesar   recibe el índice 5 de lpt-p4-r2
+17:43:42  worker-cesar   empieza a calcular el índice 5 de lpt-p4-r2
+17:43:42  worker-irving  empieza a calcular el índice 6 de lpt-p4-r2
+17:43:42  worker-irving  empieza a calcular el índice 7 de lpt-p4-r2
+17:43:44  lider-diego    recibe el índice 4 de lpt-p4-r2
+17:43:46  lider-diego    terminó el índice 4 de lpt-p4-r2 en 6 s
+17:43:46  lider-diego    empieza a calcular el índice 8 de lpt-p4-r2
+17:43:50  worker-cesar   terminó el índice 5 de lpt-p4-r2 en 8 s
+17:43:53  lider-diego    recibe el índice 10 de lpt-p4-r2
+17:43:53  worker-irving  recibe el índice 6 de lpt-p4-r2
+17:43:53  worker-irving  recibe el índice 7 de lpt-p4-r2
+17:43:53  lider-diego    terminó el índice 8 de lpt-p4-r2 en 5 s
+17:43:53  worker-cesar   empieza a calcular el índice 9 de lpt-p4-r2
+17:43:55  lider-diego    empieza a calcular el índice 10 de lpt-p4-r2
+17:43:55  worker-irving  empieza a calcular el índice 11 de lpt-p4-r2
+17:43:55  worker-irving  empieza a calcular el índice 12 de lpt-p4-r2
+17:43:55  worker-irving  terminó el índice 6 de lpt-p4-r2 en 10 s
+17:43:55  worker-irving  terminó el índice 7 de lpt-p4-r2 en 10 s
+17:43:59  lider-diego    recibe el índice 10 de lpt-p4-r2
+17:44:02  lider-diego    terminó el índice 10 de lpt-p4-r2 en 5 s
+17:44:02  lider-diego    recibe el índice 13 de lpt-p4-r2
+17:44:02  worker-cesar   terminó el índice 9 de lpt-p4-r2 en 8 s
+17:44:04  lider-diego    empieza a calcular el índice 13 de lpt-p4-r2
+17:44:04  worker-cesar   empieza a calcular el índice 14 de lpt-p4-r2
+17:44:06  worker-irving  terminó el índice 11 de lpt-p4-r2 en 9 s
+17:44:06  worker-irving  terminó el índice 12 de lpt-p4-r2 en 9 s
+17:44:08  lider-diego    recibe el índice 13 de lpt-p4-r2
+17:44:08  worker-irving  empieza a calcular el índice 15 de lpt-p4-r2
+17:44:10  lider-diego    terminó el índice 13 de lpt-p4-r2 en 5 s
+17:44:10  worker-cesar   recibe el índice 14 de lpt-p4-r2
+17:44:13  worker-cesar   terminó el índice 14 de lpt-p4-r2 en 7 s
+17:44:17  worker-irving  recibe el índice 15 de lpt-p4-r2
+17:44:19  worker-irving  terminó el índice 15 de lpt-p4-r2 en 10 s
+17:44:21  worker-irving  recibe el índice 0 de block-p8-r2
+17:44:21  lider-diego    recibe el índice 1 de block-p8-r2
+17:44:21  worker-cesar   recibe el índice 2 de block-p8-r2
+17:44:21  lider-diego    recibe el índice 3 de block-p8-r2
+17:44:21  worker-cesar   recibe el índice 4 de block-p8-r2
+17:44:21  worker-irving  recibe el índice 5 de block-p8-r2
+17:44:21  worker-irving  recibe el índice 6 de block-p8-r2
+17:44:21  worker-cesar   recibe el índice 7 de block-p8-r2
+17:44:24  worker-irving  empieza a calcular el índice 0 de block-p8-r2
+17:44:24  lider-diego    empieza a calcular el índice 1 de block-p8-r2
+17:44:24  worker-cesar   empieza a calcular el índice 2 de block-p8-r2
+17:44:24  lider-diego    empieza a calcular el índice 3 de block-p8-r2
+17:44:24  worker-cesar   empieza a calcular el índice 4 de block-p8-r2
+17:44:24  worker-irving  empieza a calcular el índice 5 de block-p8-r2
+17:44:24  worker-irving  empieza a calcular el índice 6 de block-p8-r2
+17:44:24  worker-cesar   empieza a calcular el índice 7 de block-p8-r2
+17:44:30  lider-diego    terminó el índice 1 de block-p8-r2 en 6 s
+17:44:30  lider-diego    terminó el índice 3 de block-p8-r2 en 6 s
+17:44:30  worker-cesar   recibe el índice 7 de block-p8-r2
+17:44:30  lider-diego    recibe el índice 8 de block-p8-r2
+17:44:30  lider-diego    recibe el índice 9 de block-p8-r2
+17:44:32  worker-irving  terminó el índice 0 de block-p8-r2 en 8 s
+17:44:32  worker-cesar   empieza a calcular el índice 10 de block-p8-r2
+17:44:32  worker-irving  recibe el índice 11 de block-p8-r2
+17:44:32  worker-cesar   recibe el índice 2 de block-p8-r2
+17:44:32  worker-cesar   terminó el índice 4 de block-p8-r2 en 9 s
+17:44:32  worker-irving  terminó el índice 5 de block-p8-r2 en 8 s
+17:44:32  worker-irving  recibe el índice 6 de block-p8-r2
+17:44:32  worker-cesar   terminó el índice 7 de block-p8-r2 en 7 s
+17:44:32  lider-diego    empieza a calcular el índice 8 de block-p8-r2
+17:44:32  lider-diego    empieza a calcular el índice 9 de block-p8-r2
+17:44:35  worker-irving  empieza a calcular el índice 11 de block-p8-r2
+17:44:35  worker-irving  empieza a calcular el índice 12 de block-p8-r2
+17:44:35  worker-cesar   empieza a calcular el índice 13 de block-p8-r2
+17:44:35  worker-irving  recibe el índice 14 de block-p8-r2
+17:44:35  worker-cesar   recibe el índice 15 de block-p8-r2
+17:44:35  worker-cesar   terminó el índice 2 de block-p8-r2 en 10 s
+17:44:35  worker-irving  terminó el índice 6 de block-p8-r2 en 9 s
+17:44:37  worker-irving  empieza a calcular el índice 14 de block-p8-r2
+17:44:37  worker-cesar   empieza a calcular el índice 15 de block-p8-r2
+17:44:39  lider-diego    recibe el índice 8 de block-p8-r2
+17:44:39  lider-diego    recibe el índice 9 de block-p8-r2
+17:44:41  lider-diego    terminó el índice 8 de block-p8-r2 en 7 s
+17:44:41  lider-diego    terminó el índice 9 de block-p8-r2 en 7 s
+17:44:44  worker-cesar   terminó el índice 10 de block-p8-r2 en 10 s
+17:44:44  worker-irving  terminó el índice 11 de block-p8-r2 en 8 s
+17:44:44  worker-irving  terminó el índice 12 de block-p8-r2 en 8 s
+17:44:44  worker-cesar   recibe el índice 15 de block-p8-r2
+17:44:46  worker-cesar   terminó el índice 13 de block-p8-r2 en 9 s
+17:44:46  worker-irving  terminó el índice 14 de block-p8-r2 en 8 s
+17:44:46  worker-cesar   terminó el índice 15 de block-p8-r2 en 8 s
+17:44:50  worker-irving  empieza a calcular el índice 0 de lpt-p8-r2
+17:44:50  worker-cesar   empieza a calcular el índice 1 de lpt-p8-r2
+17:44:50  lider-diego    empieza a calcular el índice 2 de lpt-p8-r2
+17:44:50  worker-cesar   empieza a calcular el índice 3 de lpt-p8-r2
+17:44:50  worker-irving  empieza a calcular el índice 4 de lpt-p8-r2
+17:44:50  worker-irving  empieza a calcular el índice 5 de lpt-p8-r2
+17:44:50  lider-diego    empieza a calcular el índice 6 de lpt-p8-r2
+17:44:50  worker-cesar   empieza a calcular el índice 7 de lpt-p8-r2
+17:44:57  lider-diego    terminó el índice 2 de lpt-p8-r2 en 6 s
+17:44:57  lider-diego    terminó el índice 6 de lpt-p8-r2 en 6 s
+17:44:59  lider-diego    empieza a calcular el índice 8 de lpt-p8-r2
+17:44:59  lider-diego    empieza a calcular el índice 9 de lpt-p8-r2
+17:45:01  worker-irving  terminó el índice 0 de lpt-p8-r2 en 10 s
+17:45:01  worker-cesar   recibe el índice 1 de lpt-p8-r2
+17:45:01  worker-cesar   recibe el índice 3 de lpt-p8-r2
+17:45:01  worker-irving  terminó el índice 4 de lpt-p8-r2 en 10 s
+17:45:01  worker-irving  terminó el índice 5 de lpt-p8-r2 en 10 s
+17:45:01  worker-cesar   recibe el índice 7 de lpt-p8-r2
+17:45:03  worker-cesar   terminó el índice 1 de lpt-p8-r2 en 11 s
+17:45:03  worker-irving  empieza a calcular el índice 10 de lpt-p8-r2
+17:45:03  worker-irving  empieza a calcular el índice 11 de lpt-p8-r2
+17:45:03  worker-irving  empieza a calcular el índice 12 de lpt-p8-r2
+17:45:03  worker-cesar   empieza a calcular el índice 13 de lpt-p8-r2
+17:45:03  worker-cesar   empieza a calcular el índice 14 de lpt-p8-r2
+17:45:03  worker-cesar   empieza a calcular el índice 15 de lpt-p8-r2
+17:45:03  worker-cesar   terminó el índice 3 de lpt-p8-r2 en 11 s
+17:45:03  worker-cesar   terminó el índice 7 de lpt-p8-r2 en 11 s
+17:45:06  lider-diego    terminó el índice 8 de lpt-p8-r2 en 5 s
+17:45:06  lider-diego    terminó el índice 9 de lpt-p8-r2 en 6 s
+17:45:14  worker-cesar   recibe el índice 13 de lpt-p8-r2
+17:45:14  worker-cesar   recibe el índice 14 de lpt-p8-r2
+17:45:14  worker-cesar   recibe el índice 15 de lpt-p8-r2
+17:45:17  worker-irving  terminó el índice 10 de lpt-p8-r2 en 12 s
+17:45:17  worker-irving  terminó el índice 11 de lpt-p8-r2 en 12 s
+17:45:17  worker-irving  terminó el índice 12 de lpt-p8-r2 en 13 s
+17:45:17  worker-cesar   terminó el índice 13 de lpt-p8-r2 en 10 s
+17:45:17  worker-cesar   terminó el índice 14 de lpt-p8-r2 en 10 s
+17:45:17  worker-cesar   terminó el índice 15 de lpt-p8-r2 en 10 s
+17:45:19  worker-irving  recibe el índice 0 de block-p16-r2
+17:45:19  lider-diego    recibe el índice 1 de block-p16-r2
+17:45:19  worker-irving  recibe el índice 10 de block-p16-r2
+17:45:19  lider-diego    recibe el índice 11 de block-p16-r2
+17:45:19  worker-cesar   recibe el índice 12 de block-p16-r2
+17:45:19  worker-cesar   recibe el índice 13 de block-p16-r2
+17:45:19  worker-cesar   recibe el índice 14 de block-p16-r2
+17:45:19  worker-irving  recibe el índice 15 de block-p16-r2
+17:45:19  worker-cesar   recibe el índice 2 de block-p16-r2
+17:45:19  worker-irving  recibe el índice 3 de block-p16-r2
+17:45:19  worker-cesar   recibe el índice 4 de block-p16-r2
+17:45:19  worker-irving  recibe el índice 5 de block-p16-r2
+17:45:19  lider-diego    recibe el índice 6 de block-p16-r2
+17:45:19  lider-diego    recibe el índice 7 de block-p16-r2
+17:45:19  worker-irving  recibe el índice 8 de block-p16-r2
+17:45:19  lider-diego    recibe el índice 9 de block-p16-r2
+17:45:21  worker-irving  empieza a calcular el índice 0 de block-p16-r2
+17:45:21  lider-diego    empieza a calcular el índice 1 de block-p16-r2
+17:45:21  worker-irving  empieza a calcular el índice 10 de block-p16-r2
+17:45:21  lider-diego    empieza a calcular el índice 11 de block-p16-r2
+17:45:21  worker-cesar   empieza a calcular el índice 12 de block-p16-r2
+17:45:21  worker-cesar   empieza a calcular el índice 13 de block-p16-r2
+17:45:21  worker-cesar   empieza a calcular el índice 14 de block-p16-r2
+17:45:21  worker-irving  empieza a calcular el índice 15 de block-p16-r2
+17:45:21  worker-cesar   empieza a calcular el índice 2 de block-p16-r2
+17:45:21  worker-irving  empieza a calcular el índice 3 de block-p16-r2
+17:45:21  worker-cesar   empieza a calcular el índice 4 de block-p16-r2
+17:45:21  worker-irving  empieza a calcular el índice 5 de block-p16-r2
+17:45:21  lider-diego    empieza a calcular el índice 6 de block-p16-r2
+17:45:21  lider-diego    empieza a calcular el índice 7 de block-p16-r2
+17:45:21  worker-irving  empieza a calcular el índice 8 de block-p16-r2
+17:45:21  lider-diego    empieza a calcular el índice 9 de block-p16-r2
+17:45:31  lider-diego    terminó el índice 1 de block-p16-r2 en 8 s
+17:45:31  lider-diego    terminó el índice 11 de block-p16-r2 en 8 s
+17:45:31  lider-diego    recibe el índice 6 de block-p16-r2
+17:45:31  lider-diego    terminó el índice 7 de block-p16-r2 en 8 s
+17:45:31  lider-diego    recibe el índice 9 de block-p16-r2
+17:45:33  worker-irving  recibe el índice 0 de block-p16-r2
+17:45:33  worker-cesar   terminó el índice 12 de block-p16-r2 en 12 s
+17:45:33  worker-cesar   recibe el índice 14 de block-p16-r2
+17:45:33  worker-cesar   recibe el índice 2 de block-p16-r2
+17:45:33  worker-irving  recibe el índice 3 de block-p16-r2
+17:45:33  worker-cesar   recibe el índice 4 de block-p16-r2
+17:45:33  worker-irving  recibe el índice 5 de block-p16-r2
+17:45:33  lider-diego    terminó el índice 6 de block-p16-r2 en 9 s
+17:45:33  lider-diego    terminó el índice 9 de block-p16-r2 en 9 s
+17:45:35  worker-irving  terminó el índice 0 de block-p16-r2 en 13 s
+17:45:35  worker-irving  terminó el índice 10 de block-p16-r2 en 13 s
+17:45:35  worker-cesar   terminó el índice 13 de block-p16-r2 en 13 s
+17:45:35  worker-cesar   terminó el índice 14 de block-p16-r2 en 13 s
+17:45:35  worker-irving  terminó el índice 15 de block-p16-r2 en 12 s
+17:45:35  worker-cesar   terminó el índice 2 de block-p16-r2 en 13 s
+17:45:35  worker-irving  terminó el índice 3 de block-p16-r2 en 12 s
+17:45:35  worker-cesar   terminó el índice 4 de block-p16-r2 en 13 s
+17:45:35  worker-irving  terminó el índice 5 de block-p16-r2 en 11 s
+17:45:35  worker-irving  terminó el índice 8 de block-p16-r2 en 13 s
+17:45:40  worker-irving  empieza a calcular el índice 0 de lpt-p16-r2
+17:45:40  worker-cesar   empieza a calcular el índice 1 de lpt-p16-r2
+17:45:40  lider-diego    empieza a calcular el índice 10 de lpt-p16-r2
+17:45:40  lider-diego    empieza a calcular el índice 11 de lpt-p16-r2
+17:45:40  worker-cesar   empieza a calcular el índice 12 de lpt-p16-r2
+17:45:40  worker-irving  empieza a calcular el índice 13 de lpt-p16-r2
+17:45:40  worker-cesar   empieza a calcular el índice 14 de lpt-p16-r2
+17:45:40  worker-irving  recibe el índice 15 de lpt-p16-r2
+17:45:40  lider-diego    empieza a calcular el índice 2 de lpt-p16-r2
+17:45:40  worker-irving  empieza a calcular el índice 3 de lpt-p16-r2
+17:45:40  lider-diego    empieza a calcular el índice 4 de lpt-p16-r2
+17:45:40  worker-cesar   empieza a calcular el índice 5 de lpt-p16-r2
+17:45:40  worker-irving  empieza a calcular el índice 6 de lpt-p16-r2
+17:45:40  lider-diego    empieza a calcular el índice 7 de lpt-p16-r2
+17:45:40  worker-irving  recibe el índice 8 de lpt-p16-r2
+17:45:40  worker-cesar   empieza a calcular el índice 9 de lpt-p16-r2
+17:45:42  worker-irving  empieza a calcular el índice 15 de lpt-p16-r2
+17:45:42  worker-irving  empieza a calcular el índice 8 de lpt-p16-r2
+17:45:49  lider-diego    terminó el índice 10 de lpt-p16-r2 en 8 s
+17:45:49  lider-diego    terminó el índice 11 de lpt-p16-r2 en 8 s
+17:45:49  lider-diego    terminó el índice 2 de lpt-p16-r2 en 8 s
+17:45:49  lider-diego    terminó el índice 4 de lpt-p16-r2 en 8 s
+17:45:49  lider-diego    terminó el índice 7 de lpt-p16-r2 en 8 s
+17:45:51  worker-cesar   recibe el índice 14 de lpt-p16-r2
+17:45:54  worker-irving  terminó el índice 0 de lpt-p16-r2 en 12 s
+17:45:54  worker-cesar   terminó el índice 1 de lpt-p16-r2 en 12 s
+17:45:54  worker-cesar   recibe el índice 12 de lpt-p16-r2
+17:45:54  worker-irving  terminó el índice 13 de lpt-p16-r2 en 13 s
+17:45:54  worker-cesar   terminó el índice 14 de lpt-p16-r2 en 10 s
+17:45:54  worker-irving  recibe el índice 15 de lpt-p16-r2
+17:45:54  worker-irving  recibe el índice 3 de lpt-p16-r2
+17:45:54  worker-cesar   recibe el índice 5 de lpt-p16-r2
+17:45:54  worker-irving  terminó el índice 6 de lpt-p16-r2 en 12 s
+17:45:54  worker-irving  recibe el índice 8 de lpt-p16-r2
+17:45:54  worker-cesar   recibe el índice 9 de lpt-p16-r2
+17:45:56  worker-cesar   terminó el índice 12 de lpt-p16-r2 en 13 s
+17:45:56  worker-irving  terminó el índice 15 de lpt-p16-r2 en 13 s
+17:45:56  worker-irving  terminó el índice 3 de lpt-p16-r2 en 13 s
+17:45:56  worker-cesar   terminó el índice 5 de lpt-p16-r2 en 13 s
+17:45:56  worker-irving  terminó el índice 8 de lpt-p16-r2 en 12 s
+17:45:56  worker-cesar   terminó el índice 9 de lpt-p16-r2 en 13 s
+17:45:58  worker-irving  empieza a calcular el índice 0 de block-p1-r3
+17:46:11  worker-irving  recibe el índice 0 de block-p1-r3
+17:46:13  worker-irving  terminó el índice 0 de block-p1-r3 en 13 s
+17:46:13  worker-irving  recibe el índice 1 de block-p1-r3
+17:46:15  worker-irving  empieza a calcular el índice 1 de block-p1-r3
+17:46:28  worker-irving  terminó el índice 1 de block-p1-r3 en 13 s
+17:46:30  worker-irving  empieza a calcular el índice 2 de block-p1-r3
+17:46:43  worker-irving  recibe el índice 2 de block-p1-r3
+17:46:45  worker-irving  terminó el índice 2 de block-p1-r3 en 12 s
+17:46:45  worker-irving  recibe el índice 3 de block-p1-r3
+17:46:47  worker-irving  empieza a calcular el índice 3 de block-p1-r3
+17:47:00  worker-irving  recibe el índice 3 de block-p1-r3
+17:47:02  worker-irving  terminó el índice 3 de block-p1-r3 en 14 s
+17:47:02  worker-irving  recibe el índice 4 de block-p1-r3
+17:47:04  worker-irving  empieza a calcular el índice 4 de block-p1-r3
+17:47:15  worker-irving  recibe el índice 4 de block-p1-r3
+17:47:17  worker-irving  terminó el índice 4 de block-p1-r3 en 11 s
+17:47:17  worker-irving  recibe el índice 5 de block-p1-r3
+17:47:19  worker-irving  empieza a calcular el índice 5 de block-p1-r3
+17:47:30  worker-irving  recibe el índice 5 de block-p1-r3
+17:47:32  worker-irving  terminó el índice 5 de block-p1-r3 en 11 s
+17:47:32  worker-irving  recibe el índice 6 de block-p1-r3
+17:47:34  worker-irving  empieza a calcular el índice 6 de block-p1-r3
+17:47:45  worker-irving  recibe el índice 6 de block-p1-r3
+17:47:47  worker-irving  terminó el índice 6 de block-p1-r3 en 11 s
+17:47:47  worker-irving  recibe el índice 7 de block-p1-r3
+17:47:50  worker-irving  empieza a calcular el índice 7 de block-p1-r3
+17:48:00  worker-irving  recibe el índice 7 de block-p1-r3
+17:48:03  worker-irving  terminó el índice 7 de block-p1-r3 en 11 s
+17:48:03  worker-irving  recibe el índice 8 de block-p1-r3
+17:48:05  worker-irving  empieza a calcular el índice 8 de block-p1-r3
+17:48:16  worker-irving  recibe el índice 8 de block-p1-r3
+17:48:18  worker-irving  terminó el índice 8 de block-p1-r3 en 11 s
+17:48:18  worker-irving  empieza a calcular el índice 9 de block-p1-r3
+17:48:31  worker-irving  terminó el índice 9 de block-p1-r3 en 11 s
+17:48:33  worker-irving  empieza a calcular el índice 10 de block-p1-r3
+17:48:46  worker-irving  terminó el índice 10 de block-p1-r3 en 11 s
+17:48:48  worker-irving  empieza a calcular el índice 11 de block-p1-r3
+17:49:02  worker-irving  terminó el índice 11 de block-p1-r3 en 11 s
+17:49:04  worker-irving  empieza a calcular el índice 12 de block-p1-r3
+17:49:17  worker-irving  recibe el índice 12 de block-p1-r3
+17:49:19  worker-irving  terminó el índice 12 de block-p1-r3 en 12 s
+17:49:19  worker-irving  empieza a calcular el índice 13 de block-p1-r3
+17:49:32  worker-irving  recibe el índice 13 de block-p1-r3
+17:49:35  worker-irving  terminó el índice 13 de block-p1-r3 en 13 s
+17:49:35  worker-irving  recibe el índice 14 de block-p1-r3
+17:49:37  worker-irving  empieza a calcular el índice 14 de block-p1-r3
+17:49:48  worker-irving  recibe el índice 14 de block-p1-r3
+17:49:50  worker-irving  terminó el índice 14 de block-p1-r3 en 12 s
+17:49:50  worker-irving  empieza a calcular el índice 15 de block-p1-r3
+17:50:01  worker-irving  recibe el índice 15 de block-p1-r3
+17:50:04  worker-irving  terminó el índice 15 de block-p1-r3 en 10 s
+17:50:06  worker-irving  recibe el índice 0 de lpt-p1-r3
+17:50:08  worker-irving  empieza a calcular el índice 0 de lpt-p1-r3
+17:50:14  worker-irving  recibe el índice 0 de lpt-p1-r3
+17:50:16  worker-irving  terminó el índice 0 de lpt-p1-r3 en 8 s
+17:50:16  worker-irving  recibe el índice 1 de lpt-p1-r3
+17:50:18  worker-irving  empieza a calcular el índice 1 de lpt-p1-r3
+17:50:27  worker-irving  terminó el índice 1 de lpt-p1-r3 en 7 s
+17:50:29  worker-irving  empieza a calcular el índice 2 de lpt-p1-r3
+17:50:38  worker-irving  terminó el índice 2 de lpt-p1-r3 en 8 s
+17:50:40  worker-irving  empieza a calcular el índice 3 de lpt-p1-r3
+17:50:46  worker-irving  recibe el índice 3 de lpt-p1-r3
+17:50:48  worker-irving  terminó el índice 3 de lpt-p1-r3 en 7 s
+17:50:48  worker-irving  recibe el índice 4 de lpt-p1-r3
+17:50:51  worker-irving  empieza a calcular el índice 4 de lpt-p1-r3
+17:50:59  worker-irving  terminó el índice 4 de lpt-p1-r3 en 8 s
+17:50:59  worker-irving  recibe el índice 5 de lpt-p1-r3
+17:51:01  worker-irving  empieza a calcular el índice 5 de lpt-p1-r3
+17:51:10  worker-irving  recibe el índice 5 de lpt-p1-r3
+17:51:12  worker-irving  terminó el índice 5 de lpt-p1-r3 en 8 s
+17:51:12  worker-irving  recibe el índice 6 de lpt-p1-r3
+17:51:14  worker-irving  empieza a calcular el índice 6 de lpt-p1-r3
+17:51:23  worker-irving  terminó el índice 6 de lpt-p1-r3 en 9 s
+17:51:25  worker-irving  empieza a calcular el índice 7 de lpt-p1-r3
+17:51:34  worker-irving  terminó el índice 7 de lpt-p1-r3 en 8 s
+17:51:36  worker-irving  empieza a calcular el índice 8 de lpt-p1-r3
+17:51:45  worker-irving  recibe el índice 8 de lpt-p1-r3
+17:51:47  worker-irving  terminó el índice 8 de lpt-p1-r3 en 8 s
+17:51:47  worker-irving  recibe el índice 9 de lpt-p1-r3
+17:51:49  worker-irving  empieza a calcular el índice 9 de lpt-p1-r3
+17:51:58  worker-irving  terminó el índice 9 de lpt-p1-r3 en 9 s
+17:52:00  worker-irving  empieza a calcular el índice 10 de lpt-p1-r3
+17:52:09  worker-irving  recibe el índice 10 de lpt-p1-r3
+17:52:11  worker-irving  terminó el índice 10 de lpt-p1-r3 en 8 s
+17:52:11  worker-irving  recibe el índice 11 de lpt-p1-r3
+17:52:13  worker-irving  empieza a calcular el índice 11 de lpt-p1-r3
+17:52:22  worker-irving  terminó el índice 11 de lpt-p1-r3 en 9 s
+17:52:24  worker-irving  empieza a calcular el índice 12 de lpt-p1-r3
+17:52:33  worker-irving  recibe el índice 12 de lpt-p1-r3
+17:52:35  worker-irving  terminó el índice 12 de lpt-p1-r3 en 9 s
+17:52:35  worker-irving  recibe el índice 13 de lpt-p1-r3
+17:52:37  worker-irving  empieza a calcular el índice 13 de lpt-p1-r3
+17:52:44  worker-irving  recibe el índice 13 de lpt-p1-r3
+17:52:46  worker-irving  terminó el índice 13 de lpt-p1-r3 en 8 s
+17:52:46  worker-irving  recibe el índice 14 de lpt-p1-r3
+17:52:48  worker-irving  empieza a calcular el índice 14 de lpt-p1-r3
+17:52:55  worker-irving  recibe el índice 14 de lpt-p1-r3
+17:52:57  worker-irving  terminó el índice 14 de lpt-p1-r3 en 8 s
+17:52:57  worker-irving  recibe el índice 15 de lpt-p1-r3
+17:52:59  worker-irving  empieza a calcular el índice 15 de lpt-p1-r3
+17:53:08  worker-irving  terminó el índice 15 de lpt-p1-r3 en 7 s
+17:53:12  worker-irving  empieza a calcular el índice 0 de block-p2-r3
+17:53:12  worker-cesar   empieza a calcular el índice 1 de block-p2-r3
+17:53:21  worker-irving  terminó el índice 0 de block-p2-r3 en 7 s
+17:53:23  worker-irving  empieza a calcular el índice 2 de block-p2-r3
+17:53:25  worker-cesar   terminó el índice 1 de block-p2-r3 en 11 s
+17:53:27  worker-cesar   empieza a calcular el índice 3 de block-p2-r3
+17:53:32  worker-irving  recibe el índice 2 de block-p2-r3
+17:53:34  worker-irving  terminó el índice 2 de block-p2-r3 en 7 s
+17:53:34  worker-irving  empieza a calcular el índice 4 de block-p2-r3
+17:53:40  worker-cesar   terminó el índice 3 de block-p2-r3 en 11 s
+17:53:43  worker-irving  terminó el índice 4 de block-p2-r3 en 6 s
+17:53:43  worker-cesar   empieza a calcular el índice 5 de block-p2-r3
+17:53:43  worker-irving  recibe el índice 6 de block-p2-r3
+17:53:45  worker-irving  empieza a calcular el índice 6 de block-p2-r3
+17:53:51  worker-irving  recibe el índice 6 de block-p2-r3
+17:53:53  worker-irving  terminó el índice 6 de block-p2-r3 en 7 s
+17:53:53  worker-irving  recibe el índice 7 de block-p2-r3
+17:53:55  worker-irving  empieza a calcular el índice 7 de block-p2-r3
+17:53:58  worker-cesar   terminó el índice 5 de block-p2-r3 en 13 s
+17:54:00  worker-cesar   empieza a calcular el índice 8 de block-p2-r3
+17:54:04  worker-irving  terminó el índice 7 de block-p2-r3 en 8 s
+17:54:06  worker-irving  empieza a calcular el índice 9 de block-p2-r3
+17:54:15  worker-cesar   recibe el índice 8 de block-p2-r3
+17:54:15  worker-irving  terminó el índice 9 de block-p2-r3 en 7 s
+17:54:17  worker-irving  empieza a calcular el índice 10 de block-p2-r3
+17:54:17  worker-cesar   empieza a calcular el índice 11 de block-p2-r3
+17:54:17  worker-cesar   terminó el índice 8 de block-p2-r3 en 15 s
+17:54:28  worker-irving  recibe el índice 10 de block-p2-r3
+17:54:30  worker-irving  terminó el índice 10 de block-p2-r3 en 10 s
+17:54:30  worker-irving  recibe el índice 12 de block-p2-r3
+17:54:32  worker-cesar   recibe el índice 11 de block-p2-r3
+17:54:32  worker-irving  empieza a calcular el índice 12 de block-p2-r3
+17:54:35  worker-cesar   terminó el índice 11 de block-p2-r3 en 14 s
+17:54:35  worker-cesar   recibe el índice 13 de block-p2-r3
+17:54:37  worker-cesar   empieza a calcular el índice 13 de block-p2-r3
+17:54:41  worker-irving  recibe el índice 12 de block-p2-r3
+17:54:43  worker-irving  terminó el índice 12 de block-p2-r3 en 9 s
+17:54:43  worker-irving  recibe el índice 14 de block-p2-r3
+17:54:46  worker-irving  empieza a calcular el índice 14 de block-p2-r3
+17:54:52  worker-cesar   recibe el índice 13 de block-p2-r3
+17:54:54  worker-cesar   terminó el índice 13 de block-p2-r3 en 15 s
+17:54:54  worker-cesar   empieza a calcular el índice 15 de block-p2-r3
+17:54:57  worker-irving  terminó el índice 14 de block-p2-r3 en 10 s
+17:55:08  worker-cesar   terminó el índice 15 de block-p2-r3 en 11 s
+17:55:10  worker-irving  recibe el índice 0 de lpt-p2-r3
+17:55:10  worker-cesar   recibe el índice 1 de lpt-p2-r3
+17:55:12  worker-irving  empieza a calcular el índice 0 de lpt-p2-r3
+17:55:12  worker-cesar   empieza a calcular el índice 1 de lpt-p2-r3
+17:55:18  worker-irving  recibe el índice 0 de lpt-p2-r3
+17:55:20  worker-irving  terminó el índice 0 de lpt-p2-r3 en 7 s
+17:55:20  worker-irving  recibe el índice 2 de lpt-p2-r3
+17:55:23  worker-irving  empieza a calcular el índice 2 de lpt-p2-r3
+17:55:25  worker-cesar   terminó el índice 1 de lpt-p2-r3 en 11 s
+17:55:27  worker-cesar   empieza a calcular el índice 3 de lpt-p2-r3
+17:55:29  worker-irving  recibe el índice 2 de lpt-p2-r3
+17:55:31  worker-irving  terminó el índice 2 de lpt-p2-r3 en 6 s
+17:55:31  worker-irving  empieza a calcular el índice 4 de lpt-p2-r3
+17:55:40  worker-cesar   recibe el índice 3 de lpt-p2-r3
+17:55:42  worker-cesar   terminó el índice 3 de lpt-p2-r3 en 13 s
+17:55:42  worker-irving  recibe el índice 4 de lpt-p2-r3
+17:55:42  worker-cesar   recibe el índice 5 de lpt-p2-r3
+17:55:44  worker-irving  terminó el índice 4 de lpt-p2-r3 en 10 s
+17:55:44  worker-cesar   empieza a calcular el índice 5 de lpt-p2-r3
+17:55:44  worker-irving  recibe el índice 6 de lpt-p2-r3
+17:55:46  worker-irving  empieza a calcular el índice 6 de lpt-p2-r3
+17:55:57  worker-irving  recibe el índice 6 de lpt-p2-r3
+17:55:59  worker-cesar   recibe el índice 5 de lpt-p2-r3
+17:55:59  worker-irving  terminó el índice 6 de lpt-p2-r3 en 12 s
+17:55:59  worker-irving  recibe el índice 7 de lpt-p2-r3
+17:56:01  worker-cesar   terminó el índice 5 de lpt-p2-r3 en 15 s
+17:56:01  worker-irving  empieza a calcular el índice 7 de lpt-p2-r3
+17:56:01  worker-cesar   empieza a calcular el índice 8 de lpt-p2-r3
+17:56:10  worker-irving  recibe el índice 7 de lpt-p2-r3
+17:56:12  worker-irving  terminó el índice 7 de lpt-p2-r3 en 9 s
+17:56:12  worker-irving  empieza a calcular el índice 9 de lpt-p2-r3
+17:56:14  worker-cesar   recibe el índice 8 de lpt-p2-r3
+17:56:17  worker-cesar   recibe el índice 10 de lpt-p2-r3
+17:56:17  worker-cesar   terminó el índice 8 de lpt-p2-r3 en 12 s
+17:56:19  worker-cesar   empieza a calcular el índice 10 de lpt-p2-r3
+17:56:23  worker-irving  recibe el índice 9 de lpt-p2-r3
+17:56:25  worker-irving  empieza a calcular el índice 11 de lpt-p2-r3
+17:56:25  worker-irving  terminó el índice 9 de lpt-p2-r3 en 9 s
+17:56:32  worker-cesar   terminó el índice 10 de lpt-p2-r3 en 12 s
+17:56:34  worker-cesar   empieza a calcular el índice 12 de lpt-p2-r3
+17:56:36  worker-irving  terminó el índice 11 de lpt-p2-r3 en 9 s
+17:56:38  worker-irving  empieza a calcular el índice 13 de lpt-p2-r3
+17:56:47  worker-cesar   recibe el índice 12 de lpt-p2-r3
+17:56:49  worker-cesar   terminó el índice 12 de lpt-p2-r3 en 13 s
+17:56:49  worker-irving  terminó el índice 13 de lpt-p2-r3 en 10 s
+17:56:49  worker-irving  recibe el índice 14 de lpt-p2-r3
+17:56:49  worker-cesar   recibe el índice 15 de lpt-p2-r3
+17:56:52  worker-irving  empieza a calcular el índice 14 de lpt-p2-r3
+17:56:52  worker-cesar   empieza a calcular el índice 15 de lpt-p2-r3
+17:57:00  worker-irving  terminó el índice 14 de lpt-p2-r3 en 9 s
+17:57:05  worker-cesar   terminó el índice 15 de lpt-p2-r3 en 13 s
+17:57:09  worker-irving  empieza a calcular el índice 0 de block-p4-r3
+17:57:09  lider-diego    empieza a calcular el índice 1 de block-p4-r3
+17:57:09  worker-cesar   empieza a calcular el índice 2 de block-p4-r3
+17:57:09  worker-irving  empieza a calcular el índice 3 de block-p4-r3
+17:57:16  lider-diego    recibe el índice 1 de block-p4-r3
+17:57:18  lider-diego    terminó el índice 1 de block-p4-r3 en 6 s
+17:57:18  lider-diego    empieza a calcular el índice 4 de block-p4-r3
+17:57:22  worker-irving  terminó el índice 0 de block-p4-r3 en 10 s
+17:57:22  worker-irving  terminó el índice 3 de block-p4-r3 en 10 s
+17:57:24  lider-diego    recibe el índice 4 de block-p4-r3
+17:57:24  worker-irving  empieza a calcular el índice 5 de block-p4-r3
+17:57:24  worker-irving  empieza a calcular el índice 6 de block-p4-r3
+17:57:26  lider-diego    terminó el índice 4 de block-p4-r3 en 6 s
+17:57:26  lider-diego    recibe el índice 7 de block-p4-r3
+17:57:28  worker-cesar   terminó el índice 2 de block-p4-r3 en 17 s
+17:57:28  lider-diego    empieza a calcular el índice 7 de block-p4-r3
+17:57:31  worker-cesar   empieza a calcular el índice 8 de block-p4-r3
+17:57:35  lider-diego    terminó el índice 7 de block-p4-r3 en 5 s
+17:57:37  lider-diego    empieza a calcular el índice 9 de block-p4-r3
+17:57:41  worker-irving  recibe el índice 5 de block-p4-r3
+17:57:41  worker-irving  recibe el índice 6 de block-p4-r3
+17:57:44  worker-irving  empieza a calcular el índice 10 de block-p4-r3
+17:57:44  lider-diego    recibe el índice 11 de block-p4-r3
+17:57:44  worker-irving  recibe el índice 12 de block-p4-r3
+17:57:44  worker-irving  terminó el índice 5 de block-p4-r3 en 16 s
+17:57:44  worker-irving  terminó el índice 6 de block-p4-r3 en 17 s
+17:57:44  worker-cesar   recibe el índice 8 de block-p4-r3
+17:57:44  lider-diego    terminó el índice 9 de block-p4-r3 en 6 s
+17:57:46  lider-diego    empieza a calcular el índice 11 de block-p4-r3
+17:57:46  worker-irving  empieza a calcular el índice 12 de block-p4-r3
+17:57:46  worker-cesar   recibe el índice 13 de block-p4-r3
+17:57:46  worker-cesar   terminó el índice 8 de block-p4-r3 en 13 s
+17:57:48  worker-cesar   empieza a calcular el índice 13 de block-p4-r3
+17:57:50  lider-diego    recibe el índice 11 de block-p4-r3
+17:57:52  lider-diego    terminó el índice 11 de block-p4-r3 en 5 s
+17:57:52  lider-diego    recibe el índice 14 de block-p4-r3
+17:57:55  lider-diego    empieza a calcular el índice 14 de block-p4-r3
+17:57:57  worker-irving  recibe el índice 12 de block-p4-r3
+17:57:59  worker-irving  terminó el índice 10 de block-p4-r3 en 13 s
+17:57:59  worker-irving  terminó el índice 12 de block-p4-r3 en 12 s
+17:57:59  worker-irving  recibe el índice 15 de block-p4-r3
+17:58:01  worker-cesar   terminó el índice 13 de block-p4-r3 en 13 s
+17:58:01  lider-diego    terminó el índice 14 de block-p4-r3 en 6 s
+17:58:01  worker-irving  empieza a calcular el índice 15 de block-p4-r3
+17:58:15  worker-irving  terminó el índice 15 de block-p4-r3 en 13 s
+17:58:17  worker-irving  recibe el índice 0 de lpt-p4-r3
+17:58:17  worker-cesar   recibe el índice 1 de lpt-p4-r3
+17:58:17  lider-diego    recibe el índice 2 de lpt-p4-r3
+17:58:17  worker-irving  recibe el índice 3 de lpt-p4-r3
+17:58:19  worker-irving  empieza a calcular el índice 0 de lpt-p4-r3
+17:58:19  worker-cesar   empieza a calcular el índice 1 de lpt-p4-r3
+17:58:19  lider-diego    empieza a calcular el índice 2 de lpt-p4-r3
+17:58:19  worker-irving  empieza a calcular el índice 3 de lpt-p4-r3
+17:58:23  lider-diego    recibe el índice 2 de lpt-p4-r3
+17:58:25  lider-diego    terminó el índice 2 de lpt-p4-r3 en 5 s
+17:58:25  lider-diego    recibe el índice 4 de lpt-p4-r3
+17:58:28  worker-irving  recibe el índice 0 de lpt-p4-r3
+17:58:28  worker-irving  recibe el índice 3 de lpt-p4-r3
+17:58:28  lider-diego    empieza a calcular el índice 4 de lpt-p4-r3
+17:58:30  worker-irving  terminó el índice 0 de lpt-p4-r3 en 10 s
+17:58:30  worker-cesar   recibe el índice 1 de lpt-p4-r3
+17:58:30  worker-irving  terminó el índice 3 de lpt-p4-r3 en 10 s
+17:58:30  worker-irving  recibe el índice 5 de lpt-p4-r3
+17:58:30  worker-irving  recibe el índice 6 de lpt-p4-r3
+17:58:32  worker-cesar   terminó el índice 1 de lpt-p4-r3 en 10 s
+17:58:32  lider-diego    recibe el índice 4 de lpt-p4-r3
+17:58:32  worker-irving  empieza a calcular el índice 5 de lpt-p4-r3
+17:58:32  worker-irving  empieza a calcular el índice 6 de lpt-p4-r3
+17:58:32  worker-cesar   empieza a calcular el índice 7 de lpt-p4-r3
+17:58:34  lider-diego    terminó el índice 4 de lpt-p4-r3 en 5 s
+17:58:34  lider-diego    recibe el índice 8 de lpt-p4-r3
+17:58:36  lider-diego    empieza a calcular el índice 8 de lpt-p4-r3
+17:58:40  worker-irving  recibe el índice 5 de lpt-p4-r3
+17:58:40  worker-irving  recibe el índice 6 de lpt-p4-r3
+17:58:40  lider-diego    recibe el índice 8 de lpt-p4-r3
+17:58:43  worker-irving  empieza a calcular el índice 10 de lpt-p4-r3
+17:58:43  lider-diego    empieza a calcular el índice 11 de lpt-p4-r3
+17:58:43  worker-irving  terminó el índice 5 de lpt-p4-r3 en 9 s
+17:58:43  worker-irving  terminó el índice 6 de lpt-p4-r3 en 9 s
+17:58:43  lider-diego    terminó el índice 8 de lpt-p4-r3 en 5 s
+17:58:43  worker-irving  empieza a calcular el índice 9 de lpt-p4-r3
+17:58:47  worker-cesar   terminó el índice 7 de lpt-p4-r3 en 14 s
+17:58:49  lider-diego    recibe el índice 11 de lpt-p4-r3
+17:58:49  worker-cesar   empieza a calcular el índice 12 de lpt-p4-r3
+17:58:51  lider-diego    terminó el índice 11 de lpt-p4-r3 en 5 s
+17:58:51  lider-diego    empieza a calcular el índice 13 de lpt-p4-r3
+17:58:54  worker-irving  recibe el índice 10 de lpt-p4-r3
+17:58:54  worker-irving  terminó el índice 9 de lpt-p4-r3 en 10 s
+17:58:56  worker-irving  terminó el índice 10 de lpt-p4-r3 en 10 s
+17:58:56  worker-irving  empieza a calcular el índice 14 de lpt-p4-r3
+17:58:56  worker-irving  empieza a calcular el índice 15 de lpt-p4-r3
+17:58:58  lider-diego    terminó el índice 13 de lpt-p4-r3 en 5 s
+17:59:05  worker-cesar   recibe el índice 12 de lpt-p4-r3
+17:59:05  worker-irving  recibe el índice 14 de lpt-p4-r3
+17:59:05  worker-irving  recibe el índice 15 de lpt-p4-r3
+17:59:07  worker-cesar   terminó el índice 12 de lpt-p4-r3 en 14 s
+17:59:07  worker-irving  terminó el índice 14 de lpt-p4-r3 en 8 s
+17:59:07  worker-irving  terminó el índice 15 de lpt-p4-r3 en 9 s
+17:59:09  worker-irving  recibe el índice 0 de block-p8-r3
+17:59:09  worker-cesar   recibe el índice 1 de block-p8-r3
+17:59:09  lider-diego    recibe el índice 2 de block-p8-r3
+17:59:09  worker-irving  recibe el índice 3 de block-p8-r3
+17:59:09  worker-irving  recibe el índice 4 de block-p8-r3
+17:59:09  worker-cesar   recibe el índice 5 de block-p8-r3
+17:59:09  lider-diego    recibe el índice 6 de block-p8-r3
+17:59:09  worker-cesar   recibe el índice 7 de block-p8-r3
+17:59:11  worker-irving  empieza a calcular el índice 0 de block-p8-r3
+17:59:11  worker-cesar   empieza a calcular el índice 1 de block-p8-r3
+17:59:11  lider-diego    empieza a calcular el índice 2 de block-p8-r3
+17:59:11  worker-irving  empieza a calcular el índice 3 de block-p8-r3
+17:59:11  worker-irving  empieza a calcular el índice 4 de block-p8-r3
+17:59:11  worker-cesar   empieza a calcular el índice 5 de block-p8-r3
+17:59:11  lider-diego    empieza a calcular el índice 6 de block-p8-r3
+17:59:11  worker-cesar   empieza a calcular el índice 7 de block-p8-r3
+17:59:18  lider-diego    terminó el índice 2 de block-p8-r3 en 6 s
+17:59:18  lider-diego    terminó el índice 6 de block-p8-r3 en 6 s
+17:59:20  worker-irving  recibe el índice 0 de block-p8-r3
+17:59:20  worker-irving  recibe el índice 3 de block-p8-r3
+17:59:20  worker-irving  recibe el índice 4 de block-p8-r3
+17:59:20  lider-diego    empieza a calcular el índice 8 de block-p8-r3
+17:59:20  lider-diego    empieza a calcular el índice 9 de block-p8-r3
+17:59:22  worker-irving  terminó el índice 0 de block-p8-r3 en 9 s
+17:59:22  worker-irving  recibe el índice 10 de block-p8-r3
+17:59:22  worker-irving  recibe el índice 11 de block-p8-r3
+17:59:22  worker-irving  recibe el índice 12 de block-p8-r3
+17:59:22  worker-irving  terminó el índice 3 de block-p8-r3 en 9 s
+17:59:22  worker-irving  terminó el índice 4 de block-p8-r3 en 9 s
+17:59:24  worker-irving  empieza a calcular el índice 10 de block-p8-r3
+17:59:24  worker-irving  empieza a calcular el índice 11 de block-p8-r3
+17:59:24  worker-irving  empieza a calcular el índice 12 de block-p8-r3
+17:59:27  worker-cesar   recibe el índice 1 de block-p8-r3
+17:59:27  worker-cesar   terminó el índice 5 de block-p8-r3 en 14 s
+17:59:27  worker-cesar   recibe el índice 7 de block-p8-r3
+17:59:27  lider-diego    recibe el índice 8 de block-p8-r3
+17:59:27  lider-diego    recibe el índice 9 de block-p8-r3
+17:59:29  worker-cesar   terminó el índice 1 de block-p8-r3 en 15 s
+17:59:29  worker-cesar   empieza a calcular el índice 13 de block-p8-r3
+17:59:29  lider-diego    empieza a calcular el índice 14 de block-p8-r3
+17:59:29  worker-cesar   empieza a calcular el índice 15 de block-p8-r3
+17:59:29  worker-cesar   terminó el índice 7 de block-p8-r3 en 15 s
+17:59:29  lider-diego    terminó el índice 8 de block-p8-r3 en 7 s
+17:59:29  lider-diego    terminó el índice 9 de block-p8-r3 en 7 s
+17:59:35  worker-irving  recibe el índice 11 de block-p8-r3
+17:59:35  worker-irving  recibe el índice 12 de block-p8-r3
+17:59:38  worker-irving  terminó el índice 10 de block-p8-r3 en 13 s
+17:59:38  worker-irving  terminó el índice 11 de block-p8-r3 en 12 s
+17:59:38  worker-irving  terminó el índice 12 de block-p8-r3 en 12 s
+17:59:38  lider-diego    terminó el índice 14 de block-p8-r3 en 6 s
+17:59:44  worker-cesar   recibe el índice 13 de block-p8-r3
+17:59:44  worker-cesar   recibe el índice 15 de block-p8-r3
+17:59:46  worker-cesar   terminó el índice 13 de block-p8-r3 en 15 s
+17:59:46  worker-cesar   terminó el índice 15 de block-p8-r3 en 14 s
+17:59:49  worker-irving  empieza a calcular el índice 0 de lpt-p8-r3
+17:59:49  worker-cesar   empieza a calcular el índice 1 de lpt-p8-r3
+17:59:49  lider-diego    empieza a calcular el índice 2 de lpt-p8-r3
+17:59:49  lider-diego    empieza a calcular el índice 3 de lpt-p8-r3
+17:59:49  worker-irving  empieza a calcular el índice 4 de lpt-p8-r3
+17:59:49  worker-irving  empieza a calcular el índice 5 de lpt-p8-r3
+17:59:49  worker-cesar   empieza a calcular el índice 6 de lpt-p8-r3
+17:59:49  worker-cesar   empieza a calcular el índice 7 de lpt-p8-r3
+17:59:55  lider-diego    recibe el índice 2 de lpt-p8-r3
+17:59:55  lider-diego    recibe el índice 3 de lpt-p8-r3
+17:59:57  lider-diego    terminó el índice 2 de lpt-p8-r3 en 6 s
+17:59:57  lider-diego    terminó el índice 3 de lpt-p8-r3 en 5 s
+17:59:57  lider-diego    empieza a calcular el índice 8 de lpt-p8-r3
+17:59:57  lider-diego    empieza a calcular el índice 9 de lpt-p8-r3
+18:00:00  worker-irving  terminó el índice 0 de lpt-p8-r3 en 9 s
+18:00:00  worker-irving  recibe el índice 10 de lpt-p8-r3
+18:00:00  worker-irving  recibe el índice 11 de lpt-p8-r3
+18:00:00  worker-irving  recibe el índice 12 de lpt-p8-r3
+18:00:00  worker-irving  terminó el índice 4 de lpt-p8-r3 en 9 s
+18:00:00  worker-irving  terminó el índice 5 de lpt-p8-r3 en 9 s
+18:00:02  worker-cesar   recibe el índice 1 de lpt-p8-r3
+18:00:02  worker-irving  empieza a calcular el índice 10 de lpt-p8-r3
+18:00:02  worker-irving  empieza a calcular el índice 11 de lpt-p8-r3
+18:00:02  worker-irving  empieza a calcular el índice 12 de lpt-p8-r3
+18:00:02  worker-cesar   recibe el índice 13 de lpt-p8-r3
+18:00:02  worker-cesar   terminó el índice 7 de lpt-p8-r3 en 11 s
+18:00:04  worker-cesar   terminó el índice 1 de lpt-p8-r3 en 13 s
+18:00:04  worker-cesar   empieza a calcular el índice 13 de lpt-p8-r3
+18:00:04  worker-cesar   empieza a calcular el índice 14 de lpt-p8-r3
+18:00:04  worker-cesar   recibe el índice 15 de lpt-p8-r3
+18:00:04  worker-cesar   terminó el índice 6 de lpt-p8-r3 en 13 s
+18:00:04  lider-diego    recibe el índice 8 de lpt-p8-r3
+18:00:04  lider-diego    recibe el índice 9 de lpt-p8-r3
+18:00:06  worker-cesar   empieza a calcular el índice 15 de lpt-p8-r3
+18:00:06  lider-diego    terminó el índice 8 de lpt-p8-r3 en 6 s
+18:00:06  lider-diego    terminó el índice 9 de lpt-p8-r3 en 6 s
+18:00:11  worker-irving  terminó el índice 10 de lpt-p8-r3 en 8 s
+18:00:11  worker-irving  terminó el índice 11 de lpt-p8-r3 en 8 s
+18:00:11  worker-irving  terminó el índice 12 de lpt-p8-r3 en 8 s
+18:00:17  worker-cesar   recibe el índice 13 de lpt-p8-r3
+18:00:17  worker-cesar   recibe el índice 14 de lpt-p8-r3
+18:00:17  worker-cesar   recibe el índice 15 de lpt-p8-r3
+18:00:19  worker-cesar   terminó el índice 13 de lpt-p8-r3 en 12 s
+18:00:19  worker-cesar   terminó el índice 14 de lpt-p8-r3 en 13 s
+18:00:19  worker-cesar   terminó el índice 15 de lpt-p8-r3 en 13 s
+18:00:22  worker-irving  empieza a calcular el índice 0 de block-p16-r3
+18:00:22  worker-cesar   empieza a calcular el índice 1 de block-p16-r3
+18:00:22  lider-diego    empieza a calcular el índice 10 de block-p16-r3
+18:00:22  lider-diego    empieza a calcular el índice 11 de block-p16-r3
+18:00:22  worker-irving  recibe el índice 12 de block-p16-r3
+18:00:22  lider-diego    empieza a calcular el índice 13 de block-p16-r3
+18:00:22  worker-cesar   recibe el índice 14 de block-p16-r3
+18:00:22  worker-irving  recibe el índice 15 de block-p16-r3
+18:00:22  lider-diego    empieza a calcular el índice 2 de block-p16-r3
+18:00:22  worker-cesar   recibe el índice 3 de block-p16-r3
+18:00:22  worker-irving  empieza a calcular el índice 4 de block-p16-r3
+18:00:22  lider-diego    empieza a calcular el índice 5 de block-p16-r3
+18:00:22  worker-irving  recibe el índice 6 de block-p16-r3
+18:00:22  worker-irving  recibe el índice 7 de block-p16-r3
+18:00:22  worker-cesar   recibe el índice 8 de block-p16-r3
+18:00:22  worker-cesar   recibe el índice 9 de block-p16-r3
+18:00:24  worker-irving  empieza a calcular el índice 12 de block-p16-r3
+18:00:24  worker-cesar   empieza a calcular el índice 14 de block-p16-r3
+18:00:24  worker-irving  empieza a calcular el índice 15 de block-p16-r3
+18:00:24  worker-cesar   empieza a calcular el índice 3 de block-p16-r3
+18:00:24  worker-irving  empieza a calcular el índice 6 de block-p16-r3
+18:00:24  worker-irving  empieza a calcular el índice 7 de block-p16-r3
+18:00:24  worker-cesar   empieza a calcular el índice 8 de block-p16-r3
+18:00:24  worker-cesar   empieza a calcular el índice 9 de block-p16-r3
+18:00:29  worker-irving  recibe el índice 12 de block-p16-r3
+18:00:31  worker-irving  terminó el índice 0 de block-p16-r3 en 8 s
+18:00:31  lider-diego    recibe el índice 11 de block-p16-r3
+18:00:31  worker-irving  terminó el índice 12 de block-p16-r3 en 7 s
+18:00:31  lider-diego    recibe el índice 2 de block-p16-r3
+18:00:31  worker-irving  terminó el índice 4 de block-p16-r3 en 8 s
+18:00:31  lider-diego    terminó el índice 5 de block-p16-r3 en 8 s
+18:00:34  lider-diego    terminó el índice 10 de block-p16-r3 en 10 s
+18:00:34  lider-diego    terminó el índice 11 de block-p16-r3 en 9 s
+18:00:34  lider-diego    terminó el índice 13 de block-p16-r3 en 10 s
+18:00:34  worker-irving  terminó el índice 15 de block-p16-r3 en 9 s
+18:00:34  lider-diego    terminó el índice 2 de block-p16-r3 en 9 s
+18:00:34  worker-irving  terminó el índice 6 de block-p16-r3 en 10 s
+18:00:34  worker-irving  terminó el índice 7 de block-p16-r3 en 9 s
+18:00:38  worker-cesar   recibe el índice 1 de block-p16-r3
+18:00:40  worker-cesar   terminó el índice 1 de block-p16-r3 en 14 s
+18:00:40  worker-cesar   recibe el índice 14 de block-p16-r3
+18:00:40  worker-cesar   terminó el índice 3 de block-p16-r3 en 15 s
+18:00:40  worker-cesar   recibe el índice 8 de block-p16-r3
+18:00:40  worker-cesar   recibe el índice 9 de block-p16-r3
+18:00:42  worker-cesar   terminó el índice 14 de block-p16-r3 en 17 s
+18:00:42  worker-cesar   terminó el índice 8 de block-p16-r3 en 17 s
+18:00:42  worker-cesar   terminó el índice 9 de block-p16-r3 en 17 s
+18:00:45  worker-irving  empieza a calcular el índice 0 de lpt-p16-r3
+18:00:45  worker-cesar   empieza a calcular el índice 1 de lpt-p16-r3
+18:00:45  worker-cesar   empieza a calcular el índice 10 de lpt-p16-r3
+18:00:45  worker-irving  recibe el índice 11 de lpt-p16-r3
+18:00:45  lider-diego    empieza a calcular el índice 12 de lpt-p16-r3
+18:00:45  lider-diego    empieza a calcular el índice 13 de lpt-p16-r3
+18:00:45  worker-cesar   empieza a calcular el índice 14 de lpt-p16-r3
+18:00:45  worker-irving  empieza a calcular el índice 15 de lpt-p16-r3
+18:00:45  lider-diego    empieza a calcular el índice 2 de lpt-p16-r3
+18:00:45  worker-cesar   empieza a calcular el índice 3 de lpt-p16-r3
+18:00:45  worker-irving  empieza a calcular el índice 4 de lpt-p16-r3
+18:00:45  worker-irving  empieza a calcular el índice 5 de lpt-p16-r3
+18:00:45  lider-diego    empieza a calcular el índice 6 de lpt-p16-r3
+18:00:45  worker-cesar   empieza a calcular el índice 7 de lpt-p16-r3
+18:00:45  lider-diego    empieza a calcular el índice 8 de lpt-p16-r3
+18:00:45  worker-irving  empieza a calcular el índice 9 de lpt-p16-r3
+18:00:47  worker-irving  empieza a calcular el índice 11 de lpt-p16-r3
+18:00:54  lider-diego    terminó el índice 12 de lpt-p16-r3 en 8 s
+18:00:54  lider-diego    recibe el índice 13 de lpt-p16-r3
+18:00:54  lider-diego    terminó el índice 2 de lpt-p16-r3 en 8 s
+18:00:54  lider-diego    terminó el índice 6 de lpt-p16-r3 en 8 s
+18:00:54  lider-diego    terminó el índice 8 de lpt-p16-r3 en 7 s
+18:00:56  lider-diego    terminó el índice 13 de lpt-p16-r3 en 8 s
+18:01:03  worker-cesar   terminó el índice 1 de lpt-p16-r3 en 17 s
+18:01:03  worker-cesar   terminó el índice 10 de lpt-p16-r3 en 17 s
+18:01:03  worker-cesar   terminó el índice 14 de lpt-p16-r3 en 16 s
+18:01:03  worker-cesar   terminó el índice 3 de lpt-p16-r3 en 17 s
+18:01:03  worker-cesar   terminó el índice 7 de lpt-p16-r3 en 16 s
+18:02:03  worker-irving  recibe el índice 0 de lpt-p16-r3
+18:02:03  worker-irving  recibe el índice 11 de lpt-p16-r3
+18:02:03  worker-irving  recibe el índice 15 de lpt-p16-r3
+18:02:03  worker-irving  recibe el índice 4 de lpt-p16-r3
+18:02:03  worker-irving  recibe el índice 5 de lpt-p16-r3
+18:02:03  worker-irving  recibe el índice 9 de lpt-p16-r3
+18:02:05  worker-irving  terminó el índice 0 de lpt-p16-r3 en 77 s
+18:02:05  worker-irving  terminó el índice 11 de lpt-p16-r3 en 77 s
+18:02:05  worker-irving  terminó el índice 15 de lpt-p16-r3 en 78 s
+18:02:05  worker-irving  terminó el índice 4 de lpt-p16-r3 en 77 s
+18:02:05  worker-irving  terminó el índice 5 de lpt-p16-r3 en 77 s
+18:02:05  worker-irving  terminó el índice 9 de lpt-p16-r3 en 78 s
+18:02:16  worker-irving  recibe el índice 0 de lpt-p1-r2
+18:02:18  worker-irving  empieza a calcular el índice 0 de lpt-p1-r2
+18:02:22  worker-irving  recibe el índice 0 de lpt-p1-r2
+18:02:24  worker-irving  terminó el índice 0 de lpt-p1-r2 en 5 s
+18:02:24  worker-irving  recibe el índice 1 de lpt-p1-r2
+18:02:28  worker-irving  empieza a calcular el índice 1 de lpt-p1-r2
+18:02:37  worker-irving  recibe el índice 1 de lpt-p1-r2
+18:02:39  worker-irving  terminó el índice 1 de lpt-p1-r2 en 9 s
+18:02:39  worker-irving  recibe el índice 2 de lpt-p1-r2
+18:02:41  worker-irving  empieza a calcular el índice 2 de lpt-p1-r2
+18:02:52  worker-irving  terminó el índice 2 de lpt-p1-r2 en 9 s
+18:02:54  worker-irving  recibe el índice 3 de lpt-p1-r2
+18:02:56  worker-irving  empieza a calcular el índice 3 de lpt-p1-r2
+18:03:05  worker-irving  recibe el índice 3 de lpt-p1-r2
+18:03:07  worker-irving  terminó el índice 3 de lpt-p1-r2 en 9 s
+18:03:07  worker-irving  recibe el índice 4 de lpt-p1-r2
+18:03:09  worker-irving  empieza a calcular el índice 4 de lpt-p1-r2
+18:03:14  worker-irving  recibe el índice 4 de lpt-p1-r2
+18:03:16  worker-irving  terminó el índice 4 de lpt-p1-r2 en 6 s
+18:03:16  worker-irving  recibe el índice 5 de lpt-p1-r2
+18:03:18  worker-irving  empieza a calcular el índice 5 de lpt-p1-r2
+18:03:24  worker-irving  terminó el índice 5 de lpt-p1-r2 en 6 s
+18:03:24  worker-irving  recibe el índice 6 de lpt-p1-r2
+18:03:26  worker-irving  empieza a calcular el índice 6 de lpt-p1-r2
+18:03:35  worker-irving  recibe el índice 6 de lpt-p1-r2
+18:03:37  worker-irving  terminó el índice 6 de lpt-p1-r2 en 9 s
+18:03:37  worker-irving  recibe el índice 7 de lpt-p1-r2
+18:03:39  worker-irving  empieza a calcular el índice 7 de lpt-p1-r2
+18:03:50  worker-irving  terminó el índice 7 de lpt-p1-r2 en 11 s
+18:03:52  worker-irving  empieza a calcular el índice 8 de lpt-p1-r2
+18:04:06  worker-irving  terminó el índice 8 de lpt-p1-r2 en 12 s
+18:04:06  worker-irving  recibe el índice 9 de lpt-p1-r2
+18:04:08  worker-irving  empieza a calcular el índice 9 de lpt-p1-r2
+18:04:19  worker-irving  terminó el índice 9 de lpt-p1-r2 en 11 s
+18:04:21  worker-irving  empieza a calcular el índice 10 de lpt-p1-r2
+18:04:32  worker-irving  recibe el índice 10 de lpt-p1-r2
+18:04:34  worker-irving  terminó el índice 10 de lpt-p1-r2 en 11 s
+18:04:34  worker-irving  recibe el índice 11 de lpt-p1-r2
+18:04:36  worker-irving  empieza a calcular el índice 11 de lpt-p1-r2
+18:04:47  worker-irving  terminó el índice 11 de lpt-p1-r2 en 11 s
+18:04:49  worker-irving  empieza a calcular el índice 12 de lpt-p1-r2
+18:05:02  worker-irving  terminó el índice 12 de lpt-p1-r2 en 12 s
+18:05:04  worker-irving  empieza a calcular el índice 13 de lpt-p1-r2
+18:05:15  worker-irving  recibe el índice 13 de lpt-p1-r2
+18:05:18  worker-irving  terminó el índice 13 de lpt-p1-r2 en 11 s
+18:05:18  worker-irving  empieza a calcular el índice 14 de lpt-p1-r2
+18:05:29  worker-irving  recibe el índice 14 de lpt-p1-r2
+18:05:31  worker-irving  terminó el índice 14 de lpt-p1-r2 en 10 s
+18:05:31  worker-irving  empieza a calcular el índice 15 de lpt-p1-r2
+18:05:42  worker-irving  recibe el índice 15 de lpt-p1-r2
+18:05:44  worker-irving  terminó el índice 15 de lpt-p1-r2 en 10 s
+18:05:57  worker-irving  empieza a calcular el índice 0 de ev-demo-180556
+18:05:57  worker-cesar   recibe el índice 1 de ev-demo-180556
+18:05:57  lider-diego    empieza a calcular el índice 2 de ev-demo-180556
+18:05:57  worker-irving  empieza a calcular el índice 3 de ev-demo-180556
+18:05:59  worker-cesar   empieza a calcular el índice 1 de ev-demo-180556
+18:06:01  lider-diego    terminó el índice 2 de ev-demo-180556 en 2 s
+18:06:03  worker-irving  terminó el índice 0 de ev-demo-180556 en 4 s
+18:06:03  worker-cesar   recibe el índice 1 de ev-demo-180556
+18:06:03  worker-irving  terminó el índice 3 de ev-demo-180556 en 5 s
+18:06:03  lider-diego    empieza a calcular el índice 4 de ev-demo-180556
+18:06:05  worker-cesar   terminó el índice 1 de ev-demo-180556 en 5 s
+18:06:05  lider-diego    recibe el índice 4 de ev-demo-180556
+18:06:05  worker-irving  empieza a calcular el índice 5 de ev-demo-180556
+18:06:05  worker-irving  empieza a calcular el índice 6 de ev-demo-180556
+18:06:05  worker-cesar   empieza a calcular el índice 7 de ev-demo-180556
+18:06:08  lider-diego    terminó el índice 4 de ev-demo-180556 en 2 s
+18:06:10  worker-irving  recibe el índice 5 de ev-demo-180556
+18:06:10  worker-irving  recibe el índice 6 de ev-demo-180556
+18:06:12  worker-irving  terminó el índice 5 de ev-demo-180556 en 4 s
+18:06:12  worker-irving  terminó el índice 6 de ev-demo-180556 en 4 s
+18:06:12  worker-cesar   terminó el índice 7 de ev-demo-180556 en 5 s
+18:06:23  worker-irving  recibe el índice 0 de ev-drenado-180622
+18:06:23  worker-cesar   recibe el índice 1 de ev-drenado-180622
+18:06:23  lider-diego    recibe el índice 2 de ev-drenado-180622
+18:06:23  worker-irving  recibe el índice 3 de ev-drenado-180622
+18:06:25  worker-irving  empieza a calcular el índice 0 de ev-drenado-180622
+18:06:25  worker-cesar   empieza a calcular el índice 1 de ev-drenado-180622
+18:06:25  lider-diego    empieza a calcular el índice 2 de ev-drenado-180622
+18:06:25  worker-irving  empieza a calcular el índice 3 de ev-drenado-180622
+18:06:46  lider-diego    terminó el índice 2 de ev-drenado-180622 en 21 s
+18:07:01  worker-irving  recibe el índice 0 de ev-drenado-180622
+18:07:01  worker-cesar   FALLÓ el índice 1 de ev-drenado-180622
+18:07:03  worker-irving  terminó el índice 0 de ev-drenado-180622 en 38 s
+18:07:03  worker-irving  recibe el índice 3 de ev-drenado-180622
+18:07:06  worker-irving  terminó el índice 3 de ev-drenado-180622 en 39 s
+18:07:10  worker-irving  empieza a calcular el índice 1 de ev-drenado-180622
+18:07:46  worker-irving  recibe el índice 1 de ev-drenado-180622
+18:07:48  worker-irving  terminó el índice 1 de ev-drenado-180622 en 36 s
+18:15:25  worker-irving  recibe el índice 0 de lpt-p16-r3
+18:15:25  worker-cesar   recibe el índice 1 de lpt-p16-r3
+18:15:25  lider-diego    empieza a calcular el índice 10 de lpt-p16-r3
+18:15:25  worker-irving  recibe el índice 11 de lpt-p16-r3
+18:15:25  worker-cesar   recibe el índice 12 de lpt-p16-r3
+18:15:25  lider-diego    recibe el índice 13 de lpt-p16-r3
+18:15:25  worker-cesar   recibe el índice 14 de lpt-p16-r3
+18:15:25  worker-irving  recibe el índice 15 de lpt-p16-r3
+18:15:25  lider-diego    empieza a calcular el índice 2 de lpt-p16-r3
+18:15:25  lider-diego    empieza a calcular el índice 3 de lpt-p16-r3
+18:15:25  worker-cesar   recibe el índice 4 de lpt-p16-r3
+18:15:25  worker-irving  recibe el índice 5 de lpt-p16-r3
+18:15:25  worker-irving  recibe el índice 6 de lpt-p16-r3
+18:15:25  lider-diego    recibe el índice 7 de lpt-p16-r3
+18:15:25  worker-cesar   recibe el índice 8 de lpt-p16-r3
+18:15:25  worker-irving  recibe el índice 9 de lpt-p16-r3
+18:15:28  worker-irving  empieza a calcular el índice 0 de lpt-p16-r3
+18:15:28  worker-cesar   empieza a calcular el índice 1 de lpt-p16-r3
+18:15:28  worker-irving  empieza a calcular el índice 11 de lpt-p16-r3
+18:15:28  worker-cesar   empieza a calcular el índice 12 de lpt-p16-r3
+18:15:28  lider-diego    empieza a calcular el índice 13 de lpt-p16-r3
+18:15:28  worker-cesar   empieza a calcular el índice 14 de lpt-p16-r3
+18:15:28  worker-irving  empieza a calcular el índice 15 de lpt-p16-r3
+18:15:28  worker-cesar   empieza a calcular el índice 4 de lpt-p16-r3
+18:15:28  worker-irving  empieza a calcular el índice 5 de lpt-p16-r3
+18:15:28  worker-irving  empieza a calcular el índice 6 de lpt-p16-r3
+18:15:28  lider-diego    empieza a calcular el índice 7 de lpt-p16-r3
+18:15:28  worker-cesar   empieza a calcular el índice 8 de lpt-p16-r3
+18:15:28  worker-irving  empieza a calcular el índice 9 de lpt-p16-r3
+18:15:35  lider-diego    recibe el índice 10 de lpt-p16-r3
+18:15:35  lider-diego    recibe el índice 2 de lpt-p16-r3
+18:15:35  lider-diego    recibe el índice 3 de lpt-p16-r3
+18:15:37  lider-diego    terminó el índice 10 de lpt-p16-r3 en 9 s
+18:15:37  lider-diego    terminó el índice 13 de lpt-p16-r3 en 8 s
+18:15:37  lider-diego    terminó el índice 2 de lpt-p16-r3 en 9 s
+18:15:37  lider-diego    terminó el índice 3 de lpt-p16-r3 en 8 s
+18:15:37  lider-diego    terminó el índice 7 de lpt-p16-r3 en 8 s
+18:15:46  worker-cesar   recibe el índice 1 de lpt-p16-r3
+18:15:46  worker-cesar   recibe el índice 12 de lpt-p16-r3
+18:15:46  worker-cesar   terminó el índice 14 de lpt-p16-r3 en 19 s
+18:15:46  worker-cesar   recibe el índice 4 de lpt-p16-r3
+18:15:46  worker-cesar   recibe el índice 8 de lpt-p16-r3
+18:15:48  worker-irving  recibe el índice 0 de lpt-p16-r3
+18:15:48  worker-cesar   terminó el índice 1 de lpt-p16-r3 en 19 s
+18:15:48  worker-irving  recibe el índice 11 de lpt-p16-r3
+18:15:48  worker-cesar   terminó el índice 12 de lpt-p16-r3 en 19 s
+18:15:48  worker-cesar   terminó el índice 4 de lpt-p16-r3 en 19 s
+18:15:48  worker-cesar   terminó el índice 8 de lpt-p16-r3 en 19 s
+18:15:50  worker-irving  terminó el índice 0 de lpt-p16-r3 en 22 s
+18:15:50  worker-irving  terminó el índice 11 de lpt-p16-r3 en 22 s
+18:15:50  worker-irving  terminó el índice 15 de lpt-p16-r3 en 22 s
+18:15:50  worker-irving  terminó el índice 5 de lpt-p16-r3 en 22 s
+18:15:50  worker-irving  terminó el índice 6 de lpt-p16-r3 en 22 s
+18:15:50  worker-irving  terminó el índice 9 de lpt-p16-r3 en 22 s

@@ -1,0 +1,131 @@
+{
+  "partes": 16,
+  "partes_esperadas": 16,
+  "completo": true,
+  "estrategia": "lpt",
+  "fotos": 7390,
+  "errores": 0,
+  "t_computo_total_s": 130.5039,
+  "t_max_s": 11.1427,
+  "t_min_s": 6.4421,
+  "t_promedio_s": 8.1565,
+  "desbalance_I": 1.3661,
+  "tareas_por_nodo": {
+    "worker-irving": 7,
+    "worker-cesar": 9
+  },
+  "por_tarea": [
+    {
+      "indice": 0,
+      "nodo": "worker-irving",
+      "fotos": 459,
+      "bytes": 49534212,
+      "t_computo_s": 9.8251
+    },
+    {
+      "indice": 1,
+      "nodo": "worker-cesar",
+      "fotos": 460,
+      "bytes": 49538371,
+      "t_computo_s": 7.0706
+    },
+    {
+      "indice": 2,
+      "nodo": "worker-cesar",
+      "fotos": 461,
+      "bytes": 49538509,
+      "t_computo_s": 6.5851
+    },
+    {
+      "indice": 3,
+      "nodo": "worker-irving",
+      "fotos": 462,
+      "bytes": 49538263,
+      "t_computo_s": 10.0792
+    },
+    {
+      "indice": 4,
+      "nodo": "worker-cesar",
+      "fotos": 461,
+      "bytes": 49534196,
+      "t_computo_s": 6.8415
+    },
+    {
+      "indice": 5,
+      "nodo": "worker-irving",
+      "fotos": 461,
+      "bytes": 49534251,
+      "t_computo_s": 11.1427
+    },
+    {
+      "indice": 6,
+      "nodo": "worker-cesar",
+      "fotos": 463,
+      "bytes": 49538127,
+      "t_computo_s": 7.5001
+    },
+    {
+      "indice": 7,
+      "nodo": "worker-cesar",
+      "fotos": 462,
+      "bytes": 49534171,
+      "t_computo_s": 6.5319
+    },
+    {
+      "indice": 8,
+      "nodo": "worker-irving",
+      "fotos": 463,
+      "bytes": 49537535,
+      "t_computo_s": 10.5227
+    },
+    {
+      "indice": 9,
+      "nodo": "worker-cesar",
+      "fotos": 463,
+      "bytes": 49538948,
+      "t_computo_s": 7.449
+    },
+    {
+      "indice": 10,
+      "nodo": "worker-irving",
+      "fotos": 462,
+      "bytes": 49534143,
+      "t_computo_s": 9.7111
+    },
+    {
+      "indice": 11,
+      "nodo": "worker-cesar",
+      "fotos": 462,
+      "bytes": 49534182,
+      "t_computo_s": 6.8023
+    },
+    {
+      "indice": 12,
+      "nodo": "worker-irving",
+      "fotos": 463,
+      "bytes": 49538330,
+      "t_computo_s": 8.8648
+    },
+    {
+      "indice": 13,
+      "nodo": "worker-cesar",
+      "fotos": 463,
+      "bytes": 49537937,
+      "t_computo_s": 6.4421
+    },
+    {
+      "indice": 14,
+      "nodo": "worker-cesar",
+      "fotos": 462,
+      "bytes": 49534247,
+      "t_computo_s": 6.8655
+    },
+    {
+      "indice": 15,
+      "nodo": "worker-irving",
+      "fotos": 463,
+      "bytes": 49538374,
+      "t_computo_s": 8.2702
+    }
+  ]
+}

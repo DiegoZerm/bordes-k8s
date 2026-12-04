@@ -1,0 +1,172 @@
+Núcleos asignables por nodo:
+NODO            CPU   MEM
+lider-diego     8     24012996Ki
+worker-cesar    8     31919252Ki
+worker-irving   16    16180220Ki
+[1/30] c-block-p1-r1 ...
+16 partes, 7390 fotos, 0 errores, I = 1.2365, nodos = {'worker-irving': 16}
+    T = 233 s, I = 1.2365
+[2/30] c-lpt-p1-r1 ...
+16 partes, 7390 fotos, 0 errores, I = 1.3682, nodos = {'worker-irving': 16}
+    T = 222 s, I = 1.3682
+[3/30] c-block-p2-r1 ...
+16 partes, 7390 fotos, 0 errores, I = 1.3761, nodos = {'worker-irving': 7, 'worker-cesar': 9}
+    T = 101 s, I = 1.3761
+[4/30] c-lpt-p2-r1 ...
+16 partes, 7390 fotos, 0 errores, I = 1.3661, nodos = {'worker-irving': 7, 'worker-cesar': 9}
+    T = 104 s, I = 1.3661
+[5/30] c-block-p4-r1 ...
+16 partes, 7390 fotos, 0 errores, I = 1.2951, nodos = {'worker-irving': 8, 'worker-cesar': 3, 'lider-diego': 5}
+    T = 45 s, I = 1.2951
+[6/30] c-lpt-p4-r1 ...
+16 partes, 7390 fotos, 0 errores, I = 1.4702, nodos = {'worker-irving': 6, 'lider-diego': 6, 'worker-cesar': 4}
+    T = 53 s, I = 1.4702
+[7/30] c-block-p8-r1 ...
+16 partes, 7390 fotos, 0 errores, I = 1.254, nodos = {'worker-irving': 6, 'lider-diego': 4, 'worker-cesar': 6}
+    T = 27 s, I = 1.254
+[8/30] c-lpt-p8-r1 ...
+16 partes, 7390 fotos, 0 errores, I = 1.404, nodos = {'worker-irving': 5, 'lider-diego': 5, 'worker-cesar': 6}
+    T = 31 s, I = 1.404
+[9/30] c-block-p16-r1 ...
+16 partes, 7390 fotos, 0 errores, I = 1.393, nodos = {'worker-irving': 6, 'worker-cesar': 5, 'lider-diego': 5}
+    T = 33 s, I = 1.393
+[10/30] c-lpt-p16-r1 ...
+16 partes, 7390 fotos, 0 errores, I = 1.2375, nodos = {'worker-irving': 6, 'lider-diego': 5, 'worker-cesar': 5}
+    T = 17 s, I = 1.2375
+[11/30] c-block-p1-r2 ...
+16 partes, 7390 fotos, 0 errores, I = 1.5692, nodos = {'worker-irving': 16}
+    T = 212 s, I = 1.5692
+[12/30] c-lpt-p1-r2 ...
+16 partes, 7390 fotos, 0 errores, I = 1.2337, nodos = {'worker-irving': 16}
+    T = 235 s, I = 1.2337
+[13/30] c-block-p2-r2 ...
+16 partes, 7390 fotos, 0 errores, I = 1.477, nodos = {'worker-irving': 7, 'worker-cesar': 9}
+    T = 114 s, I = 1.477
+[14/30] c-lpt-p2-r2 ...
+16 partes, 7390 fotos, 0 errores, I = 1.4693, nodos = {'worker-irving': 7, 'worker-cesar': 9}
+    T = 106 s, I = 1.4693
+[15/30] c-block-p4-r2 ...
+16 partes, 7390 fotos, 0 errores, I = 1.4443, nodos = {'worker-irving': 7, 'worker-cesar': 4, 'lider-diego': 5}
+    T = 53 s, I = 1.4443
+[16/30] c-lpt-p4-r2 ...
+16 partes, 7390 fotos, 0 errores, I = 1.3786, nodos = {'worker-irving': 7, 'lider-diego': 5, 'worker-cesar': 4}
+    T = 52 s, I = 1.3786
+[17/30] c-block-p8-r2 ...
+16 partes, 7390 fotos, 0 errores, I = 1.2349, nodos = {'worker-irving': 6, 'lider-diego': 4, 'worker-cesar': 6}
+    T = 25 s, I = 1.2349
+[18/30] c-lpt-p8-r2 ...
+16 partes, 7390 fotos, 0 errores, I = 1.3737, nodos = {'worker-irving': 6, 'worker-cesar': 6, 'lider-diego': 4}
+    T = 28 s, I = 1.3737
+[19/30] c-block-p16-r2 ...
+16 partes, 7390 fotos, 0 errores, I = 1.2367, nodos = {'worker-irving': 6, 'lider-diego': 5, 'worker-cesar': 5}
+    T = 17 s, I = 1.2367
+[20/30] c-lpt-p16-r2 ...
+16 partes, 7390 fotos, 0 errores, I = 1.2138, nodos = {'worker-irving': 6, 'worker-cesar': 5, 'lider-diego': 5}
+    T = 16 s, I = 1.2138
+[21/30] c-block-p1-r3 ...
+16 partes, 7390 fotos, 0 errores, I = 1.1245, nodos = {'worker-irving': 16}
+    T = 247 s, I = 1.1245
+[22/30] c-lpt-p1-r3 ...
+16 partes, 7390 fotos, 0 errores, I = 1.1196, nodos = {'worker-irving': 16}
+    T = 183 s, I = 1.1196
+[23/30] c-block-p2-r3 ...
+16 partes, 7390 fotos, 0 errores, I = 1.5395, nodos = {'worker-irving': 9, 'worker-cesar': 7}
+    T = 117 s, I = 1.5395
+[24/30] c-lpt-p2-r3 ...
+16 partes, 7390 fotos, 0 errores, I = 1.4159, nodos = {'worker-irving': 9, 'worker-cesar': 7}
+    T = 115 s, I = 1.4159
+[25/30] c-block-p4-r3 ...
+16 partes, 7390 fotos, 0 errores, I = 1.7114, nodos = {'worker-irving': 7, 'lider-diego': 6, 'worker-cesar': 3}
+    T = 66 s, I = 1.7114
+[26/30] c-lpt-p4-r3 ...
+16 partes, 7390 fotos, 0 errores, I = 1.718, nodos = {'worker-irving': 8, 'worker-cesar': 3, 'lider-diego': 5}
+    T = 50 s, I = 1.718
+[27/30] c-block-p8-r3 ...
+16 partes, 7390 fotos, 0 errores, I = 1.4458, nodos = {'worker-irving': 6, 'worker-cesar': 5, 'lider-diego': 5}
+    T = 37 s, I = 1.4458
+[28/30] c-lpt-p8-r3 ...
+16 partes, 7390 fotos, 0 errores, I = 1.3997, nodos = {'worker-irving': 6, 'worker-cesar': 6, 'lider-diego': 4}
+    T = 32 s, I = 1.3997
+[29/30] c-block-p16-r3 ...
+16 partes, 7390 fotos, 0 errores, I = 1.5813, nodos = {'worker-irving': 6, 'worker-cesar': 5, 'lider-diego': 5}
+    T = 21 s, I = 1.5813
+[30/30] c-lpt-p16-r3 ...
+16 partes, 7390 fotos, 0 errores, I = 2.1695, nodos = {'worker-irving': 6, 'worker-cesar': 5, 'lider-diego': 5}
+    T = 81 s, I = 2.1695
+Listo: /home/izpz/Work/bordes-k8s/examen/resultados/tiempos-cluster.csv (30 corridas)
+Núcleos asignables por nodo:
+NODO            CPU   MEM
+lider-diego     8     24012996Ki
+worker-cesar    8     31919252Ki
+worker-irving   16    16180220Ki
+[1/30] c-block-p1-r1 ya está, se salta
+[2/30] c-lpt-p1-r1 ya está, se salta
+[3/30] c-block-p2-r1 ya está, se salta
+[4/30] c-lpt-p2-r1 ya está, se salta
+[5/30] c-block-p4-r1 ya está, se salta
+[6/30] c-lpt-p4-r1 ya está, se salta
+[7/30] c-block-p8-r1 ya está, se salta
+[8/30] c-lpt-p8-r1 ya está, se salta
+[9/30] c-block-p16-r1 ya está, se salta
+[10/30] c-lpt-p16-r1 ya está, se salta
+[11/30] c-block-p1-r2 ya está, se salta
+[12/30] c-lpt-p1-r2 ...
+16 partes, 7390 fotos, 0 errores, I = 1.2738, nodos = {'worker-irving': 16}
+    T = 209 s, I = 1.2738
+[13/30] c-block-p2-r2 ya está, se salta
+[14/30] c-lpt-p2-r2 ya está, se salta
+[15/30] c-block-p4-r2 ya está, se salta
+[16/30] c-lpt-p4-r2 ya está, se salta
+[17/30] c-block-p8-r2 ya está, se salta
+[18/30] c-lpt-p8-r2 ya está, se salta
+[19/30] c-block-p16-r2 ya está, se salta
+[20/30] c-lpt-p16-r2 ya está, se salta
+[21/30] c-block-p1-r3 ya está, se salta
+[22/30] c-lpt-p1-r3 ya está, se salta
+[23/30] c-block-p2-r3 ya está, se salta
+[24/30] c-lpt-p2-r3 ya está, se salta
+[25/30] c-block-p4-r3 ya está, se salta
+[26/30] c-lpt-p4-r3 ya está, se salta
+[27/30] c-block-p8-r3 ya está, se salta
+[28/30] c-lpt-p8-r3 ya está, se salta
+[29/30] c-block-p16-r3 ya está, se salta
+[30/30] c-lpt-p16-r3 ya está, se salta
+Listo: /home/izpz/Work/bordes-k8s/examen/resultados/tiempos-cluster.csv (30 corridas)
+Núcleos asignables por nodo:
+NODO            CPU   MEM
+lider-diego     8     24012996Ki
+worker-cesar    8     31919252Ki
+worker-irving   16    16180220Ki
+[1/30] c-block-p1-r1 ya está, se salta
+[2/30] c-lpt-p1-r1 ya está, se salta
+[3/30] c-block-p2-r1 ya está, se salta
+[4/30] c-lpt-p2-r1 ya está, se salta
+[5/30] c-block-p4-r1 ya está, se salta
+[6/30] c-lpt-p4-r1 ya está, se salta
+[7/30] c-block-p8-r1 ya está, se salta
+[8/30] c-lpt-p8-r1 ya está, se salta
+[9/30] c-block-p16-r1 ya está, se salta
+[10/30] c-lpt-p16-r1 ya está, se salta
+[11/30] c-block-p1-r2 ya está, se salta
+[12/30] c-lpt-p1-r2 ya está, se salta
+[13/30] c-block-p2-r2 ya está, se salta
+[14/30] c-lpt-p2-r2 ya está, se salta
+[15/30] c-block-p4-r2 ya está, se salta
+[16/30] c-lpt-p4-r2 ya está, se salta
+[17/30] c-block-p8-r2 ya está, se salta
+[18/30] c-lpt-p8-r2 ya está, se salta
+[19/30] c-block-p16-r2 ya está, se salta
+[20/30] c-lpt-p16-r2 ya está, se salta
+[21/30] c-block-p1-r3 ya está, se salta
+[22/30] c-lpt-p1-r3 ya está, se salta
+[23/30] c-block-p2-r3 ya está, se salta
+[24/30] c-lpt-p2-r3 ya está, se salta
+[25/30] c-block-p4-r3 ya está, se salta
+[26/30] c-lpt-p4-r3 ya está, se salta
+[27/30] c-block-p8-r3 ya está, se salta
+[28/30] c-lpt-p8-r3 ya está, se salta
+[29/30] c-block-p16-r3 ya está, se salta
+[30/30] c-lpt-p16-r3 ...
+16 partes, 7390 fotos, 0 errores, I = 1.3892, nodos = {'worker-irving': 6, 'worker-cesar': 5, 'lider-diego': 5}
+    T = 26 s, I = 1.3892
+Listo: /home/izpz/Work/bordes-k8s/examen/resultados/tiempos-cluster.csv (30 corridas)
