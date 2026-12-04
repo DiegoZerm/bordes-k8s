@@ -1,0 +1,54 @@
+# Un pod fijo por nodo que monta el NFS y lee las fotos una vez.
+# Mientras este pod siga vivo, el montaje NFS del nodo no se desmonta entre
+# un pod del Job y el siguiente, así que la caché (atributos y contenido de las
+# fotos) se conserva. Sin él, cada pod arranca con la caché vacía.
+#   kubectl apply -f examen/k8s/calentador.yaml
+#   kubectl logs -l app=calentador          # "caché lista" en cada nodo
+#   kubectl delete -f examen/k8s/calentador.yaml   # al terminar
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: calentador
+spec:
+  selector:
+    matchLabels: {app: calentador}
+  template:
+    metadata:
+      labels: {app: calentador}
+    spec:
+      tolerations:
+        - key: node-role.kubernetes.io/control-plane
+          operator: Exists
+          effect: NoSchedule
+      containers:
+        - name: calentador
+          image: ghcr.io/diegozerm/bordes:1.0
+          imagePullPolicy: IfNotPresent
+          command: ["python3", "-c"]
+          args:
+            - |
+              import os, time
+              d = "/data/entrada/" + open("/data/dataset.env").read().split("CARPETA=")[1].split()[0]
+              s = time.time()
+              fotos = sorted(os.listdir(d))
+              n = 0
+              for f in fotos:
+                  p = os.path.join(d, f)
+                  os.stat(p)
+                  with open(p, "rb") as fh:
+                      n += len(fh.read())
+              print(f"caché lista: {len(fotos)} fotos, {n/1e6:.0f} MB en {time.time()-s:.0f} s en {os.environ['NODO']}", flush=True)
+              while True:
+                  time.sleep(30)
+                  for f in fotos:
+                      os.stat(os.path.join(d, f))
+          env:
+            - name: NODO
+              valueFrom: {fieldRef: {fieldPath: spec.nodeName}}
+          resources:
+            requests: {cpu: 10m, memory: 32Mi}
+          volumeMounts:
+            - {name: datos, mountPath: /data, readOnly: true}
+      volumes:
+        - name: datos
+          persistentVolumeClaim: {claimName: datos}
