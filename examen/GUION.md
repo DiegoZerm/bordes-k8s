@@ -5,7 +5,7 @@ corren en la laptop de Diego (el líder), salvo los que dicen otra cosa. Cada
 evidencia que pide el profe se guarda sola en `examen/resultados/evidencias/`
 con `examen/evidencias.sh`.
 
-**Tiempo total:** de 1 h 15 min a 1 h 30 min, más 5 min si ese día también va la demo del
+**Tiempo total:** unas 2 horas (medido el 3 dic, con el calentador), más 5 min si ese día también va la demo del
 proyecto en kind (paso A). El barrido se lleva cerca de la mitad.
 
 Todo se corre desde `~/Work/bordes-k8s`, la copia completa del proyecto (trae `datos/` y
@@ -20,7 +20,7 @@ clon `~/Work/bordes-k8s-repo` (paso 9).
 | 2 | Unir los workers y sacar la evidencia de los nodos | Irving, César | 5 |
 | 3 | Volumen NFS (PV/PVC) | Diego | 2 |
 | 4 | Demo: pods por nodo y mosaico | Diego explica, Irving lee los nodos | 3 |
-| 5 | Barrido de 36 corridas | nadie toca las laptops | 35–45 |
+| 5 | Barrido de 30 corridas | nadie toca las laptops | 50 |
 | 6 | Arranque en frío y en caliente | César | 5 |
 | 7 | Drenar un nodo a mitad del Job | Diego drena, Irving explica | 3 |
 | 8 | Análisis, comparación y reporte | Axel y Diego | 10 |
@@ -58,7 +58,7 @@ clon `~/Work/bordes-k8s-repo` (paso 9).
    EVID=/tmp/ensayo examen/evidencias.sh demo          # en un solo nodo, pero prueba todo
    ```
    Si algo falla aquí, se arregla **antes** del examen y no frente al profe.
-4. **Dejarlo listo para el examen.** El día del examen se reinstala con la red del hotspot.
+4. **Dejarlo listo para el examen.** El día del examen se reinstala con la red del Mercusys.
    El desinstalador borra el binario y las imágenes, así que primero se respaldan:
    ```bash
    sudo cp /usr/local/bin/k3s /root/k3s.bin
@@ -95,9 +95,14 @@ scripts/demo.sh                                     # pods por nodo y resultados
 Si kind no responde: `scripts/crear-cluster.sh --borrar && scripts/crear-cluster.sh`.
 Plan B: abrir `resultados/demo/mosaico.png` y `resultados/demo/pods.txt`.
 
-## 0. Hotspot, IPs y red (todos, 5 min)
+## 0. Red e IPs (todos, 5 min)
 
-Las 3 laptops se conectan al hotspot. Cada uno corre `ip -4 addr` y dice su IP en voz
+Usamos el router **Mercusys, red `MERCUSYS_D45F_5G`** (red 192.168.1.0/24). El hotspot del
+celular no sirvió: se apagó a mitad de una corrida y el NFS hacia Irving bajó a ~2 KB/s.
+Cada worker apaga el ahorro de energía del Wi-Fi:
+`sudo iw dev $(iw dev | awk '/Interface/{print $2; exit}') set power_save off`.
+
+Las 3 laptops se conectan al Mercusys. Cada uno corre `ip -4 addr` y dice su IP en voz
 alta. La red es la IP de Diego con el último número en 0 y `/24`. Ejemplo:
 `192.168.137.23` → `192.168.137.0/24`.
 
@@ -139,7 +144,19 @@ examen/evidencias.sh nodos           # → evidencias/01-nodos.txt
 ```bash
 IP_LIDER=<IP_LIDER> envsubst < examen/k8s/pv-pvc.yaml.tpl | kubectl apply -f -
 examen/evidencias.sh volumen         # → evidencias/02-volumen.txt (PV y PVC en Bound)
+kubectl apply -f examen/k8s/calentador.yaml
+kubectl logs -l app=calentador -f    # esperar "caché lista" en los 3 nodos (~4 min por worker)
 ```
+El calentador deja un pod por nodo con las fotos ya leídas. Sin él, cada pod tarda ~80 s
+solo en listar la carpeta por Wi-Fi (la prueba con p = 8 tardaba 97 s; con él, 36 s).
+
+Dashboard (en otra terminal), para que todos vean qué hace cada nodo:
+```bash
+python3 examen/dashboard/dashboard.py     # http://192.168.1.130:8090 desde cualquier laptop
+sudo ufw allow from 192.168.1.0/24 to any port 8090 proto tcp   # una sola vez
+```
+En la laptop de cada worker, como evidencia de que su máquina trabaja:
+`sudo watch -n2 'k3s crictl ps -a --name worker | head -15'`.
 
 ## 4. Demo (3 min)
 
@@ -151,12 +168,13 @@ Lo que se ve: los 8 índices repartidos en los 3 nodos, gracias a
 `topologySpreadConstraints`, y el mosaico con la foto original y sus bordes. Irving lee
 en voz alta qué índice cayó en qué nodo.
 
-## 5. Barrido (35–45 min, sin tocar las laptops)
+## 5. Barrido (~50 min, sin tocar las laptops)
 
 ```bash
-examen/barrido-cluster.sh DiegoZerm "1 2 4 8 16 24"
+examen/barrido-cluster.sh DiegoZerm "1 2 4 8 16"
 ```
-Son 2 estrategias × 6 valores de p × 3 repeticiones = 36 corridas. Si se corta, se vuelve
+Son 2 estrategias × 5 valores de p × 3 repeticiones = 30 corridas. Las de p = 1 tardan
+~4 min cada una; las demás, de 20 s a 2 min. Si se corta, se vuelve
 a lanzar el mismo comando y se salta las que ya terminaron.
 
 **No usen las laptops mientras corre**, porque meten ruido en los tiempos (ya nos pasó en
@@ -164,13 +182,16 @@ kind). Este es el momento para repasar `DEFENSA.md` en voz alta.
 
 ## 6. Arranque en frío y en caliente (César, 5 min)
 
-En la laptop de **Irving** se borra la imagen, para que tenga que bajarla de GHCR:
+Primero se quita el calentador (`kubectl delete -f examen/k8s/calentador.yaml`), porque
+usa la imagen y no deja borrarla. **Solo después del barrido:** si se borra antes, la
+corrida que va en ese momento paga la descarga. En la laptop de **Irving** se borra la
+imagen, para que tenga que bajarla de GHCR:
 ```bash
 sudo k3s crictl rmi ghcr.io/diegozerm/bordes:1.0
 ```
 En el líder:
 ```bash
-examen/arranque.sh DiegoZerm worker-irving frio        # baja ~70 MB por el hotspot
+examen/arranque.sh DiegoZerm worker-irving frio        # baja ~70 MB por el router (8.8 s el 3 dic)
 examen/arranque.sh DiegoZerm worker-irving caliente
 examen/evidencias.sh arranque                          # → evidencias/06-arranque.txt
 ```
@@ -226,8 +247,8 @@ borran a mano si ya no se necesitan.
 
 | Síntoma | Qué hacer |
 |---|---|
-| El worker no llega al 6443 | No están en el mismo hotspot, o el celular aísla a los clientes. Hagan `ping` entre laptops. |
-| `mount` del NFS falla | En el líder: `sudo exportfs -v` y `sudo ufw status`. La red del export debe ser la del hotspot. |
+| El worker no llega al 6443 | No están en la misma red (Mercusys), o la red aísla a los clientes. Hagan `ping` entre laptops. |
+| `mount` del NFS falla | En el líder: `sudo exportfs -v` y `sudo ufw status`. La red del export debe ser la del Mercusys (192.168.1.0/24). |
 | Un nodo sale con otra IP | Tenía dos redes. Reinstálalo con `K3S_EXTRA="--node-ip ... --flannel-iface ..."`. |
 | Pods en `ImagePullBackOff` | El nodo no importó la imagen y GHCR la tiene privada. Hazla pública o copia el `.tar.zst` a su carpeta de imágenes y `sudo systemctl restart k3s-agent`. |
 | Pods en `Pending` | `kubectl describe pod`: si dice `Insufficient cpu`, bajen la p máxima: `"1 2 4 8 16"`. |

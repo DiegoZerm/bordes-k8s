@@ -1,0 +1,20 @@
+# Parte 1: nodos del clúster
+# 2026-12-03 18:05:55 CST en Ning
+
+$ kubectl get nodes -o wide
+NAME            STATUS   ROLES           AGE   VERSION        INTERNAL-IP     EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION             CONTAINER-RUNTIME
+lider-diego     Ready    control-plane   77m   v1.37.2+k3s1   192.168.1.130   <none>        Omarchy              7.2.15-4-omarchy (amd64)   containerd://2.3.7-k3s1
+worker-cesar    Ready    <none>          73m   v1.37.2+k3s1   192.168.1.139   <none>        Ubuntu 26.04.1 LTS   7.0.0-44-generic (amd64)   containerd://2.3.7-k3s1
+worker-irving   Ready    <none>          71m   v1.37.2+k3s1   192.168.1.154   <none>        Linux Mint 22.2      7.0.0-44-generic (amd64)   containerd://2.3.7-k3s1
+
+$ kubectl get nodes -o custom-columns=NODO:.metadata.name,CPU:.status.allocatable.cpu,MEMORIA:.status.allocatable.memory,ARQ:.status.nodeInfo.architecture,SO:.status.nodeInfo.osImage
+NODO            CPU   MEMORIA      ARQ     SO
+lider-diego     8     24012996Ki   amd64   Omarchy
+worker-cesar    8     31919252Ki   amd64   Ubuntu 26.04.1 LTS
+worker-irving   16    16180220Ki   amd64   Linux Mint 22.2
+
+$ kubectl version
+Client Version: v1.37.1
+Kustomize Version: v5.8.1
+Server Version: v1.37.2+k3s1
+

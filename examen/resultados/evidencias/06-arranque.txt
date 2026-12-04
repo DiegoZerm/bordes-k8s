@@ -1,0 +1,8 @@
+# Parte 3: arranque de un pod sin la imagen (frío) y con ella (caliente)
+# 2026-12-03 18:11:01 CST en Ning
+
+$ column -s, -t < /home/izpz/Work/bordes-k8s/examen/resultados/arranque.csv
+pod                       nodo           caso      creado                iniciado              arranque_s  descarga_evento
+arranque-frio-180938      worker-irving  frio      2026-12-04T00:09:38Z  2026-12-04T00:09:48Z  10          Pulling: Pulling image "ghcr.io/diegozerm/bordes:1.0" Pulled: Successfully pulled image "ghcr.io/diegozerm/bordes:1.0" in 8.791s (8.791s including waiting). Image size: 70699485 bytes. 
+arranque-caliente-181026  worker-irving  caliente  2026-12-04T00:10:26Z  2026-12-04T00:10:27Z  1           Pulled: Container image "ghcr.io/diegozerm/bordes:1.0" already present on machine and can be accessed by the pod 
+

@@ -15,6 +15,10 @@ spec:
   mountOptions:
     - nfsvers=4.1
     - hard
+    # Las fotos no cambian: el cliente NFS guarda los atributos (tamaño, fecha)
+    # una hora. Sin esto, cada pod vuelve a preguntar por las 7,390 fotos una a
+    # una, y por Wi-Fi eso son ~80 s por pod.
+    - actimeo=3600
   nfs:
     server: ${IP_LIDER}
     path: /srv/datos

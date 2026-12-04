@@ -1,0 +1,89 @@
+# Parte 2: corrida de demostración (8 tareas, 4 en paralelo, 400 fotos)
+# 2026-12-03 18:05:56 CST en Ning
+
+$ kubectl get pods -l corrida=ev-demo-180556 -o wide -L batch.kubernetes.io/job-completion-index
+NAME                            READY   STATUS      RESTARTS   AGE   IP            NODE            NOMINATED NODE   READINESS GATES   JOB-COMPLETION-INDEX
+bordes-ev-demo-180556-0-557pv   0/1     Completed   0          17s   10.42.2.43    worker-irving   <none>           <none>            0
+bordes-ev-demo-180556-1-9p244   0/1     Completed   0          17s   10.42.1.151   worker-cesar    <none>           <none>            1
+bordes-ev-demo-180556-2-v9kfw   0/1     Completed   0          17s   10.42.0.120   lider-diego     <none>           <none>            2
+bordes-ev-demo-180556-3-tj5cm   0/1     Completed   0          17s   10.42.2.42    worker-irving   <none>           <none>            3
+bordes-ev-demo-180556-4-gk6q6   0/1     Completed   0          11s   10.42.0.121   lider-diego     <none>           <none>            4
+bordes-ev-demo-180556-5-jqkz7   0/1     Completed   0          9s    10.42.2.44    worker-irving   <none>           <none>            5
+bordes-ev-demo-180556-6-lrpc2   0/1     Completed   0          9s    10.42.2.45    worker-irving   <none>           <none>            6
+bordes-ev-demo-180556-7-t8nt2   0/1     Completed   0          8s    10.42.1.152   worker-cesar    <none>           <none>            7
+
+$ kubectl get pods -l corrida=ev-demo-180556 -o jsonpath='{range .items[*]}{.spec.nodeName}{"\n"}{end}' | sort | uniq -c
+      2 lider-diego
+      2 worker-cesar
+      4 worker-irving
+
+$ kubectl describe job bordes-ev-demo-180556
+Name:               bordes-ev-demo-180556
+Namespace:          default
+Selector:           batch.kubernetes.io/controller-uid=8441636f-dc3f-48a4-a460-77e1d3b06e90
+Labels:             app=bordes
+                    corrida=ev-demo-180556
+Annotations:        <none>
+Parallelism:        4
+Completions:        8
+Completion Mode:    Indexed
+Suspend:            false
+Backoff Limit:      2147483647
+Start Time:         Thu, 03 Dec 2026 18:05:56 -0600
+Completed At:       Thu, 03 Dec 2026 18:06:12 -0600
+Duration:           16s
+Pods Statuses:      0 Active (0 Ready) / 8 Succeeded / 0 Failed
+Completed Indexes:  0-7
+Pod Template:
+  Labels:  app=bordes
+           batch.kubernetes.io/controller-uid=8441636f-dc3f-48a4-a460-77e1d3b06e90
+           batch.kubernetes.io/job-name=bordes-ev-demo-180556
+           controller-uid=8441636f-dc3f-48a4-a460-77e1d3b06e90
+           corrida=ev-demo-180556
+           job-name=bordes-ev-demo-180556
+  Containers:
+   worker:
+    Image:      ghcr.io/diegozerm/bordes:1.0
+    Port:       <none>
+    Host Port:  <none>
+    Limits:
+      cpu:     1
+      memory:  512Mi
+    Requests:
+      cpu:     1
+      memory:  256Mi
+    Environment:
+      TAREAS:          8
+      ESTRATEGIA:      lpt
+      ENTRADA:         /data/entrada/images
+      SALIDA:          /data/salida/ev-demo-180556
+      LIMITE:          400
+      GUARDAR_BORDES:  1
+      FALLAR_INDICE:   -1
+      NODE_NAME:        (v1:spec.nodeName)
+      POD_NAME:         (v1:metadata.name)
+    Mounts:
+      /data from datos (rw)
+  Volumes:
+   datos:
+    Type:                       PersistentVolumeClaim (a reference to a PersistentVolumeClaim in the same namespace)
+    ClaimName:                  datos
+    ReadOnly:                   false
+  Topology Spread Constraints:  kubernetes.io/hostname:ScheduleAnyway when max skew 1 is exceeded for selector corrida=ev-demo-180556
+  Node-Selectors:               <none>
+  Tolerations:                  node-role.kubernetes.io/control-plane:NoSchedule op=Exists
+                                node.kubernetes.io/not-ready:NoExecute op=Exists for 30s
+                                node.kubernetes.io/unreachable:NoExecute op=Exists for 30s
+Events:
+  Type    Reason            Age   From            Message
+  ----    ------            ----  ----            -------
+  Normal  SuccessfulCreate  17s   job-controller  Created pod: bordes-ev-demo-180556-0-557pv
+  Normal  SuccessfulCreate  17s   job-controller  Created pod: bordes-ev-demo-180556-1-9p244
+  Normal  SuccessfulCreate  17s   job-controller  Created pod: bordes-ev-demo-180556-2-v9kfw
+  Normal  SuccessfulCreate  17s   job-controller  Created pod: bordes-ev-demo-180556-3-tj5cm
+  Normal  SuccessfulCreate  11s   job-controller  Created pod: bordes-ev-demo-180556-4-gk6q6
+  Normal  SuccessfulCreate  9s    job-controller  Created pod: bordes-ev-demo-180556-5-jqkz7
+  Normal  SuccessfulCreate  9s    job-controller  Created pod: bordes-ev-demo-180556-6-lrpc2
+  Normal  SuccessfulCreate  8s    job-controller  Created pod: bordes-ev-demo-180556-7-t8nt2
+  Normal  Completed         1s    job-controller  Job completed
+

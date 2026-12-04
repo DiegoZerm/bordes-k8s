@@ -15,8 +15,8 @@
 % Dato que todavía falta: sale en rojo para que no se escape ninguno
 \newcommand{\pend}[1]{\ifmmode\mbox{\color{upqrojo}\bfseries[#1]}\else{\color{upqrojo}\bfseries[#1]}\fi}
 % Datos del día del examen que se escriben a mano
-\newcommand{\red}{\pend{red del hotspot}}
-\newcommand{\fechaExamen}{\pend{fecha del examen}}
+\newcommand{\red}{192.168.1.0/24}
+\newcommand{\fechaExamen}{3 de diciembre de 2026}
 % Todo lo demás lo escribe llenar.py
 \input{datos}
 
@@ -35,7 +35,7 @@ Docente: Javier Moya · \fechaExamen\ · \url{https://github.com/DiegoZerm/borde
 % ---------------------------------------------------------------- 1
 \section{El clúster}
 
-Es el mismo proyecto que corrimos en kind, con el mismo código de \texttt{app/} y las mismas 7,390 fotos, pero ahora sobre tres máquinas físicas. Las tres laptops se conectaron al hotspot de un celular (red \red), porque la red de la universidad aísla los equipos entre sí.
+Es el mismo proyecto que corrimos en kind, con el mismo código de \texttt{app/} y las mismas 7,390 fotos, pero ahora sobre tres máquinas físicas. Las tres laptops se conectaron por Wi-Fi de 5~GHz a un router Mercusys (red \red). Primero probamos con el hotspot de un celular, porque la red de la universidad aísla los equipos entre sí, pero no aguantó: el hotspot se apagó a mitad de una corrida y el NFS hacia una de las laptops bajó a unos 2~KB/s, así que esa corrida nunca terminó.
 
 \begin{table}[H]
 \centering
@@ -58,13 +58,14 @@ Nodo & Rol & CPU & Núcleos / hilos & RAM\\
 \item \textbf{Kubernetes:} k3s v1.37.2 con flannel (VXLAN). El líder corre el servidor y además recibe pods. Los workers se unen con \texttt{examen/unir-worker.sh}, que primero monta el NFS a mano para comprobar que llega.
 \item \textbf{Datos:} el líder exporta \texttt{/srv/datos} por NFSv4. Un PersistentVolume \texttt{ReadWriteMany} y su PVC \texttt{datos} (Bound) lo montan en \texttt{/data} de cada pod. Las fotos se leen por red y cada tarea escribe ahí su \texttt{part-XXXX.csv}. Se usa \texttt{all\_squash} con uid 1000, el mismo usuario del contenedor.
 \item \textbf{Imagen:} \texttt{ghcr.io/diegozerm/bordes:1.0}, construida para amd64 y arm64 con \texttt{docker buildx} y publicada en GitHub Container Registry. En kind la cargábamos con \texttt{kind load}.
+\item \textbf{Caché del NFS:} el PV monta con \texttt{actimeo=3600} y un DaemonSet (\texttt{examen/k8s/calentador.yaml}) deja en cada nodo un pod que mantiene el montaje abierto y lee las fotos una vez. La razón está en la sección~\ref{sec:cuello}: sin esto, cada pod tardaba unos 80~s solo en listar la carpeta por Wi-Fi.
 \item \textbf{Job:} el mismo Job indexado (16 tareas, 1~CPU por pod, \texttt{backoffLimitPerIndex: 2}). Agrega \texttt{topologySpreadConstraints} por nodo, con \texttt{maxSkew: 1}, para que los pods se repartan entre las tres laptops. También agrega una regla \texttt{podFailurePolicy} para que un pod expulsado al drenar un nodo no cuente como fallo.
 \end{itemize}
 
 % ---------------------------------------------------------------- 2
 \section{kind contra el clúster}
 
-Repetimos el barrido con \texttt{block} y \texttt{lpt}, 16 tareas y 3 repeticiones, ahora hasta $p=\pmaxClu$ porque el clúster tiene más núcleos. $T(p)$ es el tiempo de pared del Job según Kubernetes. Lo calculamos con el mismo \texttt{analyze.py}, y \texttt{comparar.py} pone las dos curvas en la misma figura.
+Repetimos el barrido con \texttt{block} y \texttt{lpt}, 16 tareas y 3 repeticiones, ahora hasta $p=\pmaxClu$: con 16 tareas, más pods en paralelo no tendrían trabajo. Son 30 corridas, todas sin errores. Repetimos dos que se contaminaron, y las originales quedaron en \texttt{resultados/descartadas/}: en una, un compañero borró la imagen de su laptop a mitad de la corrida (\texttt{lpt}, $p=1$: 235~s contra 209~s al repetirla); en la otra, sus 6 tareas tardaron 76~s de cómputo en vez de unos 12 por algo que pasó en esa laptop (\texttt{lpt}, $p=16$: 81~s contra 26~s). $T(p)$ es el tiempo de pared del Job según Kubernetes. Lo calculamos con el mismo \texttt{analyze.py}, y \texttt{comparar.py} pone las dos curvas en la misma figura.
 
 \begin{table}[H]
 \centering
@@ -88,14 +89,14 @@ Estrategia & $p$ & k & c & k & c & k & c & k & c\\
 \caption{Tiempo, speedup y eficiencia. Línea punteada: kind. Línea continua: clúster.}
 \end{figure}}{\begin{center}\pend{figura comparacion.png: correr examen/comparar.py}\end{center}}
 
-\textbf{¿Escala mejor o peor?} En kind el mejor speedup fue $S=\mejorSKind$, con $p=\mejorPKind$ (\mejorEKind). En el clúster llegó a $S=\mejorSClu$, con $p=\mejorPClu$ (\mejorEClu). Con $p=4$ los dos van parejos (\Scuatro), porque a esa escala todavía sobran núcleos en ambos. La diferencia aparece después: kind se atora al pasar de 4 pods porque la laptop solo tiene 4 núcleos físicos. \pend{completar con los datos: hasta qué p sigue subiendo el clúster y dónde se aplana}.
+\textbf{¿Escala mejor o peor?} En kind el mejor speedup fue $S=\mejorSKind$, con $p=\mejorPKind$ (\mejorEKind). En el clúster llegó a $S=\mejorSClu$, con $p=\mejorPClu$ (\mejorEClu). Con $p=4$ los dos van parejos (\Scuatro), porque a esa escala todavía sobran núcleos en ambos. La diferencia aparece después: kind se atora al pasar de 4 pods porque la laptop solo tiene 4 núcleos físicos, y con $p=8$ su eficiencia cae a 0.52. El clúster sigue casi lineal hasta $p=8$ ($S=7.78$, $E=0.97$ con \texttt{block}) y todavía sube con $p=16$, aunque la eficiencia baja a 0.61--0.65: ahí cada laptop recibe 5 o 6 pods, más que sus núcleos físicos (4, 4 y 8).
 
-\textbf{Fotos por segundo.} kind llegó a \fpsKind\ fotos/s ($T=\mejorTKind$~s con $p=\fpsPKind$) y el clúster a \fpsClu\ fotos/s ($T=\mejorTClu$~s con $p=\fpsPClu$), es decir, \vecesFps\ veces más. $T(1)$ fue \TunoKind~s en kind y \TunoClu~s en el clúster. Con un solo pod, la diferencia la ponen el nodo que tocó y la lectura por NFS.
+\textbf{Fotos por segundo.} kind llegó a \fpsKind\ fotos/s ($T=\mejorTKind$~s con $p=\fpsPKind$) y el clúster a \fpsClu\ fotos/s ($T=\mejorTClu$~s con $p=\fpsPClu$), es decir, \vecesFps\ veces más. $T(1)$ fue \TunoKind~s en kind y \TunoClu~s en el clúster. Con un solo pod, la diferencia la ponen el nodo que tocó y la lectura por NFS: con $p=1$, el scheduler mandó los 16 pods de las 6 corridas a \texttt{worker-irving}, el nodo con más núcleos libres, así que $T(1)$ es el de una laptop que lee las fotos por red. Por eso $E$ sale un poco arriba de 1 con $p=2$ y $p=4$: desde $p=2$ también trabaja el líder, que lee de su propio disco y procesa cada foto más rápido.
 
-\textbf{Fracción serial.} Con $p \le 4$, Amdahl da $f \approx \fSerialKind$ en kind y $f \approx \fSerialClu$ en el clúster. \pend{completar: si f sube con p alto, es saturación o arranque, no código serial}.
+\textbf{Fracción serial.} Con $p \le 4$, Amdahl da $f \approx \fSerialKind$ en kind y $f \approx \fSerialClu$ en el clúster. Con $p=16$, $f$ sube a 0.043 en \texttt{block} y 0.036 en \texttt{lpt}; eso no es código serial, sino pods que compiten por los núcleos físicos (el costo por foto pasa de 17.8 a 25.4~ms) y el arranque de cada pod, que ya pesa frente a tareas de unos 10~s.
 
 % ---------------------------------------------------------------- 3
-\section{¿Dónde está el cuello de botella: CPU, red o NFS?}
+\section{¿Dónde está el cuello de botella: CPU, red o NFS?}\label{sec:cuello}
 
 Cada tarea mide por separado los milisegundos de cada foto, y en esa medida va incluida la lectura del archivo. Así podemos separar el cómputo del resto del tiempo de pared.
 
@@ -125,12 +126,12 @@ Nodo & ms ($p=1$) & ms ($p=\pmaxClu$) & tareas\\
 \end{table}
 
 \begin{enumerate}
-\item \textbf{CPU.} En kind, el costo por foto pasó de \msUnoKind~ms con $p=1$ a \msMaxKind~ms con $p=8$: los pods se pelean por 4 núcleos físicos. En el clúster quedó en \msUnoClu~ms con $p=1$ y \msMaxClu~ms con $p=\pmaxClu$. \pend{completar: a partir de qué p sube, y si coincide con los núcleos físicos de cada laptop (4, 8 y 4)}.
-\item \textbf{NFS y red.} Con $p=1$ no hay competencia por CPU. Si el NFS pesara, el costo por foto en un worker remoto sería claramente mayor que en el líder, que lee su propio disco. \pend{completar con la tabla por nodo: diferencia entre lider-diego y los workers, y si se explica por la CPU de cada laptop}. Las 7,390 fotos pesan 775~MB, así que leerlas todas en, por ejemplo, 20~s exige unos 39~MB/s. Eso ya se acerca a lo que da el Wi-Fi de un hotspot, que suele quedar entre 5 y 40~MB/s según la señal.
-\item \textbf{Arranque de pods.} En kind, el \arranqueKind\,\% de $T(1)$ no era cómputo sino arrancar pods. En el clúster fue el \arranqueClu\,\%. Un pod en un nodo que ya tiene la imagen tardó \arranqueCaliente~s en arrancar, y en un nodo sin ella \arranqueFrio~s, de los que \descarga~s fueron la descarga desde GHCR por el hotspot (\texttt{examen/arranque.sh}). Ese costo se paga una sola vez por nodo.
+\item \textbf{CPU.} En kind, el costo por foto pasó de \msUnoKind~ms con $p=1$ a \msMaxKind~ms con $p=8$: los pods se pelean por 4 núcleos físicos. En el clúster quedó en \msUnoClu~ms con $p=1$ y \msMaxClu~ms con $p=\pmaxClu$. Se mantiene entre 16 y 19~ms hasta $p=8$ y sube a 25~ms con $p=16$, justo cuando cada laptop recibe más pods que núcleos físicos (5 en el líder y en César, que tienen 4; 6 en Irving, que tiene 8).
+\item \textbf{NFS y red.} Con $p=1$ no hay competencia por CPU. Si el NFS pesara, el costo por foto en un worker remoto sería claramente mayor que en el líder, que lee su propio disco. Con $p=\pmaxClu$, el líder procesó cada foto en 15.8~ms y los workers en 28.6 y 31.2~ms, casi el doble, aunque Irving tiene la CPU más nueva de las tres. Con $p=1$, Irving tardó 18.9~ms por foto, cuando la laptop del líder hacía 9.0~ms en kind leyendo de su disco. No separamos cuánto de esa diferencia es la red y cuánto el modo de energía de cada laptop, pero el patrón apunta a la lectura remota. Lo que sí medimos es el peso de los metadatos: cada pod lista las 7,390 fotos y pide su tamaño una por una, y por Wi-Fi eso tomaba unos 80~s por pod (una tarea de Irving calculó 462 fotos en 16~s y el pod duró 95~s). Con la caché de atributos y el calentador, la misma corrida de prueba ($p=8$, \texttt{block}) bajó de 97 a 36~s. Para llenar esa caché, cada worker leyó los 797~MB en unos 4~minutos: unos 3~MB/s por Wi-Fi.
+\item \textbf{Arranque de pods.} En kind, el \arranqueKind\,\% de $T(1)$ no era cómputo sino arrancar pods. En el clúster fue el \arranqueClu\,\%. Un pod en un nodo que ya tiene la imagen tardó \arranqueCaliente~s en arrancar, y en un nodo sin ella \arranqueFrio~s, de los que \descarga~s fueron la descarga desde GHCR por el router (\texttt{examen/arranque.sh}). Ese costo se paga una sola vez por nodo.
 \end{enumerate}
 
-\textbf{Conclusión del cuello de botella:} \pend{completar: CPU, red o NFS, con el número que lo demuestra}.
+\textbf{Conclusión del cuello de botella:} el NFS por Wi-Fi, y sobre todo sus metadatos: sin caché, listar la carpeta costaba unos 80 de los 95~s de un pod remoto, y la corrida de prueba tardaba 97~s contra 36~s con caché. Ya con la caché, el límite pasa a la CPU: con $p=16$ el costo por foto sube de 17.8 a 25.4~ms porque cada laptop tiene más pods que núcleos físicos.
 
 % ---------------------------------------------------------------- 4
 \section{Tolerancia a fallos: drenar un nodo a mitad del Job}
@@ -141,6 +142,10 @@ Si una laptop se apaga en vez de drenarse, el nodo pasa a \texttt{NotReady} y lo
 
 % ---------------------------------------------------------------- 5
 \section*{Conclusiones}
-\pend{completar con los datos reales: (1) cuánto más rápido fue el clúster y con qué p; (2) qué lo limita; (3) qué cambiaríamos: menos tareas más grandes para amortizar el arranque, LPT por megapíxeles y la red por cable en vez del hotspot}.
+\begin{enumerate}
+\item \textbf{Cuánto más rápido.} El clúster procesó las 7,390 fotos en \mejorTClu~s con $p=\pmaxClu$ (\fpsClu\ fotos/s), \vecesFps\ veces más que lo mejor de kind (\mejorTKind~s). Escaló casi lineal hasta $p=8$ ($S=7.78$), donde kind ya se había estancado ($S=4.12$).
+\item \textbf{Qué lo limita.} Primero, el NFS por Wi-Fi: sin caché, cada pod pasaba unos 80~s pidiendo metadatos. Después, los núcleos físicos: con $p=16$ cada laptop tiene más pods que núcleos y la eficiencia cae a 0.61--0.65. El hotspot del celular no sirvió para el barrido.
+\item \textbf{Qué cambiaríamos.} Que el líder reparta la lista de fotos con sus tamaños en un archivo, para que los pods no tengan que listar la carpeta por la red; la red por cable, al menos en el líder; menos tareas más grandes para amortizar el arranque; LPT por megapíxeles en vez de bytes, y medir $T(1)$ en el líder además del worker que elija el scheduler.
+\end{enumerate}
 
 \end{document}
