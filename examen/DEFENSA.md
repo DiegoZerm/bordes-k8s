@@ -11,8 +11,8 @@ explicar su parte pierde esos puntos. Este documento tiene:
 Para practicar: que otro te lea la pregunta y tú contestes **sin leer**, en menos de un
 minuto. Si no puedes, abre el archivo que se indica y vuelve a intentarlo.
 
-Los números del clúster real dicen `[clúster]`. Esos se llenan el día del examen, con
-`examen/resultados/comparacion.md` y el reporte.
+Los números del clúster salen del barrido del 3 dic 2026 en el Mercusys (Wi-Fi 5 GHz):
+`examen/resultados/comparacion.md`, `examen/ensayo-3dic/NOTAS.md` y el reporte.
 
 ---
 
@@ -152,14 +152,17 @@ Por la Downward API: el Job pasa `spec.nodeName` en la variable `NODE_NAME`.
 **¿Qué muestra la demo?**
 8 tareas con 4 en paralelo sobre 400 fotos. `kubectl get pods -o wide -L
 batch.kubernetes.io/job-completion-index` muestra el índice y el nodo de cada pod. En kind
-quedaron 4, 2 y 2; en el clúster `[clúster]`.
+quedaron 4, 2 y 2; en el clúster 2 en el líder, 2 en César y 4 en Irving, y tardó 16 s.
 
 ### César: barrido, fallo y arranque
 
 **¿Cómo se hace el barrido?**
 `barrido.sh` lanza cada combinación con `correr-job.sh`, espera a que el Job termine y anota
 T(p) en el CSV. En kind fueron 3 estrategias × p = 1, 2, 4 y 8 × 3 repeticiones = 36. En el
-clúster son block y lpt × p = 1, 2, 4, 8, 16 y 24 × 3 = 36. El orden alterna estrategias
+clúster son block y lpt × p = 1, 2, 4, 8 y 16 × 3 = 30 (el enunciado pide 1, 2, 4 y 8; con
+16 tareas, p = 24 no tendría trabajo extra). Dos corridas se repitieron porque algo las
+contaminó (una imagen borrada a mitad y una laptop que se puso lenta); las originales están
+en `examen/resultados/descartadas/`. El orden alterna estrategias
 para que un ruido pasajero no caiga siempre en la misma combinación. Si se corta, se salta
 las corridas que ya están en el CSV.
 
@@ -176,7 +179,8 @@ reintento encuentra la marca y procesa normal. Se ve el índice 3 con un pod en 
 El tiempo desde que se crea un pod fijado a un nodo hasta que su contenedor arranca. En frío
 se borra antes la imagen de ese nodo con `crictl rmi`, y entonces tiene que bajar ~70 MB de
 GHCR. En caliente ya la tiene. La diferencia es el costo de la descarga y se paga **una
-vez por nodo**: `[clúster]` s contra `[clúster]` s.
+vez por nodo**: 10 s en frío (8.8 s de descarga de 70.7 MB) contra 1 s en caliente, en la
+laptop de Irving.
 
 ### Axel: análisis y comparación
 
@@ -194,9 +198,17 @@ misma figura (punteada kind, continua clúster) y arma una tabla lado a lado con
 segundo (7,390 / T).
 
 **¿El clúster escala mejor o peor?**
-`[clúster]`. Lo esperado: con p ≤ 4 van parejos, porque ninguno satura. Arriba de 4, kind se
-atora y el clúster sigue subiendo mientras haya núcleos físicos libres (16 en total). Lo que
-lo frena después es el arranque de pods y la lectura por NFS sobre Wi-Fi.
+Mejor. Con p ≤ 4 van parejos (S(4) = 3.53 en kind y 4.22 en el clúster, con block). Arriba
+de 4, kind se atora (S(8) = 4.12, E = 0.52) y el clúster sigue casi lineal: S(8) = 7.78,
+E = 0.97. Con p = 16 llega a S = 9.75 (block) y 10.41 (lpt), con E de 0.61 a 0.65, porque
+cada laptop ya tiene más pods que núcleos físicos. Mejor tiempo: 19.7 s, 376 fotos/s, 1.7
+veces lo mejor de kind.
+
+**¿Por qué E sale arriba de 1 con p = 2 y 4?**
+Porque con p = 1 los 16 pods cayeron en la laptop de Irving (el scheduler elige el nodo con
+más núcleos libres, y la suya tiene 16 hilos) y leen las fotos por red. Desde p = 2 también
+trabaja el líder, que lee de su propio disco y procesa cada foto más rápido. T(1) quedó
+"inflado" y eso sube el speedup.
 
 **¿El tamaño del archivo predice el costo?**
 Regular: r = 0.50 contra bytes y r = 0.95 contra megapíxeles. Por eso LPT por bytes deja
@@ -211,7 +223,21 @@ Se distingue con los ms por foto, que incluyen la lectura del archivo:
   disco) y no se explica por su CPU, es el **NFS sobre la red**.
 - Si T(p) es mucho mayor que el cómputo entre p, es el **arranque de pods**.
 
-Resultado: `[clúster]`.
+Resultado: **el NFS sobre Wi-Fi, sobre todo los metadatos**. Cada pod lista las 7,390 fotos
+y pide su tamaño una por una; por Wi-Fi eso tardaba unos 80 s por pod (Irving calculó 462
+fotos en 16 s y el pod duró 95 s). Con `actimeo=3600` en el PV y el calentador
+(`examen/k8s/calentador.yaml`), la corrida de prueba con p = 8 bajó de 97 s a 36 s. Ya con
+caché, el límite pasa a la CPU: con p = 16 el costo por foto sube de 17.8 a 25.4 ms.
+
+**¿Qué es el calentador y no es trampa?**
+Un DaemonSet con un pod por nodo que monta el NFS y lee las fotos una vez. Mientras vive, el
+montaje no se desmonta entre pods y la caché del cliente NFS se conserva. No es trampa: en
+kind las fotos también estaban en la caché del disco local. Sin él medíamos la latencia del
+Wi-Fi, no el procesamiento.
+
+**¿Por qué no el hotspot?**
+Lo probamos: se apagó a mitad de una corrida y el NFS hacia Irving bajó a unos 2 KB/s. En
+el Mercusys de 5 GHz cada worker lee unos 3 MB/s.
 
 ---
 

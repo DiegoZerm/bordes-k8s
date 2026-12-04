@@ -1,0 +1,76 @@
+{
+  "partes": 8,
+  "partes_esperadas": 8,
+  "completo": true,
+  "estrategia": "lpt",
+  "fotos": 400,
+  "errores": 0,
+  "t_computo_total_s": 8.2036,
+  "t_max_s": 1.6847,
+  "t_min_s": 0.519,
+  "t_promedio_s": 1.0254,
+  "desbalance_I": 1.6429,
+  "tareas_por_nodo": {
+    "worker-irving": 4,
+    "worker-cesar": 2,
+    "lider-diego": 2
+  },
+  "por_tarea": [
+    {
+      "indice": 0,
+      "nodo": "worker-irving",
+      "fotos": 49,
+      "bytes": 4200030,
+      "t_computo_s": 0.939
+    },
+    {
+      "indice": 1,
+      "nodo": "worker-cesar",
+      "fotos": 49,
+      "bytes": 4195028,
+      "t_computo_s": 1.6847
+    },
+    {
+      "indice": 2,
+      "nodo": "lider-diego",
+      "fotos": 51,
+      "bytes": 4199929,
+      "t_computo_s": 0.6133
+    },
+    {
+      "indice": 3,
+      "nodo": "worker-irving",
+      "fotos": 50,
+      "bytes": 4193904,
+      "t_computo_s": 0.928
+    },
+    {
+      "indice": 4,
+      "nodo": "lider-diego",
+      "fotos": 50,
+      "bytes": 4194542,
+      "t_computo_s": 0.519
+    },
+    {
+      "indice": 5,
+      "nodo": "worker-irving",
+      "fotos": 50,
+      "bytes": 4194752,
+      "t_computo_s": 0.993
+    },
+    {
+      "indice": 6,
+      "nodo": "worker-irving",
+      "fotos": 50,
+      "bytes": 4194824,
+      "t_computo_s": 1.0726
+    },
+    {
+      "indice": 7,
+      "nodo": "worker-cesar",
+      "fotos": 51,
+      "bytes": 4199817,
+      "t_computo_s": 1.454
+    }
+  ]
+}
